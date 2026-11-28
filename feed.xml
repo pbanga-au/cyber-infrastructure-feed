@@ -5,8 +5,48 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:55:35 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 28 Nov 2026 20:55:35 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 28 Nov 2026 20:55:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 28 Nov 2026 20:55:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>College Board confirms data breach after unauthorized password changes</title>
+      <link>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</guid>
+      <description>[News] BleepingComputer: College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]</description>
+      <pubDate>Sat, 28 Nov 2026 17:45:59 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
+      <link>https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</guid>
+      <description>[News] BleepingComputer: Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]</description>
+      <pubDate>Sat, 28 Nov 2026 15:32:49 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2383,64 +2423,6 @@ Arista Networks is providing this security update in response to a vulnerability
       <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Thu, 19 Nov 2026 17:19:27 +0000</pubDate>
       <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 19 Nov 2026 17:19:27 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 19 Nov 2026 17:19:27 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>PHP security updates fix 18 flaws, including critical RCE bugs</title>
-      <link>https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/</guid>
-      <description>[News] BleepingComputer: The PHP development team released security updates addressing 18 vulnerabilities, including critical flaws that could allow unauthenticated attackers to remotely execute code on vulnerable servers. [...]</description>
-      <pubDate>Thu, 19 Nov 2026 16:28:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Security Advisory 0228</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25219-security-advisory-0228</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25219-security-advisory-0228</guid>
-      <description>[Network] Arista Security: Date: November 19, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-November 19, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-114938
-Description
-This security advisory is in response to the “Java4Shell” vulnerability (CVE-2026-114938), which affects software that uses the base64 decoder running on certain versions of the Java runtime on x86-64 systems with AVX-512 VBMI extensions enabled.
-Arista is not currently aware of any malicious exploitation of this vulnerability ...</description>
-      <pubDate>Thu, 19 Nov 2026 16:19:13 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 19 Nov 2026 16:14:35 +0000</pubDate>
-      <category>Cloud</category>
     </item>
   </channel>
 </rss>
