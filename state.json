@@ -1136,14 +1136,6 @@
       "published": "2026-09-30T20:44:48+00:00",
       "description": "A simple email gives the attackers the ability to remotely inject OS commands."
     },
-    "url:https://arstechnica.com/security/2026/09/cloudflare-plans-to-issue-quantum-safe-tls-certificates": {
-      "title": "Cloudflare plans to issue quantum-safe TLS certificates",
-      "url": "https://arstechnica.com/security/2026/09/cloudflare-plans-to-issue-quantum-safe-tls-certificates/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-09-30T11:15:14+00:00",
-      "description": "The move will be part of a major overhaul of the ecosystem for website authentication."
-    },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
       "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.0",
@@ -14775,6 +14767,46 @@
       "category": "Cloud",
       "published": "2026-11-29T10:25:19.640228+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records": {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-11-29T15:16:42+00:00",
+      "description": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits": {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-11-29T14:20:29+00:00",
+      "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]"
+    },
+    "page:3158970bb0f95037e16ee621": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-11-29T19:14:31.314979+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:5e791650ffb18bd087165d28": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-11-29T19:14:31.314979+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:55d74555fddd80c89a29cf16": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-11-29T19:14:31.314979+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -14782,9 +14814,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "82e6add8bebcf8e508d890c72ce52be8789f2382d69b47b3f8dbe992883fc4b0",
-    "https://azure.status.microsoft/en-us/status": "8f23c907d3160188864fdf1f821a1d3ab0bd1ae88c5f73f926f0ed08b9326ef7",
-    "https://status.cloud.google.com/": "f0eb1c1568994297d7577f18eaea4a7bb689ef3cb75a844454073c0f50b20b09",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "654e3524e4bd19061e66f058d2be07ff0dadbd90f96a480376570c9cbb9e4200",
+    "https://azure.status.microsoft/en-us/status": "b59c7c9a3b53c4edf07a9a59514f9d7e16233dcec34c248d2292d63a12052305",
+    "https://status.cloud.google.com/": "9b45f6fc871cdbaf58209b79bf8080ef45d918fff95caa1360df763d3d741614",
     "https://cloud.google.com/support/bulletins": "6f6a7c988ea9eed038cb84ccc5c6bb556783d3012444ddfb53a27ad232f0d85b",
     "https://www.sectigo.com/knowledge-base": "30db804e9d16e9708221fff010e6cd3cd42b329190f38e067836efed0886e20b",
     "https://letsencrypt.org/blog/": "235843324d147c526083ae60a681c07e763a8148d5e44907be1c59283444c338",
