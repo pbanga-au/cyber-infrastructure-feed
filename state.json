@@ -12157,7 +12157,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-11-22T22:28:05.472927+00:00",
+      "published": "2026-11-30T11:36:47.028102+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:10835c99e92bf0e92ddd7e11": {
@@ -14815,6 +14815,62 @@
       "category": "Cloud",
       "published": "2026-11-30T01:23:49.429228+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls": {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-11-30T11:24:10+00:00",
+      "description": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach": {
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-11-30T10:10:14+00:00",
+      "description": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys": {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-11-30T08:53:56+00:00",
+      "description": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]"
+    },
+    "url:https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people": {
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
+      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-11-30T10:02:45+00:00",
+      "description": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack": {
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-11-30T08:22:53+00:00",
+      "description": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek ."
+    },
+    "page:de7b7e7da72e783c127da1f9": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-11-30T11:36:47.028102+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:ad6d27073780afd8046ae4a3": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-11-30T11:36:47.028102+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -14822,9 +14878,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "ce49809543f0a42643fcf7aa4d155ad1770a41037d7d1d622f82c832b18126b6",
-    "https://azure.status.microsoft/en-us/status": "18c40f052a449117db9391d6485a8962927c80c5aefafd61091384ea96dcbef8",
-    "https://status.cloud.google.com/": "8fa0072112dc4ed6ad0b30b94fcf0f06e9e8e493a42df540c34412ef9090a7d0",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "9a429fa0cdc73b74612da00ca9f115edbb5df1a2479c18ea5752ff0c8e6df645",
+    "https://azure.status.microsoft/en-us/status": "9eb2be2d37237be3b33740d58da9580983578280bcf09694779c89ae744c23e3",
+    "https://status.cloud.google.com/": "2b66aea39f599c5b3b0e7980e9980a242e1c736406fd53557e856d0c7c9e6b89",
     "https://cloud.google.com/support/bulletins": "6f6a7c988ea9eed038cb84ccc5c6bb556783d3012444ddfb53a27ad232f0d85b",
     "https://www.sectigo.com/knowledge-base": "30db804e9d16e9708221fff010e6cd3cd42b329190f38e067836efed0886e20b",
     "https://letsencrypt.org/blog/": "235843324d147c526083ae60a681c07e763a8148d5e44907be1c59283444c338",

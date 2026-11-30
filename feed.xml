@@ -5,8 +5,72 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:23:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:36:47 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 30 Nov 2026 11:36:47 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 30 Nov 2026 11:36:47 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 30 Nov 2026 11:36:47 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Com group leader gets 14.5 years for blackmailing young girls</title>
+      <link>https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/</guid>
+      <description>[News] BleepingComputer: One of the leaders of "The Com," an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]</description>
+      <pubDate>Mon, 30 Nov 2026 11:24:10 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>RuneScape dev discloses breach, warns players to change passwords</title>
+      <link>https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</guid>
+      <description>[News] BleepingComputer: Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]</description>
+      <pubDate>Mon, 30 Nov 2026 10:10:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Boston Scientific Data Breach Exposes 177,000 People</title>
+      <link>https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</guid>
+      <description>[News] SecurityWeek: The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 30 Nov 2026 10:02:45 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>easyDNS data breach exposes customer personal info, AWS keys</title>
+      <link>https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</guid>
+      <description>[News] BleepingComputer: Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]</description>
+      <pubDate>Mon, 30 Nov 2026 08:53:56 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack</title>
+      <link>https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/</guid>
+      <description>[News] SecurityWeek: The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 30 Nov 2026 08:22:53 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -1328,14 +1392,6 @@
       <category>Cloud</category>
     </item>
     <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 22:28:05 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
       <title>Google Cloud Service Health — official page changed (review required)</title>
       <link>https://status.cloud.google.com/</link>
       <guid isPermaLink="false">https://status.cloud.google.com/</guid>
@@ -2349,79 +2405,6 @@
       <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
       <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Thu, 19 Nov 2026 23:54:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 19 Nov 2026 23:54:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Security Advisory 0229</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25220-security-advisory-0229</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25220-security-advisory-0229</guid>
-      <description>[Network] Arista Security: Date: November 20, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-November 20, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-99288 CVSSv3.1 Base Score: 7.5 (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H) Common Weakness Enumeration: CWE-476 - Null Pointer Dereference This vulnerability is being tracked by BUG2077060 (EOS), BUG2089900 (VCO/VCG)
-Description
-Arista Networks is providing this security update in response to a vulnerability affecting the use of IPv4 in the Li ...</description>
-      <pubDate>Thu, 19 Nov 2026 23:50:24 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>CVE-2026-132825 and related issues – Ruby regular expression engine and string case conversion</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-193-AWS Publication Date: 11/19/2026 15:05 PM PST Description: On November 18, 2026, the Ruby maintainers published fixes for seven issues in CRuby's regular expression engine and string case conversion, including CVE-2026-132825. These issues affect Ruby versions before 4.0.10, 3.4.13, and 3.3.14 and could allow remote code execution in some configurations. These issues are memory-safety issues in Ruby's regular expression engine and in string case conversion on certain non-UTF-8 encodings. When an application processes third party-controlled input through these code paths, a remote, unauthenticated actor might be able to crash the process, read memory, or run arbitrary co</description>
-      <pubDate>Thu, 19 Nov 2026 23:06:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 19 Nov 2026 22:59:02 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Issue with nginx HTTP/2 Implementation</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-192-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-192-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-192-AWS Publication Date: 11/19/2026 15:00 PM PST Description: AWS is aware of the nginx issues published on November 18, 2026 (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-113425, CVE-2026-121810 and CVE-2026-118899). These issues have been addressed in nginx version 1.30.7 (stable) and 1.31.9 (mainline). We recommend upgrading to the latest version. We are actively deploying mitigations worldwide to address these issues. Because these issues can be leveraged at the HTTP/2 protocol layer before a complete HTTP request is formed, AWS WAF managed and custom rules cannot effectively detect or block them. Refer to the article for the most up-to-date and complete</description>
-      <pubDate>Thu, 19 Nov 2026 22:48:05 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Hackers steal data of 1.6 million SBC Medical Group customers</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/</guid>
-      <description>[News] BleepingComputer: SBC Medical Group has warned in a filing with the U.S. Securities and Exchange Commission (SEC) that two cybersecurity incidents exposed sensitive customer and employee information, including personal data belonging to 1.6 million people. [...]</description>
-      <pubDate>Thu, 19 Nov 2026 22:25:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 19 Nov 2026 22:00:10 +0000</pubDate>
       <category>Cloud</category>
     </item>
   </channel>
