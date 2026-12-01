@@ -5,8 +5,248 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:05:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:18:05 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Megaport Updates — official page changed (review required)</title>
+      <link>https://docs.megaport.com/whatsnew/</link>
+      <guid isPermaLink="false">https://docs.megaport.com/whatsnew/</guid>
+      <description>[Network] Megaport Updates: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Sectigo Knowledge Base — official page changed (review required)</title>
+      <link>https://www.sectigo.com/knowledge-base</link>
+      <guid isPermaLink="false">https://www.sectigo.com/knowledge-base</guid>
+      <description>[PKI] Sectigo Knowledge Base: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
+      <category>PKI</category>
+    </item>
+    <item>
+      <title>Canada says AI-driven attack breached its export permit system</title>
+      <link>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</guid>
+      <description>[News] BleepingComputer: Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 18:07:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</guid>
+      <description>[News] BleepingComputer: Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]</description>
+      <pubDate>Tue, 01 Dec 2026 17:50:15 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Google lets users opt out of AI training on Search activity without disabling Search history</title>
+      <link>https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</guid>
+      <description>[News] BleepingComputer: Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 16:10:33 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Why the Service Desk Must Rethink Identity Verification</title>
+      <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
+      <description>[News] BleepingComputer: AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>OpenSSL 3.5.10</title>
+      <link>https://github.com/openssl/openssl/releases/tag/openssl-3.5.10</link>
+      <guid isPermaLink="false">https://github.com/openssl/openssl/releases/tag/openssl-3.5.10</guid>
+      <description>[Infrastructure] OpenSSL Releases: OpenSSL 3.5.10 is a security patch release.  The most severe CVE fixed in this release is Low. This release incorporates the following bug fixes and mitigations: Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE-2026-84786 ) Fixed use of uninitialized stack data in QUIC automated peer detection. ( CVE-2026-88822 ) Fixed AES-GCM-SIV AAD forgery after a zero-length incremental AAD update. ( CVE-2026-88823 ) Fixed use-after-free on retransmitted QUIC CRYPTO frames. ( CVE-2026-95691 ) Fixed out-of-bounds </description>
+      <pubDate>Tue, 01 Dec 2026 14:29:51 +0000</pubDate>
+      <category>Infrastructure</category>
+    </item>
+    <item>
+      <title>OpenSSL 4.0.4</title>
+      <link>https://github.com/openssl/openssl/releases/tag/openssl-4.0.4</link>
+      <guid isPermaLink="false">https://github.com/openssl/openssl/releases/tag/openssl-4.0.4</guid>
+      <description>[Infrastructure] OpenSSL Releases: OpenSSL 4.0.4 is a security patch release.  The most severe CVE fixed in this release is Moderate. This release incorporates the following bug fixes and mitigations: Fixed ECH server name verification bypass after HelloRetryRequest . ( CVE-2026-120665 ) Fixed heap buffer overflow when re-encoding cached ASN.1 items above INT_MAX . ( CVE-2026-120667 ) Fixed unbounded memory growth in ECH transcript buffer from repeated ClientHello s. ( CVE-2026-123780 ) Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE</description>
+      <pubDate>Tue, 01 Dec 2026 14:22:37 +0000</pubDate>
+      <category>Infrastructure</category>
+    </item>
+    <item>
+      <title>Japan's largest power company JERA hacked, operations unaffected</title>
+      <link>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</guid>
+      <description>[News] BleepingComputer: JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 14:18:36 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>OpenSSL 4.1.1</title>
+      <link>https://github.com/openssl/openssl/releases/tag/openssl-4.1.1</link>
+      <guid isPermaLink="false">https://github.com/openssl/openssl/releases/tag/openssl-4.1.1</guid>
+      <description>[Infrastructure] OpenSSL Releases: OpenSSL 4.1.1 is a security patch release.  The most severe CVE fixed in this release is Moderate. This release incorporates the following bug fixes and mitigations: Fixed ECH server name verification bypass after HelloRetryRequest . ( CVE-2026-120665 ) Fixed heap buffer overflow when re-encoding cached ASN.1 items above INT_MAX . ( CVE-2026-120667 ) Fixed unbounded memory growth in ECH transcript buffer from repeated ClientHello s. ( CVE-2026-123780 ) Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE</description>
+      <pubDate>Tue, 01 Dec 2026 14:14:19 +0000</pubDate>
+      <category>Infrastructure</category>
+    </item>
+    <item>
+      <title>easyDNS Data Breach Impacts Customer Information</title>
+      <link>https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</guid>
+      <description>[News] SecurityWeek: The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 13:37:38 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Typo3 CMS Vulnerability Exploited in Attacks</title>
+      <link>https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 13:27:50 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC</title>
+      <link>https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/</guid>
+      <description>[News] SecurityWeek: The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 13:17:08 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</guid>
+      <description>[News] BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 13:08:08 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Nextgen Healthcare Mirth Connect</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink &lt;26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United S</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>OFFIS DCMTK (DICOM Toolkit)</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only stor</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>WAGO OS Linux</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux &lt;4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-x</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>A major step change in AI's offensive cyber capability demands a response</title>
+      <link>https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response</guid>
+      <description>[Security] UK NCSC: The unrelenting progress of frontier AI models changes the risk calculus for all organisations.</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>NCSC statement on recent post-quantum cryptography research</title>
+      <link>https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research</guid>
+      <description>[Security] UK NCSC: A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Microsoft rolls out Entra ID MFA checks to block automated fraud</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</guid>
+      <description>[News] BleepingComputer: Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]</description>
+      <pubDate>Tue, 01 Dec 2026 11:56:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</title>
+      <link>https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/</guid>
+      <description>[News] SecurityWeek: The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 11:22:16 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline</title>
+      <link>https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/</guid>
+      <description>[News] SecurityWeek: The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 11:11:46 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical WordPress WP Rocket Vulnerability Exploited Days After Patching</title>
+      <link>https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/</guid>
+      <description>[News] SecurityWeek: Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 10:59:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISA warns of hackers using AI tools to target federal agencies</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
+      <description>[News] BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 10:47:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers Exfiltrate Data From Japanese Power Giant JERA</title>
+      <link>https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/</guid>
+      <description>[News] SecurityWeek: Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 09:01:01 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Xerox replacing UK printer QR labels after old domain serves porn</title>
+      <link>https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</guid>
+      <description>[News] BleepingComputer: Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns</title>
+      <link>https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/</guid>
+      <description>[News] SecurityWeek: Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 01 Dec 2026 06:56:20 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -1896,14 +2136,6 @@
       <category>Cloud</category>
     </item>
     <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 15:56:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
       <title>Google Cloud Service Health — official page changed (review required)</title>
       <link>https://status.cloud.google.com/</link>
       <guid isPermaLink="false">https://status.cloud.google.com/</guid>
@@ -2174,238 +2406,6 @@
       <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Fri, 20 Nov 2026 21:01:24 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>A leaky AI supply chain is exposing secret user data at an alarming rate</title>
-      <link>https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</guid>
-      <description>[News] Ars Technica Security: Test using prompts with unique, trackable secrets proves that data doesn't stay private.</description>
-      <pubDate>Fri, 20 Nov 2026 20:59:08 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 20:12:27 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 20:12:27 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 19:13:43 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Bell Canada says 'agentic' hacker stole enterprise customer data</title>
-      <link>https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</guid>
-      <description>[News] BleepingComputer: Bell Canada has confirmed that an "agentic" threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 18:51:43 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-130901 - Improper limitation of a pathname to a restricted directory in Amazon awslabs.document-loader-mcp-server</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-195-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-195-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-195-AWS Publication Date: 11/20/2026 10:30 AM PST Description: Improper limitation of a pathname to a restricted directory in the file access checks in Amazon awslabs.document-loader-mcp-server 1.0.10 through 1.0.20 might allow a context-dependent actor, via crafted document content processed by an MCP client, to read files outside the intended base directory and, in 1.0.12 through 1.0.20, to write PNG slide images outside it. This occurs when DOCUMENT_BASE_DIR is not set or is empty and the CI, GITHUB_ACTIONS or PYTEST_CURRENT_TEST environment variable is present. Versions before 1.0.10 do not restrict file access to a base directory. Impacted versions: &gt;= 1.0.10 AND &lt; 1.0</description>
-      <pubDate>Fri, 20 Nov 2026 18:45:40 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 18:08:20 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Hackers use autonomous AI tool Cairn to find zero-day, take over server</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</guid>
-      <description>[News] BleepingComputer: Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 17:10:02 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 17:10:02 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-133199 - Incorrect privilege assignment on reused e-mail addresses or group names in AWS ssosync</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-194-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-194-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-194-AWS Publication Date: 11/20/2026 08:30 AM PST Description: Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a reused Google Workspace e-mail address or group name to inherit the IAM Identity Center group memberships and permission set assignments of a previously synchronized, unrelated identity, via automatic synchronization of that Google Workspace account or group. Impacted versions: &lt; 2.9.5 Refer to the article for the most up-to-date and complete information.</description>
-      <pubDate>Fri, 20 Nov 2026 16:41:29 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 16:08:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Sectigo Knowledge Base — official page changed (review required)</title>
-      <link>https://www.sectigo.com/knowledge-base</link>
-      <guid isPermaLink="false">https://www.sectigo.com/knowledge-base</guid>
-      <description>[PKI] Sectigo Knowledge Base: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 16:08:08 +0000</pubDate>
-      <category>PKI</category>
-    </item>
-    <item>
-      <title>WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign</title>
-      <link>https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-23871, the vulnerability was found by WhatsApp’s security team, and it may have been used to make scam messages more credible. The post WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 20 Nov 2026 16:01:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Vendor data breach exposes Chase, Visa, Mastercard customer info</title>
-      <link>https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/</guid>
-      <description>[News] BleepingComputer: J.P. Morgan Chase warned it suffered a data breach after a cyberattack at a third-party service provider exposed customers' personal information and marketing data. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 15:58:06 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 15:07:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Still tracking company passwords in spreadsheets? You’re flying blind.</title>
-      <link>https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/</guid>
-      <description>[News] BleepingComputer: Tracking company passwords in spreadsheets can leave IT administrators unaware of weak, reused, or compromised credentials stored and shared outside approved systems. NordPass explains how centralized password management can improve credential visibility, identify security risks, and simplify secure password sharing. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 15:00:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit</title>
-      <link>https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/</guid>
-      <description>[News] SecurityWeek: Noteworthy stories that might have slipped under the radar:  EU adds NoName057(16) to cyber sanctions list, malware targets CACs left in personal computers, Gemini agents targeted Epoch AI. The post In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 20 Nov 2026 14:56:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 13:26:24 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>N-able says recent security breach led to major service outage</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/</guid>
-      <description>[News] BleepingComputer: N-able says attackers who breached one of its servers have caused a major outage affecting Mail Assure and SpamExperts Hosted Cloud services worldwide. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 13:18:36 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday</title>
-      <link>https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</guid>
-      <description>[News] SecurityWeek: Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems. The post Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 20 Nov 2026 12:38:55 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft now automatically installs Windows 11 26H2 on unmanaged devices</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs/</guid>
-      <description>[News] BleepingComputer: Starting this week, Microsoft has begun automatically upgrading eligible devices that aren't managed by an IT department to Windows 11 26H2. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 12:14:28 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 12:08:20 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 12:08:20 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expressway Series Use of Hard-coded Credentials Vulnerability CVE-2026-123890 VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-129448 Apache Roller Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritiz</description>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>SBC Medical Group Data Breach Impacts Over 2 Million</title>
-      <link>https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/</guid>
-      <description>[News] SecurityWeek: Threat actors accessed databases containing customer information associated with clinics in Japan. The post SBC Medical Group Data Breach Impacts Over 2 Million appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 20 Nov 2026 11:36:51 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>F5 releases emergency patches for critical BIG-IP RCE flaws</title>
-      <link>https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/</guid>
-      <description>[News] BleepingComputer: US cybersecurity company F5 warned customers to patch five critical BIG-IP vulnerabilities that attackers can exploit to trigger denial-of-service (DoS) or gain remote code execution. [...]</description>
-      <pubDate>Fri, 20 Nov 2026 10:57:43 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>European Commission Confirms AI-Assisted Cyberattack Disrupted Services</title>
-      <link>https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/</guid>
-      <description>[News] SecurityWeek: The Commission took certain services offline to contain the incident, but it has no evidence of a data breach. The post European Commission Confirms AI-Assisted Cyberattack Disrupted Services appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 20 Nov 2026 10:51:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE</title>
-      <link>https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-132825, the bug is a heap-based buffer overflow that could lead to remote code execution (RCE). The post Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 20 Nov 2026 10:34:10 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>

@@ -416,14 +416,6 @@
       "published": "2026-10-14T16:00:00+00:00",
       "description": ""
     },
-    "cve:CVE-2026-0250": {
-      "title": "CVE-2026-0250 GlobalProtect App: Buffer Overflow Vulnerability during connection to Portal or Gateway (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0250",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-02T08:15:00+00:00",
-      "description": ""
-    },
     "cve:CVE-2025-52989": {
       "title": "2025-07 Security Bulletin: Junos OS and Junos OS Evolved: Annotate configuration command can be used for privilege escalation (CVE-2025-52989)",
       "url": "https://supportportal.juniper.net/s/article/2025-07-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-Annotate-configuration-command-can-be-used-for-privilege-escalation-CVE-2025-52989",
@@ -639,14 +631,6 @@
       "category": "Cloud",
       "published": "2026-10-08T19:44:26+00:00",
       "description": "Bulletin ID: 2026-131-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/08/2026 12:30 PM PDT Description: AWS CDK is an open source framework that allows customers to build cloud infrastructure using their favorite programming language (Python, Typescript, C#, Go). That infrastructure is then able to be deployed with AWS CDK command line commands to AWS CloudFormation. We identified CVE-2026-107608, which is an issue where Docker files could be configured to insert symlinked files into the output of the AWS CDK asset bundling process when it was invoked with a Docker file. When bundling an asset using AWS CDK with a docker file, prior to 2.267.0, it was possibl"
-    },
-    "cve:CVE-2026-103505": {
-      "title": "CVE-2026-103505 - Mount Option Injection in Amazon EFS CSI Driver",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-120-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-02T16:38:11+00:00",
-      "description": "Bulletin ID: 2026-120-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/01/2026 08:30 AM PDT Description: The Amazon EFS CSI Driver is a Container Storage Interface driver that allows Kubernetes clusters to use Amazon Elastic File System. We identified CVE-2026-103505, where an actor with PersistentVolume creation privileges can inject additional mount options through the mounttargetipmap volumeAttribute. Appending comma-separated values to a value inside that JSON map causes the mount utility to parse them as separate mount options. Impacted versions: >= v3.1.0 AND <= v3.4.2 Please refer to the article below for the most up-to-date and complete information rel"
     },
     "cve:CVE-2026-105812,CVE-2026-106032": {
       "title": "CVE-2026-105812 and CVE-2026-106032: Issue with Bedrock AgentCore Starter Toolkit - Import Agent Code Injection and SSRF",
@@ -7992,118 +7976,6 @@
       "published": "2026-10-21T23:12:55+00:00",
       "description": "Date: October 22, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 22, 2026\nInitial release\n\n\n\n \nThe CVE-ID tracking this issue: CVE-2026-114625 CVSSv3.1 Base Score: 9.9 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H) CVSSv4.0 Base Score: 9.4 (CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H) Common Weakness Enumeration: CWE-89 Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') This vulnerability is being tracked by BUG2043622\nDescrip ..."
     },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24814-security-advisory-0198": {
-      "title": "Security Advisory 0198",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24814-security-advisory-0198",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:32:39+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-102165 CVSSv3.1 Base Score: 7.5 (CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H)CVSSv4.0 Base Score: 7.7 (CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N)Common Weakness Enumeration: CWE-121: Stack-based Buffer Overflow This vulnerability is being tracked by BUG 1846910\nDescription\nOn affected Arista Wi-Fi access points, an unauthentica ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24813-security-advisory-0197": {
-      "title": "Security Advisory 0197",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24813-security-advisory-0197",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:32:19+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-102167 CVSSv3.1 Base Score: 7.5 (CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H)CVSSv4.0 Base Score: 9.0 (CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H)Common Weakness Enumeration: CWE-121: Stack-based Buffer Overflow This vulnerability is being tracked by BUG 1846909\nDescription\nOn affected Arista Wi-Fi access points, a memory corrup ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24812-security-advisory-0196": {
-      "title": "Security Advisory 0196",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24812-security-advisory-0196",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:31:57+00:00",
-      "description": "Date: October 6, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-102164 CVSSv3.1 Base Score: 3.1 (CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N)CVSSv4.0 Base Score: 2.3 (CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N)Common Weakness Enumeration: CWE-125: Out-of-bounds ReadThis vulnerability is being tracked by BUG1774082.\nDescription\nOn affected Arista access points configured with VXLAN tunnell ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24811-security-advisory-0195": {
-      "title": "Security Advisory 0195",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24811-security-advisory-0195",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:31:37+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-102163 CVSSv3.1 Base Score: 8.8 (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H)CVSSv4.0 Base Score: 8.7 (CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L)Common Weakness Enumeration: CWE-787: Out-of-bounds WriteThis vulnerability is being tracked by BUG 1774048\nDescription\nOn affected Arista access points with Wireless Intrusion Prevent ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24810-security-advisory-0194": {
-      "title": "Security Advisory 0194",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24810-security-advisory-0194",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:31:19+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nDescription\nTwo security vulnerabilities have been identified in Arista access point firmware affecting the Captive Portal feature. Both vulnerabilities allow an unauthenticated wireless client that is associated with a captive-portal-enabled SSID to crash the portal service with a single crafted HTTP request.\nAll of these issues were discovered internally by Arista, and the company is not  ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24808-security-advisory-0192": {
-      "title": "Security Advisory 0192",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24808-security-advisory-0192",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:30:40+00:00",
-      "description": "Date: October 6, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nDescription\nAll of the CVEs covered in this advisory affect only CloudVision-CUE on-premises. CV-CUE is Arista’s Wi-Fi management service and, in on-premises deployments, is hosted as a service on the CloudVision Portal on-premises platform. Customers running CV-CUE services should review the affected versions to assess their impact.\nThis issue was discovered internally by Arista, and th ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24809-security-advisory-0193": {
-      "title": "Security Advisory 0193",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24809-security-advisory-0193",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:30:40+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-102162 CVSSv3.1 Base Score: 8.8 (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H)CVSSv4.0 Base Score: 9.4 (CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H)Common Weakness Enumeration: CWE-121: Stack-based Buffer OverflowThis vulnerability is being tracked by BUG 1774040\nDescription\nOn affected Arista Wi-Fi access points with captive port ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24807-security-advisory-0191": {
-      "title": "Security Advisory 0191",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24807-security-advisory-0191",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:30:18+00:00",
-      "description": "Date: October 6, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-102156 CVSSv3.1 Base Score: 6.8 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N) CVSSv4.0 Base Score: 6.9 (CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N) Common Weakness Enumeration: CWE-74: Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')This vulnerability is being tracked by BUG 173 ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24806-security-advisory-0190": {
-      "title": "Security Advisory 0190",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24806-security-advisory-0190",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:29:51+00:00",
-      "description": "Date: October 6, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n\nDescription\nAll of the CVEs covered in this advisory affect only CloudVision-CUE on-premises. CV-CUE is Arista’s Wi-Fi management service and, in on-premises deployments, is hosted as a service on the CloudVision Portal on-premises platform. Customers running CV-CUE services should review the affected versions to assess their impact.\nThese issues were discovered internally by Arista, and ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24805-security-advisory-0189": {
-      "title": "Security Advisory 0189",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24805-security-advisory-0189",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:29:29+00:00",
-      "description": "Date: October 6, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n1.1\nOctober 13, 2026\nUpdated Resolution section to include the 2026.3.0 release\n\n\n\nDescription\nAll CVEs covered in this advisory affect platforms running CloudVision Portal (On-Premises), where insufficient validations in the Software Management Studio Software Repository and the Network Provisioning Image Repository could allow an authenticated remote attacker with specific permissio ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24804-security-advisory-0188": {
-      "title": "Security Advisory 0188",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24804-security-advisory-0188",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:29:01+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n1.1\nOctober 13, 2026\nUpdated Resolution section to include the 2026.3.0 release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-101153 CVSSv3.1 Base Score: 8.0 (CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H) CVSSv4.0 Base Score: 7.2 (CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H) Common Weakness Enumeration:CWE-22: Improper Limitation of a Pathname to a Restricted Directory ( ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24803-security-advisory-0187": {
-      "title": "Security Advisory 0187",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24803-security-advisory-0187",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:28:38+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n1.1\nOctober 13, 2026\nUpdated Resolution section to include the 2026.3.0 release\n\n\n\nDescription\nAll CVEs covered in this advisory affect CloudVision Portal (On-Premises), where specially crafted requests could result in user redirection to arbitrary URLs.\nThe below issues were discovered internally by Arista, and the company is not aware of any malicious exploitation of these vulnerabili ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24802-security-advisory-0186": {
-      "title": "Security Advisory 0186",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24802-security-advisory-0186",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:28:15+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n1.1\nOctober 13, 2026\nUpdated Resolution section to include the 2026.3.0 release\n\n\n\nDescription\nAll CVEs covered in this advisory affect platforms running CloudVision Portal (on-premises) where OpenID Connect (OIDC)-based single sign-on (SSO) is configured with an identity provider. OIDC SSO is an optional, explicitly configured authentication method. Deployments using non-OIDC SSO method ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24801-security-advisory-0185": {
-      "title": "Security Advisory 0185",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24801-security-advisory-0185",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-02T15:27:35+00:00",
-      "description": "Date: October 6, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 6, 2026\nInitial release\n\n\n1.1\nOctober 13, 2026\nUpdated Resolution section to include the 2026.3.0 release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-101158 CVSSv3.1 Base Score: 8.4 (CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H) CVSSv4.0 Base Score: 9.3 (CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H) Common Weakness Enumeration: CWE-79: Improper Neutralization of Input During Web Page Generation  ..."
-    },
     "url:https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets": {
       "title": "Binance warns of iOS flaw that could leak crypto wallet secrets",
       "url": "https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets/",
@@ -11837,7 +11709,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-11-21T15:56:34.222139+00:00",
+      "published": "2026-12-01T19:18:05.086536+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:9bf822a8bed6d8afc4bfdd64": {
@@ -14975,18 +14847,250 @@
       "category": "Cloud",
       "published": "2026-12-01T02:05:47.461597+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01": {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-01T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United S"
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02": {
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-01T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only stor"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01": {
+      "title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-01T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-x"
+    },
+    "url:https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "UK NCSC",
+      "category": "Security",
+      "published": "2026-12-01T12:00:00+00:00",
+      "description": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations."
+    },
+    "url:https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "source": "UK NCSC",
+      "category": "Security",
+      "published": "2026-12-01T12:00:00+00:00",
+      "description": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system": {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T18:07:57+00:00",
+      "description": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic": {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T17:50:15+00:00",
+      "description": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history": {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T16:10:33+00:00",
+      "description": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification": {
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T15:01:11+00:00",
+      "description": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected": {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T14:18:36+00:00",
+      "description": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday": {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T13:08:08+00:00",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud": {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T11:56:28+00:00",
+      "description": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies": {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T10:47:28+00:00",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn": {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T07:00:00+00:00",
+      "description": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]"
+    },
+    "url:https://www.securityweek.com/easydns-data-breach-impacts-customer-information": {
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T13:37:38+00:00",
+      "description": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks": {
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T13:27:50+00:00",
+      "description": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc": {
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T13:17:08+00:00",
+      "description": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation": {
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T11:22:16+00:00",
+      "description": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline": {
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T11:11:46+00:00",
+      "description": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching": {
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T10:59:57+00:00",
+      "description": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera": {
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T09:01:01+00:00",
+      "description": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns": {
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-01T06:56:20+00:00",
+      "description": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek ."
+    },
+    "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.1": {
+      "title": "OpenSSL 4.1.1",
+      "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.1",
+      "source": "OpenSSL Releases",
+      "category": "Infrastructure",
+      "published": "2026-12-01T14:14:19+00:00",
+      "description": "OpenSSL 4.1.1 is a security patch release.  The most severe CVE fixed in this release is Moderate. This release incorporates the following bug fixes and mitigations: Fixed ECH server name verification bypass after HelloRetryRequest . ( CVE-2026-120665 ) Fixed heap buffer overflow when re-encoding cached ASN.1 items above INT_MAX . ( CVE-2026-120667 ) Fixed unbounded memory growth in ECH transcript buffer from repeated ClientHello s. ( CVE-2026-123780 ) Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE"
+    },
+    "url:https://github.com/openssl/openssl/releases/tag/openssl-4.0.4": {
+      "title": "OpenSSL 4.0.4",
+      "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.0.4",
+      "source": "OpenSSL Releases",
+      "category": "Infrastructure",
+      "published": "2026-12-01T14:22:37+00:00",
+      "description": "OpenSSL 4.0.4 is a security patch release.  The most severe CVE fixed in this release is Moderate. This release incorporates the following bug fixes and mitigations: Fixed ECH server name verification bypass after HelloRetryRequest . ( CVE-2026-120665 ) Fixed heap buffer overflow when re-encoding cached ASN.1 items above INT_MAX . ( CVE-2026-120667 ) Fixed unbounded memory growth in ECH transcript buffer from repeated ClientHello s. ( CVE-2026-123780 ) Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE"
+    },
+    "url:https://github.com/openssl/openssl/releases/tag/openssl-3.5.10": {
+      "title": "OpenSSL 3.5.10",
+      "url": "https://github.com/openssl/openssl/releases/tag/openssl-3.5.10",
+      "source": "OpenSSL Releases",
+      "category": "Infrastructure",
+      "published": "2026-12-01T14:29:51+00:00",
+      "description": "OpenSSL 3.5.10 is a security patch release.  The most severe CVE fixed in this release is Low. This release incorporates the following bug fixes and mitigations: Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE-2026-84786 ) Fixed use of uninitialized stack data in QUIC automated peer detection. ( CVE-2026-88822 ) Fixed AES-GCM-SIV AAD forgery after a zero-length incremental AAD update. ( CVE-2026-88823 ) Fixed use-after-free on retransmitted QUIC CRYPTO frames. ( CVE-2026-95691 ) Fixed out-of-bounds "
+    },
+    "page:2acbb76b850bfe1229f1cd82": {
+      "title": "Megaport Updates — official page changed (review required)",
+      "url": "https://docs.megaport.com/whatsnew/",
+      "source": "Megaport Updates",
+      "category": "Network",
+      "published": "2026-12-01T19:18:05.086536+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:a64310fc49a7fd5392e4636d": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-01T19:18:05.086536+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:876cb116bfa5ab9a18b134a9": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-01T19:18:05.086536+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:b75b43a15885accda487a5c2": {
+      "title": "Sectigo Knowledge Base — official page changed (review required)",
+      "url": "https://www.sectigo.com/knowledge-base",
+      "source": "Sectigo Knowledge Base",
+      "category": "PKI",
+      "published": "2026-12-01T19:18:05.086536+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
-    "https://docs.megaport.com/whatsnew/": "2143df5ede96e0cff3c67142a9bd26070ef982338d489431a1b5a3e75b7c543b",
+    "https://docs.megaport.com/whatsnew/": "ce094ae8a395b11083235ffa5b6bed3cc47c21da3325f0b3b5e2e3ffa2a11c26",
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "6b7a0eaf162f491dc72ee7519d59f04f494d6d23e35cf9831e6d7c39a2f34b19",
-    "https://azure.status.microsoft/en-us/status": "d00a72232ec74ebc42fb984e17cad6cdb856ac3eea3eda54c6de1c8834a9d1aa",
-    "https://status.cloud.google.com/": "fb3f1913786236f79abdecfc7e03abb6de23b027f2e610ce2acbf1bda15b7aa9",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "faadf024fbc78e791c7a0b93dfbba220edfd494f7df5e385269f68dd6299f9ba",
+    "https://azure.status.microsoft/en-us/status": "f4f460ea723746c29400f1b191fb08a17440837e2c026950a4faa9b158cbe430",
+    "https://status.cloud.google.com/": "da4612177ddb974181b2d73d5b6dded81df2bc5515353d16afd411adeb273e23",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
-    "https://www.sectigo.com/knowledge-base": "30db804e9d16e9708221fff010e6cd3cd42b329190f38e067836efed0886e20b",
+    "https://www.sectigo.com/knowledge-base": "eb7e2feb41c7da3db8cba12d8e7416d81377cc763fd5478abddd28452bebe82e",
     "https://letsencrypt.org/blog/": "235843324d147c526083ae60a681c07e763a8148d5e44907be1c59283444c338",
     "https://www.godaddy.com/help/ssl-certificates-1000006": "482713561b5a08da478014c2bc6ccb3c9f2c3c41e2d43414573ba6c1ce50aa32"
   }
