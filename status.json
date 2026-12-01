@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-30T11:36:47.028102+00:00",
+  "last_run_utc": "2026-12-01T02:05:47.461597+00:00",
   "sources_successful": 23,
   "failures": [
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
@@ -64,7 +64,7 @@
       "source": "AWS Security",
       "mode": "rss",
       "status": "ok",
-      "entries_available": 31
+      "entries_available": 32
     },
     {
       "source": "BleepingComputer",
@@ -179,7 +179,7 @@
       "source": "Google Cloud Security Bulletins",
       "mode": "page-change",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "note": "Page monitoring only; no individual advisories extracted"
     },
     {
