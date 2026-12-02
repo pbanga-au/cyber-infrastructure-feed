@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-01T19:18:05.086536+00:00",
+  "last_run_utc": "2026-12-02T16:07:36.975280+00:00",
   "sources_successful": 23,
   "failures": [
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
@@ -64,7 +64,7 @@
       "source": "AWS Security",
       "mode": "rss",
       "status": "ok",
-      "entries_available": 32
+      "entries_available": 30
     },
     {
       "source": "BleepingComputer",
@@ -106,7 +106,7 @@
       "source": "Megaport Updates",
       "mode": "page-change",
       "status": "ok",
-      "changed": true,
+      "changed": false,
       "note": "Page monitoring only; no individual advisories extracted"
     },
     {

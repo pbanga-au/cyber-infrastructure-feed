@@ -5,8 +5,216 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:18:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:07:36 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Sectigo Knowledge Base — official page changed (review required)</title>
+      <link>https://www.sectigo.com/knowledge-base</link>
+      <guid isPermaLink="false">https://www.sectigo.com/knowledge-base</guid>
+      <description>[PKI] Sectigo Knowledge Base: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
+      <category>PKI</category>
+    </item>
+    <item>
+      <title>pCloud confirms hackers accessed encrypted password vaults</title>
+      <link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</guid>
+      <description>[News] BleepingComputer: pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 16:06:23 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
+      <link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</guid>
+      <description>[News] SecurityWeek: Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 14:40:38 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Mint Security Emerges From Stealth With $35 Million in Funding</title>
+      <link>https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</guid>
+      <description>[News] SecurityWeek: The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 14:24:38 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>2026 CISO Salary Report: Company Size Matters More Than AI</title>
+      <link>https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/</guid>
+      <description>[News] SecurityWeek: Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Chrome 158 Update Patches 229 Vulnerabilities</title>
+      <link>https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/</guid>
+      <description>[News] SecurityWeek: Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 13:59:24 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million</title>
+      <link>https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/</guid>
+      <description>[News] SecurityWeek: A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 13:11:38 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>WhatsApp blocks logins on iPhones running older iOS versions</title>
+      <link>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</guid>
+      <description>[News] BleepingComputer: WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]</description>
+      <pubDate>Wed, 02 Dec 2026 13:05:42 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>NCSC advises urgent action on migration to post-quantum cryptography</title>
+      <link>https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography</guid>
+      <description>[Security] UK NCSC: US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Outsourced IT? Make Cyber Essentials easier</title>
+      <link>https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier</guid>
+      <description>[Security] UK NCSC: A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Telegram, WhatsApp Urge Users to Immediately Update Older iPhones</title>
+      <link>https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/</guid>
+      <description>[News] SecurityWeek: Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 11:50:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat</title>
+      <link>https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/</guid>
+      <description>[News] SecurityWeek: Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 11:33:56 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>HPE warns of hardcoded credentials in Networking COP platform</title>
+      <link>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</guid>
+      <description>[News] BleepingComputer: Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 11:31:04 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance</title>
+      <link>https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/</guid>
+      <description>[News] SecurityWeek: AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 10:55:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round</title>
+      <link>https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</guid>
+      <description>[News] SecurityWeek: OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 10:47:13 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>FBI warns of scammers impersonating European venture capitalists</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</guid>
+      <description>[News] BleepingComputer: The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 10:16:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Google upgrades Android security and scam protection features</title>
+      <link>https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</guid>
+      <description>[News] BleepingComputer: Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 08:54:02 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Osaic Wealth Data Breach Affects 3.3 Million Individuals</title>
+      <link>https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/</guid>
+      <description>[News] SecurityWeek: The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 02 Dec 2026 08:15:56 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
+      <link>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</guid>
+      <description>[News] BleepingComputer: A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 21:59:05 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If an installation has no network access or uses a pinned or fallback runtime, it might not update on </description>
+      <pubDate>Tue, 01 Dec 2026 21:12:05 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
+      <description>[News] BleepingComputer: Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>UK probes suspected AI-powered cyberattack on pensions department</title>
+      <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
+      <description>[News] BleepingComputer: The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]</description>
+      <pubDate>Tue, 01 Dec 2026 19:59:41 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log directory that are readable by the database server process by supplying a crafted foreign table file name. Impacted versions: &lt; 1.5 Refer to the article for the most up-to-date and complete informati</description>
+      <pubDate>Tue, 01 Dec 2026 19:45:30 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -48,6 +256,14 @@
       <category>PKI</category>
     </item>
     <item>
+      <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
+      <link>https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</link>
+      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</guid>
+      <description>[News] Ars Technica Security: New algorithm is wildly impractical. Here's why it matters anyway.</description>
+      <pubDate>Tue, 01 Dec 2026 19:17:08 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
       <title>Canada says AI-driven attack breached its export permit system</title>
       <link>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</guid>
@@ -62,6 +278,35 @@
       <description>[News] BleepingComputer: Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]</description>
       <pubDate>Tue, 01 Dec 2026 17:50:15 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>Security Advisory 0230</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25241-security-advisory-0230</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25241-security-advisory-0230</guid>
+      <description>[Network] Arista Security: Date: December 1, 2026
+Advance Notice for Publication of Dec 08, 2026 Security Advisories Release
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 1, 2026
+Initial release
+
+
+
+Update Type:
+Informational
+Overview:
+As part of Arista’s ongoing commitment to security and transparency, Arista is providing advance notice for multiple Security Advisories scheduled for publication on December 8th, 2026.
+Background
+Recent enhancements to our vulnerability detection processes have resulted in  ...</description>
+      <pubDate>Tue, 01 Dec 2026 16:56:46 +0000</pubDate>
+      <category>Network</category>
     </item>
     <item>
       <title>Google lets users opt out of AI training on Search activity without disabling Search history</title>
@@ -2181,230 +2426,6 @@
       <guid isPermaLink="false">https://status.cloud.google.com/</guid>
       <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Sat, 21 Nov 2026 14:10:27 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 13:10:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 13:10:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>President Trump Taps Kirsten Davies as National Cyber Director</title>
-      <link>https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/</guid>
-      <description>[News] SecurityWeek: White House says the battle-tested cyber leader will drive an America First cyber strategy. The post President Trump Taps Kirsten Davies as National Cyber Director appeared first on SecurityWeek .</description>
-      <pubDate>Sat, 21 Nov 2026 13:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day</title>
-      <link>https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/</guid>
-      <description>[News] SecurityWeek: A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability. The post Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day appeared first on SecurityWeek .</description>
-      <pubDate>Sat, 21 Nov 2026 12:08:50 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 11:55:13 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 11:55:13 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 10:57:44 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 09:58:36 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 08:58:16 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 08:58:16 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 07:23:39 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 06:05:48 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 05:05:52 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 04:02:12 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 02:57:56 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 01:25:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 01:25:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 01:25:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 23:57:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 23:57:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)</title>
-      <link>https://security.paloaltonetworks.com/CVE-2026-123633</link>
-      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-123633</guid>
-      <description>[Network] Palo Alto Networks: </description>
-      <pubDate>Fri, 20 Nov 2026 23:00:00 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 22:58:04 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 22:58:04 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 21:59:06 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 21:59:06 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 21:59:06 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 21:01:24 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 20 Nov 2026 21:01:24 +0000</pubDate>
       <category>Cloud</category>
     </item>
   </channel>

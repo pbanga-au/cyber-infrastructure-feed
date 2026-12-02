@@ -584,14 +584,6 @@
       "published": "2026-10-09T15:56:44+00:00",
       "description": "Bulletin ID: 2026-132-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/09/2026 08:30 AM PDT Description: AWS Tools for PowerShell V5 lets developers and administrators manage their AWS services from the PowerShell scripting environment. We identified CVE-2026-107783, where insertion of sensitive information into log file in AWS Tools for PowerShell before 5.0.306 might allow local users to recover an IAM user's cleartext AWS Management Console password from command output and log artifacts. Impacted versions: <= v5.0.305 Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin."
     },
-    "cve:CVE-2026-103956,CVE-2026-103957,CVE-2026-103958": {
-      "title": "CVE-2026-103956, CVE-2026-103957, and CVE-2026-103958 - Issues in Loom for AWS",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-124-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-02T19:21:29+00:00",
-      "description": "Bulletin ID: 2026-124-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/02/2026 12:00 PM PDT Description: Loom is an AWS Labs open-source AI agent orchestration platform. We have identified and addressed three issues in Loom for AWS, described below. We recommend upgrading to the latest version (1.7.0) and ensuring any forked or derivative code is patched to incorporate the new fixes. - CVE-2026-103956 ‐ Authentication bypass in Loom for AWS (CWE-306, CWE-1188) An issue in the authentication dependency in Loom for AWS versions <1.6.1 allowed any network client to obtain full administrative authority over the agent control plane ‐ including registering tool serv"
-    },
     "cve:CVE-2026-115419": {
       "title": "CVE-2026-115419 - Unintended disclosure of data element to wrong session in Strands Agents SDK A2A Server",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-146-aws/",
@@ -711,14 +703,6 @@
       "category": "Cloud",
       "published": "2026-10-22T16:58:02+00:00",
       "description": "Bulletin ID: 2026-144-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/22/2026 09:30 AM PDT Description: Amazon Athena is an interactive query service that allows you to analyze data in Amazon S3 using standard SQL. We identified CVE-2026-115416, an issue in Amazon Athena engine version 3 query processing where incorrect authorization checks could have allowed an authenticated user to read AWS account identifiers and SQL statement text query metadata from other AWS accounts. Query results, and data stored in Amazon S3 or other data sources, were not accessible through this issue. Impacted versions: Amazon Athena engine version 3 Please refer to the article bel"
-    },
-    "cve:CVE-2026-104019": {
-      "title": "CVE-2026-104019 - OS command injection in the Studio Space startup script in Amazon SageMaker Distribution",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-125-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-02T20:25:48+00:00",
-      "description": "Bulletin ID: 2026-125-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/02/2026 13:00 PM PDT Description: Amazon SageMaker Unified Studio is an AWS service that unifies data, analytics, and AI development. It lets you find and access your organization's data and act on it with integrated, purpose-built tools. We identified CVE-2026-104019, an issue with the startup of SageMaker Spaces in SageMaker Unified Studio. The startup script in a SageMaker Space performs a network validation against all the available SageMaker connections in a project. Under certain conditions, improper sanitization of connection details during this validation could allow arbitrary code "
     },
     "cve:CVE-2026-109587,CVE-2026-109588": {
       "title": "CVE-2026-109587 & CVE-2026-109588 - Issue with FreeRTOS-Kernel",
@@ -1071,14 +1055,6 @@
       "category": "News",
       "published": "2026-10-05T22:26:35+00:00",
       "description": "Trust gaps in the new protocol spread malicious prompts from one agent to another."
-    },
-    "url:https://arstechnica.com/security/2026/10/apple-changes-full-disk-access-permissions-to-curb-abuse-from-ai-agents": {
-      "title": "Apple changes full-disk access permissions to curb abuse from AI agents",
-      "url": "https://arstechnica.com/security/2026/10/apple-changes-full-disk-access-permissions-to-curb-abuse-from-ai-agents/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-02T23:03:16+00:00",
-      "description": "Meta says FDA isn't sufficient to Muse reading messages. Apple begs to differ."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -15079,6 +15055,238 @@
       "category": "PKI",
       "published": "2026-12-01T19:18:05.086536+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "source": "UK NCSC",
+      "category": "Security",
+      "published": "2026-12-02T12:00:00+00:00",
+      "description": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition."
+    },
+    "url:https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier": {
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "source": "UK NCSC",
+      "category": "Security",
+      "published": "2026-12-02T12:00:00+00:00",
+      "description": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials."
+    },
+    "cve:CVE-2026-0250": {
+      "title": "CVE-2026-0250 GlobalProtect App: Buffer Overflow Vulnerability during connection to Portal or Gateway (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0250",
+      "source": "Palo Alto Networks",
+      "category": "Network",
+      "published": "2026-11-10T07:15:00+00:00",
+      "description": ""
+    },
+    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/25241-security-advisory-0230": {
+      "title": "Security Advisory 0230",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25241-security-advisory-0230",
+      "source": "Arista Security",
+      "category": "Network",
+      "published": "2026-12-01T16:56:46+00:00",
+      "description": "Date: December 1, 2026\nAdvance Notice for Publication of Dec 08, 2026 Security Advisories Release\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nDecember 1, 2026\nInitial release\n\n\n\nUpdate Type:\nInformational\nOverview:\nAs part of Arista’s ongoing commitment to security and transparency, Arista is providing advance notice for multiple Security Advisories scheduled for publication on December 8th, 2026.\nBackground\nRecent enhancements to our vulnerability detection processes have resulted in  ..."
+    },
+    "cve:CVE-2026-139820": {
+      "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-01T19:45:30+00:00",
+      "description": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log directory that are readable by the database server process by supplying a crafted foreign table file name. Impacted versions: < 1.5 Refer to the article for the most up-to-date and complete informati"
+    },
+    "cve:CVE-2026-137931,CVE-2026-137932,CVE-2026-137933,CVE-2026-137934,CVE-2026-137935": {
+      "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-01T21:12:05+00:00",
+      "description": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If an installation has no network access or uses a pinned or fallback runtime, it might not update on "
+    },
+    "url:https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults": {
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T16:06:23+00:00",
+      "description": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions": {
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T13:05:42+00:00",
+      "description": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials": {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T11:31:04+00:00",
+      "description": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists": {
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T10:16:28+00:00",
+      "description": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features": {
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T08:54:02+00:00",
+      "description": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates": {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T21:59:05+00:00",
+      "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors": {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T20:35:25+00:00",
+      "description": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department": {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-01T19:59:41+00:00",
+      "description": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]"
+    },
+    "url:https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model": {
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T14:40:38+00:00",
+      "description": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding": {
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T14:24:38+00:00",
+      "description": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai": {
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T14:00:00+00:00",
+      "description": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities": {
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T13:59:24+00:00",
+      "description": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million": {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T13:11:38+00:00",
+      "description": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones": {
+      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+      "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T11:50:57+00:00",
+      "description": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat": {
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T11:33:56+00:00",
+      "description": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance": {
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T10:55:11+00:00",
+      "description": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round": {
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T10:47:13+00:00",
+      "description": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals": {
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-02T08:15:56+00:00",
+      "description": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek ."
+    },
+    "url:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica Security",
+      "category": "News",
+      "published": "2026-12-01T19:17:08+00:00",
+      "description": "New algorithm is wildly impractical. Here's why it matters anyway."
+    },
+    "page:8e3b266dfb94279904b08713": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-02T16:07:36.975280+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:6dd49784f7fa11f1ad364aea": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-02T16:07:36.975280+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:5b52e15a191b9ab6f00aa6d5": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-02T16:07:36.975280+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:f4085e00828022546045543a": {
+      "title": "Sectigo Knowledge Base — official page changed (review required)",
+      "url": "https://www.sectigo.com/knowledge-base",
+      "source": "Sectigo Knowledge Base",
+      "category": "PKI",
+      "published": "2026-12-02T16:07:36.975280+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15086,11 +15294,11 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "faadf024fbc78e791c7a0b93dfbba220edfd494f7df5e385269f68dd6299f9ba",
-    "https://azure.status.microsoft/en-us/status": "f4f460ea723746c29400f1b191fb08a17440837e2c026950a4faa9b158cbe430",
-    "https://status.cloud.google.com/": "da4612177ddb974181b2d73d5b6dded81df2bc5515353d16afd411adeb273e23",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "cc791778f4ab82111f54ad8c0a9949bdb20c321078ca7c214444488336738c96",
+    "https://azure.status.microsoft/en-us/status": "ca703ec63380540c005d2d97b594654b08be0e5119dc6859b4b73272494304df",
+    "https://status.cloud.google.com/": "2ea053d9aa1d38a556f9277379cf12549f41c74ae12eac97184160d0bcc540e2",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
-    "https://www.sectigo.com/knowledge-base": "eb7e2feb41c7da3db8cba12d8e7416d81377cc763fd5478abddd28452bebe82e",
+    "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "235843324d147c526083ae60a681c07e763a8148d5e44907be1c59283444c338",
     "https://www.godaddy.com/help/ssl-certificates-1000006": "482713561b5a08da478014c2bc6ccb3c9f2c3c41e2d43414573ba6c1ce50aa32"
   }
