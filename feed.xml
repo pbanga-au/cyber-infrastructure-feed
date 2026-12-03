@@ -5,8 +5,232 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:07:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:10:34 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 03 Dec 2026 18:10:34 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 03 Dec 2026 18:10:34 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 03 Dec 2026 18:10:34 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
+      <link>https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</guid>
+      <description>[News] SecurityWeek: The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 16:51:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>GitHub History Exposes Two Years of Chinese Espionage Orders</title>
+      <link>https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/</guid>
+      <description>[News] SecurityWeek: The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 16:04:12 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
+      <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</guid>
+      <description>[News] BleepingComputer: ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
+      <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</guid>
+      <description>[News] BleepingComputer: Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 14:14:17 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</title>
+      <link>https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/</guid>
+      <description>[News] SecurityWeek: The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 13:51:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
+      <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
+      <description>[News] BleepingComputer: Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 13:30:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</title>
+      <link>https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/</guid>
+      <description>[News] SecurityWeek: Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 12:23:15 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Django Patches ‘Django4Shell’ Flaw Leading to RCE</title>
+      <link>https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/</guid>
+      <description>[News] SecurityWeek: Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 12:13:50 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Accenture Responds to INC Ransomware Group’s Data Theft Claims</title>
+      <link>https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/</guid>
+      <description>[News] SecurityWeek: Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 12:01:49 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cryptographic agility: part of your PQC migration</title>
+      <link>https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</guid>
+      <description>[Security] UK NCSC: Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>UK announces ransomware payment ban for public sector orgs</title>
+      <link>https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</guid>
+      <description>[News] BleepingComputer: The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 11:33:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>HPE Patches Critical Flaws in Central On-Premises Platform</title>
+      <link>https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/</guid>
+      <description>[News] SecurityWeek: Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 10:54:19 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</title>
+      <link>https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/</guid>
+      <description>[News] SecurityWeek: Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 10:32:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft: November Windows updates break Autodesk cloud sync</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/</guid>
+      <description>[News] BleepingComputer: Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]</description>
+      <pubDate>Thu, 03 Dec 2026 10:20:08 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Aikido Security’s Valuation Climbs to $4B With $370M Funding Round</title>
+      <link>https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/</guid>
+      <description>[News] SecurityWeek: The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 03 Dec 2026 09:29:48 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Port of Rotterdam Authority discloses data breach after cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</guid>
+      <description>[News] BleepingComputer: The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 09:08:34 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft: Recent Windows updates cause boot issues on some PCs</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</guid>
+      <description>[News] BleepingComputer: Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 07:25:58 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Osaic Wealth data breach impacts personal info of 3.3 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</guid>
+      <description>[News] BleepingComputer: Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 22:32:39 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: &gt;= 0.0.9 AND &lt; 0.1.10 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Wed, 02 Dec 2026 21:36:14 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</guid>
+      <description>[News] BleepingComputer: Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>New TZRat Android malware silently livestreams victims’ screens</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</guid>
+      <description>[News] BleepingComputer: A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 20:57:23 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: &lt; 0.2.0 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Wed, 02 Dec 2026 20:15:37 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</guid>
+      <description>[News] BleepingComputer: Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 19:30:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Foxconn confirms security breach after hackers demand $15 million</title>
+      <link>https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</guid>
+      <description>[News] BleepingComputer: Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 19:28:48 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</guid>
+      <description>[News] BleepingComputer: AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the "checkpoint web" and why AI agents need distinct identities, permissions, and accountability. [...]</description>
+      <pubDate>Wed, 02 Dec 2026 17:18:56 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -108,6 +332,14 @@
       <link>https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier</link>
       <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier</guid>
       <description>[Security] UK NCSC: A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Defense Critical Infrastructure Community Coordination Guide</title>
+      <link>https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide</link>
+      <guid isPermaLink="false">https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide</guid>
+      <description>[Security] CISA Advisories: Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It out</description>
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
     </item>
@@ -2077,14 +2309,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <category>News</category>
     </item>
     <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 14:58:32 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
       <title>Google Cloud Service Health — official page changed (review required)</title>
       <link>https://status.cloud.google.com/</link>
       <guid isPermaLink="false">https://status.cloud.google.com/</guid>
@@ -2202,230 +2426,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
       <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Sun, 22 Nov 2026 06:07:48 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 06:07:48 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 05:09:41 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 04:04:50 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 02:59:19 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 01:22:33 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 01:22:33 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says</title>
-      <link>https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/</guid>
-      <description>[News] SecurityWeek: The FBI is investigating an apparent hack of a national law enforcement database that it maintains. The post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek .</description>
-      <pubDate>Sun, 22 Nov 2026 00:53:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 23:50:04 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Rackspace Spot breach let hackers access customer Kubernetes secrets</title>
-      <link>https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/</guid>
-      <description>[News] BleepingComputer: Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]</description>
-      <pubDate>Sat, 21 Nov 2026 22:59:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 22:52:30 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 21:53:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 21:53:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 20:53:26 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 20:53:26 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 19:55:28 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 18:59:32 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 18:59:32 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Microsoft Entra Connect Health flaw exploited to steal tenant data</title>
-      <link>https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/</guid>
-      <description>[News] BleepingComputer: Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]</description>
-      <pubDate>Sat, 21 Nov 2026 18:01:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 17:53:11 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 17:53:11 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 16:57:13 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 16:57:13 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 15:56:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>BADBOX 3.0 botnet returns with record-breaking 40 billion daily ad requests</title>
-      <link>https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/</guid>
-      <description>[News] BleepingComputer: The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]</description>
-      <pubDate>Sat, 21 Nov 2026 15:17:27 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 14:59:43 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>FBI reportedly hacked again, this time targeting nationwide police database</title>
-      <link>https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/</guid>
-      <description>[News] BleepingComputer: FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between local, state, and federal law enforcement agencies. [...]</description>
-      <pubDate>Sat, 21 Nov 2026 14:26:04 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 14:10:27 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 21 Nov 2026 14:10:27 +0000</pubDate>
       <category>Cloud</category>
     </item>
   </channel>

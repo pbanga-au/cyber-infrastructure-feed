@@ -13277,7 +13277,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-11-22T14:58:32.627388+00:00",
+      "published": "2026-12-03T18:10:34.152843+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:249839882aba874eba187160": {
@@ -15287,6 +15287,230 @@
       "category": "PKI",
       "published": "2026-12-02T16:07:36.975280+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-02T12:00:00+00:00",
+      "description": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It out"
+    },
+    "url:https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": {
+      "title": "Cryptographic agility: part of your PQC migration",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "source": "UK NCSC",
+      "category": "Security",
+      "published": "2026-12-03T12:00:00+00:00",
+      "description": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace."
+    },
+    "cve:CVE-2026-141517": {
+      "title": "CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-02T20:15:37+00:00",
+      "description": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: < 0.2.0 Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-142134": {
+      "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-02T21:36:14+00:00",
+      "description": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: >= 0.0.9 AND < 0.1.10 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains": {
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T15:01:11+00:00",
+      "description": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants": {
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T14:14:17+00:00",
+      "description": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft": {
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T13:30:00+00:00",
+      "description": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs": {
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T11:33:14+00:00",
+      "description": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync": {
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T10:20:08+00:00",
+      "description": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info": {
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T09:08:34+00:00",
+      "description": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs": {
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T07:25:58+00:00",
+      "description": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people": {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T22:32:39+00:00",
+      "description": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials": {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T21:06:22+00:00",
+      "description": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens": {
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T20:57:23+00:00",
+      "description": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data": {
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T19:30:57+00:00",
+      "description": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million": {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T19:28:48+00:00",
+      "description": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web": {
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-02T17:18:56+00:00",
+      "description": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]"
+    },
+    "url:https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt": {
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T16:51:28+00:00",
+      "description": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders": {
+      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T16:04:12+00:00",
+      "description": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography": {
+      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T13:51:00+00:00",
+      "description": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso": {
+      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T12:23:15+00:00",
+      "description": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce": {
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T12:13:50+00:00",
+      "description": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims": {
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T12:01:49+00:00",
+      "description": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform": {
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T10:54:19+00:00",
+      "description": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections": {
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T10:32:11+00:00",
+      "description": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round": {
+      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-03T09:29:48+00:00",
+      "description": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek ."
+    },
+    "page:9af8786c48674b56246174fc": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-03T18:10:34.152843+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:13b8c14487d7d87db2c7a336": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-03T18:10:34.152843+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15294,9 +15518,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "cc791778f4ab82111f54ad8c0a9949bdb20c321078ca7c214444488336738c96",
-    "https://azure.status.microsoft/en-us/status": "ca703ec63380540c005d2d97b594654b08be0e5119dc6859b4b73272494304df",
-    "https://status.cloud.google.com/": "2ea053d9aa1d38a556f9277379cf12549f41c74ae12eac97184160d0bcc540e2",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "8f9f6d2a017407b8157c01890dd00aacce6faeae00dd6f0da8018474432905f4",
+    "https://azure.status.microsoft/en-us/status": "65ed66c19af3ac1f6ce34f2be7ba79555e22ac01c78f090664a4ed9358105fac",
+    "https://status.cloud.google.com/": "5233c30099ad5783e801dd5040ba0c998674c18000dbec3b52c1dc8598add2a5",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "235843324d147c526083ae60a681c07e763a8148d5e44907be1c59283444c338",
