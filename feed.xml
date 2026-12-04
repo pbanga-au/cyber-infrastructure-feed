@@ -5,8 +5,136 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:04:21 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Megaport Updates — official page changed (review required)</title>
+      <link>https://docs.megaport.com/whatsnew/</link>
+      <guid isPermaLink="false">https://docs.megaport.com/whatsnew/</guid>
+      <description>[Network] Megaport Updates: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/</guid>
+      <description>[News] BleepingComputer: Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 18:09:49 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</title>
+      <link>https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/</guid>
+      <description>[News] SecurityWeek: Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 15:13:53 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Vibe hacking: AI lowers the bar for tinkerers and attackers</title>
+      <link>https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</guid>
+      <description>[News] BleepingComputer: AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 15:00:10 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers use 820 YouTube videos to spread Roblox-themed malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</guid>
+      <description>[News] BleepingComputer: A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 14:15:23 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</title>
+      <link>https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</guid>
+      <description>[News] SecurityWeek: Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 13:18:36 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>OpenEMR healthcare software bugs exploited for credential theft</title>
+      <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</guid>
+      <description>[News] BleepingComputer: Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 13:05:24 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>DoorDash User Information Compromised in AI-Assisted Attack</title>
+      <link>https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/</guid>
+      <description>[News] SecurityWeek: The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 11:50:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Acquia Data Breach Puts Customer Credentials at Risk</title>
+      <link>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</guid>
+      <description>[News] SecurityWeek: The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 11:34:01 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</title>
+      <link>https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</guid>
+      <description>[News] SecurityWeek: Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 10:51:24 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers now exploiting critical Veeam flaws patched in August</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</guid>
+      <description>[News] BleepingComputer: Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 10:50:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>UK Advances Targeted Ransomware Payment Ban</title>
+      <link>https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</guid>
+      <description>[News] SecurityWeek: Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 10:42:06 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Meta faces massive EU fine over Facebook, Instagram scam ads</title>
+      <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</guid>
+      <description>[News] BleepingComputer: The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 09:44:22 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -2317,134 +2445,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <description>[News] SecurityWeek: If a session overwrite operation is interrupted, an attacker who controls the fresh data could trigger data deserialization and RCE. The post phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path appeared first on SecurityWeek .</description>
       <pubDate>Mon, 23 Nov 2026 13:58:07 +0000</pubDate>
       <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft testing fix for Windows 11 Bluetooth audio quality drops</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/</guid>
-      <description>[News] BleepingComputer: Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. [...]</description>
-      <pubDate>Mon, 23 Nov 2026 13:28:45 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw</title>
-      <link>https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/</guid>
-      <description>[News] SecurityWeek: Attackers abused a flaw in the GoodCloud remote management service to push malware to devices, and cleaning them requires new firmware. The post GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 13:26:22 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos</title>
-      <link>https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/</guid>
-      <description>[News] SecurityWeek: Dragos uncovered undetected intrusions at three AI inference providers using nearly two million prompts sent to AI services. The post AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 12:16:20 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Call center operator gets 8 years for helping scam 30,000 Americans</title>
-      <link>https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/</guid>
-      <description>[News] BleepingComputer: A Peruvian call center operator was sentenced to eight years in prison for helping steal millions of dollars from over 30,000 Spanish-speaking US residents in a years-long government-impersonation fraud scheme. [...]</description>
-      <pubDate>Mon, 23 Nov 2026 12:02:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-134624 N-able Mail Assure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and req</description>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>BadBox 3.0 Ad Fraud Operation Generating 40 Billion Daily Bid Requests Disrupted</title>
-      <link>https://www.securityweek.com/badbox-3-0-ad-fraud-operation-generating-40-billion-daily-bid-requests-disrupted/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/badbox-3-0-ad-fraud-operation-generating-40-billion-daily-bid-requests-disrupted/</guid>
-      <description>[News] SecurityWeek: Backdoors on low-cost consumer devices served modules for ad fraud and for turning devices into residential proxies. The post BadBox 3.0 Ad Fraud Operation Generating 40 Billion Daily Bid Requests Disrupted appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 11:44:18 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>SAP NetWeaver, Cisco Expressway Flaws Exploited in Attacks</title>
-      <link>https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/</guid>
-      <description>[News] SecurityWeek: Threat actors could exploit them to leak or modify server information and to execute commands as root. The post SAP NetWeaver, Cisco Expressway Flaws Exploited in Attacks appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 11:35:15 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CrowdStrike to Acquire Zscaler in $43.9 Billion Deal</title>
-      <link>https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/</guid>
-      <description>[News] SecurityWeek: CrowdStrike expects the combined company to have more than $10 billion in annual recurring revenue. The post CrowdStrike to Acquire Zscaler in $43.9 Billion Deal appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 11:31:44 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft confirms Windows printing issues affecting Forcepoint users</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/</guid>
-      <description>[News] BleepingComputer: Microsoft confirmed printing issues on systems running Forcepoint DLP software after installing the KB5132043 November 2026 Windows 11 hotpatch. [...]</description>
-      <pubDate>Mon, 23 Nov 2026 09:11:15 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISA flags critical Cisco RCE flaw as actively exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/</guid>
-      <description>[News] BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild. [...]</description>
-      <pubDate>Mon, 23 Nov 2026 07:44:19 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 23 Nov 2026 03:43:28 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 23 Nov 2026 03:43:28 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 22:28:05 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/</guid>
-      <description>[News] BleepingComputer: GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting backdoors and reverse shells giving remote access to infected devices. [...]</description>
-      <pubDate>Sun, 22 Nov 2026 18:45:37 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 16:57:27 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 15:55:44 +0000</pubDate>
-      <category>Cloud</category>
     </item>
   </channel>
 </rss>

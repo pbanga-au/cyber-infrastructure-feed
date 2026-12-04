@@ -12061,7 +12061,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-11-19T13:30:00.348473+00:00",
+      "published": "2026-12-04T19:04:21.374383+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:479e8e9594bbaf822fc3f8d3": {
@@ -15647,16 +15647,136 @@
       "category": "PKI",
       "published": "2026-12-04T09:41:16.154312+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings": {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T18:09:49+00:00",
+      "description": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers": {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T15:00:10+00:00",
+      "description": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware": {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T14:15:23+00:00",
+      "description": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft": {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T13:05:24+00:00",
+      "description": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august": {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T10:50:25+00:00",
+      "description": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads": {
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T09:44:22+00:00",
+      "description": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]"
+    },
+    "url:https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities": {
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T15:13:53+00:00",
+      "description": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday": {
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T13:18:36+00:00",
+      "description": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack": {
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T11:50:11+00:00",
+      "description": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk": {
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T11:34:01+00:00",
+      "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure": {
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T10:51:24+00:00",
+      "description": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban": {
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T10:42:06+00:00",
+      "description": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek ."
+    },
+    "page:e6b2d80364938ca76fbeaa6d": {
+      "title": "Megaport Updates — official page changed (review required)",
+      "url": "https://docs.megaport.com/whatsnew/",
+      "source": "Megaport Updates",
+      "category": "Network",
+      "published": "2026-12-04T19:04:21.374383+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:c0888a85f22d925f575f9107": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-04T19:04:21.374383+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:6a1db2b0a5dcdf050c5af43c": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-04T19:04:21.374383+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
-    "https://docs.megaport.com/whatsnew/": "ce094ae8a395b11083235ffa5b6bed3cc47c21da3325f0b3b5e2e3ffa2a11c26",
+    "https://docs.megaport.com/whatsnew/": "101971e9cff63af27de3a9acb23f641b392442c11b61b461246cc8417f6a9d99",
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "1239fd93d87d6741ee4cd2fac112b2df52352e7c51ff1ff4370e93a5ca5f4aa4",
-    "https://azure.status.microsoft/en-us/status": "dcc26c63cb4ea51dd870beb6ad35395213804ed9c1b300201ef9d59900e9412b",
-    "https://status.cloud.google.com/": "fb276ef11d6f605558a2ee89f1c8e8fb38d57516d7359c6a1e9984128cb69548",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "5d43ed0054100af0748379e2bb0ad3a653621807ae7a9e43b24cd2c98ea11947",
+    "https://azure.status.microsoft/en-us/status": "2458ffe7c26111045f87fbd58c8e676dd8a4f54bd0ce3fb309bf32f06e6047e1",
+    "https://status.cloud.google.com/": "7fe6aae98dbbf789a003d32f5a85c658cb68298fb736864d6f5adc300e83d1c9",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",
