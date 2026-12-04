@@ -5,8 +5,162 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:10:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:41:16 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Lets Encrypt Blog — official page changed (review required)</title>
+      <link>https://letsencrypt.org/blog/</link>
+      <guid isPermaLink="false">https://letsencrypt.org/blog/</guid>
+      <description>[PKI] Lets Encrypt Blog: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
+      <category>PKI</category>
+    </item>
+    <item>
+      <title>F5 Bets $700 Million on AI Agent Security With Zenity Deal</title>
+      <link>https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</guid>
+      <description>[News] SecurityWeek: This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 08:54:17 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Woolworths discloses data breach affecting up to 14 million Australians</title>
+      <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
+      <description>[News] BleepingComputer: Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 08:38:40 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Another Acronis Backup Plugin Zero-Day Exploited in Attacks</title>
+      <link>https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 04 Dec 2026 08:02:45 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
+      <link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</guid>
+      <description>[News] BleepingComputer: Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 07:37:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
+      <description>[News] BleepingComputer: DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Security Advisory 0231</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231</guid>
+      <description>[Network] Arista Security: Date: December 3, 2026
+ 
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 3, 2026
+Initial release
+
+
+
+Description
+Arista Networks is providing this security update in response to the following security vulnerabilities in nginx, an open-source software application widely deployed as a web server, reverse proxy, and load balancer for high-volume internet traffic management.
+This set of vulnerabilities were discovered by external security researchers and disclosed on the nginx official we ...</description>
+      <pubDate>Fri, 04 Dec 2026 00:35:18 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>The NSA's six steps to prepare for post-quantum cryptography</title>
+      <link>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</link>
+      <guid isPermaLink="false">https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</guid>
+      <description>[News] Ars Technica Security: Preparing for quantum-safe encryption means securing today's systems.</description>
+      <pubDate>Thu, 03 Dec 2026 22:46:16 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected. Impacted versions: &lt; &lt; 0.9.0 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Thu, 03 Dec 2026 22:14:57 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Fake Meta Ads Manager apps in App Store stole Facebook accounts</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/</guid>
+      <description>[News] BleepingComputer: Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 22:14:03 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>American Bar Association battles AI-powered cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</guid>
+      <description>[News] BleepingComputer: The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 21:39:06 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical vBulletin flaw lets attackers run commands without logging in</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</guid>
+      <description>[News] BleepingComputer: A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 21:04:26 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>NSA advises immediate transition to quantum-safe crypto. What you should know.</title>
+      <link>https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/</link>
+      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/</guid>
+      <description>[News] Ars Technica Security: Something is definitely afoot, but the NSA's vagueness makes it hard to know what.</description>
+      <pubDate>Thu, 03 Dec 2026 19:28:02 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</guid>
+      <description>[News] BleepingComputer: A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]</description>
+      <pubDate>Thu, 03 Dec 2026 19:21:39 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -108,6 +262,14 @@
       <link>https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</link>
       <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</guid>
       <description>[Security] UK NCSC: Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those ide</description>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
     </item>
@@ -2282,150 +2444,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
       <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Sun, 22 Nov 2026 15:55:44 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 15:55:44 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Cleverbridge warns hackers stole credit card numbers, CVVs in data breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/</guid>
-      <description>[News] BleepingComputer: E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]</description>
-      <pubDate>Sun, 22 Nov 2026 15:43:04 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Signal to block Siri, Gemini AI from capturing chats on iOS, Android</title>
-      <link>https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/</guid>
-      <description>[News] BleepingComputer: Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]</description>
-      <pubDate>Sun, 22 Nov 2026 15:15:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 14:58:32 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 14:07:49 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 14:07:49 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 13:08:04 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 13:08:04 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 11:53:51 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 11:53:51 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 10:56:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 10:56:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 09:57:44 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 09:57:44 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 08:58:22 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 07:24:49 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 07:24:49 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 22 Nov 2026 06:07:48 +0000</pubDate>
       <category>Cloud</category>
     </item>
   </channel>

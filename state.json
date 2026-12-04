@@ -11285,7 +11285,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-11-20T22:58:04.753555+00:00",
+      "published": "2026-12-04T09:41:16.154312+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:2e11ae0607a6997174089d1b": {
@@ -15511,6 +15511,142 @@
       "category": "Cloud",
       "published": "2026-12-03T18:10:34.152843+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-03T12:00:00+00:00",
+      "description": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those ide"
+    },
+    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231": {
+      "title": "Security Advisory 0231",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231",
+      "source": "Arista Security",
+      "category": "Network",
+      "published": "2026-12-04T00:35:18+00:00",
+      "description": "Date: December 3, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nDecember 3, 2026\nInitial release\n\n\n\nDescription\nArista Networks is providing this security update in response to the following security vulnerabilities in nginx, an open-source software application widely deployed as a web server, reverse proxy, and load balancer for high-volume internet traffic management.\nThis set of vulnerabilities were discovered by external security researchers and disclosed on the nginx official we ..."
+    },
+    "cve:CVE-2026-144226": {
+      "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-03T22:14:57+00:00",
+      "description": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected. Impacted versions: < < 0.9.0 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians": {
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T08:38:40+00:00",
+      "description": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks": {
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T07:37:14+00:00",
+      "description": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T01:08:48+00:00",
+      "description": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts": {
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T22:14:03+00:00",
+      "description": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack": {
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T21:39:06+00:00",
+      "description": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in": {
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T21:04:26+00:00",
+      "description": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules": {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-03T19:21:39+00:00",
+      "description": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]"
+    },
+    "url:https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal": {
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T08:54:17+00:00",
+      "description": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks": {
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-04T08:02:45+00:00",
+      "description": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek ."
+    },
+    "url:https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography": {
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "source": "Ars Technica Security",
+      "category": "News",
+      "published": "2026-12-03T22:46:16+00:00",
+      "description": "Preparing for quantum-safe encryption means securing today's systems."
+    },
+    "url:https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know": {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "source": "Ars Technica Security",
+      "category": "News",
+      "published": "2026-12-03T19:28:02+00:00",
+      "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what."
+    },
+    "page:0e07ab84167811cb911b95b8": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-04T09:41:16.154312+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:b3c096b38608b7fad3a2a1c1": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-04T09:41:16.154312+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:049fe79d30094aee6bcea3d0": {
+      "title": "Lets Encrypt Blog — official page changed (review required)",
+      "url": "https://letsencrypt.org/blog/",
+      "source": "Lets Encrypt Blog",
+      "category": "PKI",
+      "published": "2026-12-04T09:41:16.154312+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15518,12 +15654,12 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "8f9f6d2a017407b8157c01890dd00aacce6faeae00dd6f0da8018474432905f4",
-    "https://azure.status.microsoft/en-us/status": "65ed66c19af3ac1f6ce34f2be7ba79555e22ac01c78f090664a4ed9358105fac",
-    "https://status.cloud.google.com/": "5233c30099ad5783e801dd5040ba0c998674c18000dbec3b52c1dc8598add2a5",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "1239fd93d87d6741ee4cd2fac112b2df52352e7c51ff1ff4370e93a5ca5f4aa4",
+    "https://azure.status.microsoft/en-us/status": "dcc26c63cb4ea51dd870beb6ad35395213804ed9c1b300201ef9d59900e9412b",
+    "https://status.cloud.google.com/": "fb276ef11d6f605558a2ee89f1c8e8fb38d57516d7359c6a1e9984128cb69548",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
-    "https://letsencrypt.org/blog/": "235843324d147c526083ae60a681c07e763a8148d5e44907be1c59283444c338",
+    "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",
     "https://www.godaddy.com/help/ssl-certificates-1000006": "482713561b5a08da478014c2bc6ccb3c9f2c3c41e2d43414573ba6c1ce50aa32"
   }
 }
