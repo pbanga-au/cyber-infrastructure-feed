@@ -5,8 +5,56 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:04:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:47:47 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 05 Dec 2026 01:47:47 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 05 Dec 2026 01:47:47 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 05 Dec 2026 01:47:47 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>G.SKILL website hacked to distribute malware in software downloads</title>
+      <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
+      <description>[News] BleepingComputer: The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 21:56:42 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Chrome will stop trusting popular HTTPS certificates in March</title>
+      <link>https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</link>
+      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</guid>
+      <description>[News] Ars Technica Security: Google is suddenly hitting the gas on post-quantum HTTPS.</description>
+      <pubDate>Fri, 04 Dec 2026 20:09:20 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</guid>
+      <description>[News] BleepingComputer: Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]</description>
+      <pubDate>Fri, 04 Dec 2026 19:18:19 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -86,6 +134,14 @@
       <description>[News] BleepingComputer: Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]</description>
       <pubDate>Fri, 04 Dec 2026 13:05:24 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Fe</description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
     </item>
     <item>
       <title>DoorDash User Information Compromised in AI-Assisted Attack</title>
@@ -2388,62 +2444,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/</guid>
       <description>[News] BleepingComputer: LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. [...]</description>
       <pubDate>Mon, 23 Nov 2026 18:38:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>GlobeTopper loses $2.5 million after hackers steal $70k in gift cards</title>
-      <link>https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/</guid>
-      <description>[News] BleepingComputer: A cyberattack disrupted operations at B2B top-up solutions provider GlobeTopper, causing an estimated $2.5 million in lost revenue, while the attacker redeemed digital gift cards worth $70,000. [...]</description>
-      <pubDate>Mon, 23 Nov 2026 16:50:01 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms</title>
-      <link>https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/</guid>
-      <description>[News] SecurityWeek: Microsoft closed an Azure API Management flaw exploited to target secrets at Norwegian energy companies, with other sectors also affected. The post Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 15:47:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>N-able Patches Critical Flaw Disclosed After Mail Assure Cyberattack</title>
-      <link>https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/</guid>
-      <description>[News] SecurityWeek: The company has restored access to the affected services and continues to monitor the affected environments. The post N-able Patches Critical Flaw Disclosed After Mail Assure Cyberattack appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 15:06:49 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AI Agents Are Creating a Shared Responsibility Gap</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/</guid>
-      <description>[News] BleepingComputer: AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manage agent identities, permissions, and accountability. [...]</description>
-      <pubDate>Mon, 23 Nov 2026 15:00:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 23 Nov 2026 14:39:56 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 23 Nov 2026 14:39:56 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path</title>
-      <link>https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/</guid>
-      <description>[News] SecurityWeek: If a session overwrite operation is interrupted, an attacker who controls the fresh data could trigger data deserialization and RCE. The post phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 23 Nov 2026 13:58:07 +0000</pubDate>
       <category>News</category>
     </item>
   </channel>

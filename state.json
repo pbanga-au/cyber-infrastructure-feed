@@ -1048,14 +1048,6 @@
       "published": "2026-10-06T12:21:53+00:00",
       "description": "The reports of OpenAI agents harming third-party sites keep coming."
     },
-    "url:https://arstechnica.com/security/2026/10/vulnerability-in-agents-from-google-and-others-exposes-structural-flaw-in-mcp": {
-      "title": "MCP for agent-to-agent comms may be the riskiest protocol you've never heard of",
-      "url": "https://arstechnica.com/security/2026/10/vulnerability-in-agents-from-google-and-others-exposes-structural-flaw-in-mcp/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-05T22:26:35+00:00",
-      "description": "Trust gaps in the new protocol spread malicious prompts from one agent to another."
-    },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
       "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.0",
@@ -11653,7 +11645,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-11-18T16:12:42.535104+00:00",
+      "published": "2026-12-05T01:47:47.019214+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:8959df8e217ef721bc9425e5": {
@@ -15767,6 +15759,54 @@
       "category": "Cloud",
       "published": "2026-12-04T19:04:21.374383+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog": {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-04T12:00:00+00:00",
+      "description": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Fe"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads": {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T21:56:42+00:00",
+      "description": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents": {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T19:18:19+00:00",
+      "description": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+    },
+    "url:https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march": {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "source": "Ars Technica Security",
+      "category": "News",
+      "published": "2026-12-04T20:09:20+00:00",
+      "description": "Google is suddenly hitting the gas on post-quantum HTTPS."
+    },
+    "page:bfc632a83b332234af8ee4a5": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-05T01:47:47.019214+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:24190fc98a75fd0727cd8d52": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-05T01:47:47.019214+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15774,9 +15814,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "5d43ed0054100af0748379e2bb0ad3a653621807ae7a9e43b24cd2c98ea11947",
-    "https://azure.status.microsoft/en-us/status": "2458ffe7c26111045f87fbd58c8e676dd8a4f54bd0ce3fb309bf32f06e6047e1",
-    "https://status.cloud.google.com/": "7fe6aae98dbbf789a003d32f5a85c658cb68298fb736864d6f5adc300e83d1c9",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "459152abcde59eb3619ed4df2f4cde72221b2b63fde0d460b5bd8f4fcaecc8fd",
+    "https://azure.status.microsoft/en-us/status": "d417f40ebeb8e4d35d57d2beb4eee23a1efbc8abf986cc369d58bc952372ab6d",
+    "https://status.cloud.google.com/": "3b704547ff7500fbe127d48649a9bcbdb29db851cfcedd653ef40ea1cbd460f8",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",
