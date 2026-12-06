@@ -15895,6 +15895,46 @@
       "category": "Cloud",
       "published": "2026-12-06T08:52:19.387926+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks": {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-06T17:23:14+00:00",
+      "description": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data": {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-06T15:13:25+00:00",
+      "description": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+    },
+    "page:594a9a85b15f178691b65676": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-06T17:53:04.042182+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:2fc5a5bd8e0496274e4bc909": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-06T17:53:04.042182+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:95e8855c27e2d108593115fb": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-06T17:53:04.042182+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15902,9 +15942,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "16a2b3f83f1e0341f574e3d1ebf5706530a343fb94ba62ac684ef9fd5ce408c9",
-    "https://azure.status.microsoft/en-us/status": "5d6ac366a19604d48ca95944f203be43cb9bad01b5ad5e5d942b810929118b1a",
-    "https://status.cloud.google.com/": "88956f551e0f592cbcffb62109909cd59eaf25d9c1758f753be084797cf21191",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "7885214ca3b8b953dec46a75a3b7094555e8b6b37b2ec677fb13f19835294d22",
+    "https://azure.status.microsoft/en-us/status": "4f2af6657bbcac05f04b5f4051886ab1d2433b3bb4dc2daf62fb48f6303c4d48",
+    "https://status.cloud.google.com/": "023e5d3a24e4560c70e2298d5b6d149e75e657123df1e9066026bd7abaeb1c9f",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",

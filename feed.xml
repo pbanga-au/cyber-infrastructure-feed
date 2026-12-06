@@ -5,8 +5,48 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:52:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:53:04 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 06 Dec 2026 17:53:04 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 06 Dec 2026 17:53:04 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 06 Dec 2026 17:53:04 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>FBI urges automated defenses against AI-powered cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</guid>
+      <description>[News] BleepingComputer: The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]</description>
+      <pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Monash IVF data breach exposes fertility, patient data</title>
+      <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</guid>
+      <description>[News] BleepingComputer: Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]</description>
+      <pubDate>Sun, 06 Dec 2026 15:13:25 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2405,46 +2445,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Tue, 24 Nov 2026 12:31:35 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 24 Nov 2026 12:31:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Amazon says hackers' AI agents found and exploited 0-day with little human input</title>
-      <link>https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/</guid>
-      <description>[News] Ars Technica Security: The Cairn AI framework is proving to be a boon for defenders and attackers.</description>
-      <pubDate>Tue, 24 Nov 2026 12:30:05 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems</title>
-      <link>https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/</guid>
-      <description>[News] SecurityWeek: OpenAI and Cisco’s Shirudo uses AI-generated shields to block Linux exploits while patches are prepared, but it’s not yet production-ready. The post OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 12:20:41 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Familiar weaknesses, exploited faster: defending against agentic cyber attacks</title>
-      <link>https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</guid>
-      <description>[Security] UK NCSC: How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.</description>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Introducing CORNERSTONE: delivering external services for the NCSC</title>
-      <link>https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</guid>
-      <description>[Security] UK NCSC: The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.</description>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
     </item>
   </channel>
 </rss>
