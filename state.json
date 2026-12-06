@@ -616,14 +616,6 @@
       "published": "2026-10-08T19:44:26+00:00",
       "description": "Bulletin ID: 2026-131-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/08/2026 12:30 PM PDT Description: AWS CDK is an open source framework that allows customers to build cloud infrastructure using their favorite programming language (Python, Typescript, C#, Go). That infrastructure is then able to be deployed with AWS CDK command line commands to AWS CloudFormation. We identified CVE-2026-107608, which is an issue where Docker files could be configured to insert symlinked files into the output of the AWS CDK asset bundling process when it was invoked with a Docker file. When bundling an asset using AWS CDK with a docker file, prior to 2.267.0, it was possibl"
     },
-    "cve:CVE-2026-105812,CVE-2026-106032": {
-      "title": "CVE-2026-105812 and CVE-2026-106032: Issue with Bedrock AgentCore Starter Toolkit - Import Agent Code Injection and SSRF",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-127-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-06T20:41:24+00:00",
-      "description": "Bulletin ID: 2026-127-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/06/2026 13:30 PM PDT Description: bedrock-agentcore-starter-toolkit is an AWS-maintained open-source Python package, distributed via GitHub and PyPI, that provides a command-line interface for importing Amazon Bedrock Agents into local development environments. We identified CVE-2026-105812, a code injection issue that could allow arbitrary code execution when a specially crafted agent is imported and subsequently run or deployed, and CVE-2026-106032, an external reference handling issue that could cause unintended network requests or local file access during agent import. Affected versions"
-    },
     "cve:CVE-2026-110812": {
       "title": "CVE-2026-110812 - Deserialization of untrusted data in the Gremlin graph-import path in Amazon Neptune",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-136-aws/",
@@ -1023,14 +1015,6 @@
       "category": "News",
       "published": "2026-10-08T19:57:17+00:00",
       "description": "Free SSL/TLS certificate lifetimes reduce to 64 days in February."
-    },
-    "url:https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services": {
-      "title": "Hackers obtain counterfeit TLS certificates for Google and other large services",
-      "url": "https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-06T19:21:14+00:00",
-      "description": "Compromise of 3 domain registries allows hackers to walk off with unauthorized certs."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -15847,6 +15831,46 @@
       "category": "Cloud",
       "published": "2026-12-05T19:15:37.958971+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers": {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-05T20:33:30+00:00",
+      "description": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet": {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-05T19:29:11+00:00",
+      "description": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+    },
+    "page:796bbca8d87ddb2db3d24a21": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-06T00:59:59.444143+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:bf20fde5bfbc23cbc7b63976": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-06T00:59:59.444143+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:c85db81483ba0540501fbfac": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-06T00:59:59.444143+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15854,9 +15878,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "2f52b36cc9f34f19305cb3a4d825afef643d3e1e41090d08cba7bb5a016e9cf2",
-    "https://azure.status.microsoft/en-us/status": "24acdcdd773750972d49b28b060d9061978ce620a32979cd6050d196fd11eeb9",
-    "https://status.cloud.google.com/": "37741bccaf65334f3f7379859403f510f32efe14c4e011fb0c6e63d06c6181d7",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "4d77226fd2d51296985fc8343926a5916952f20b3558ffd9b85d9a749b882a59",
+    "https://azure.status.microsoft/en-us/status": "50ef6b2e98a19ce4b22d0a2f24f75480eb02577fc873b06657ee9893c9d6e7c1",
+    "https://status.cloud.google.com/": "f14b8001e9b6f55a7cc3f2ab2563fcf495040658d42fa0787cdf56d9377e3c1e",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",

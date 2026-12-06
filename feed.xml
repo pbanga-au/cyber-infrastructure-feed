@@ -5,8 +5,48 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:15:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:59:59 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 06 Dec 2026 00:59:59 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 06 Dec 2026 00:59:59 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 06 Dec 2026 00:59:59 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Mixpanel discloses new security breach impacting customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</guid>
+      <description>[News] BleepingComputer: Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]</description>
+      <pubDate>Sat, 05 Dec 2026 20:33:30 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</guid>
+      <description>[News] BleepingComputer: Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]</description>
+      <pubDate>Sat, 05 Dec 2026 19:29:11 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -2405,46 +2445,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code. The following versions of Schneider Electric EcoStruxure Power Build Rapsody software are affected: EcoStruxure Power B</description>
       <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
-    </item>
-    <item>
-      <title>AutomationDirect C-More EA9 Programming Software</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA9 Programming Software are affected: C-More EA9 Programming Software &lt;=V6.80 (CVE-2026-127280) CVSS Vendor Equipment v3 7.8 AutomationDirect C-More EA9 Programming Software 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United State</description>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO</title>
-      <link>https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/</guid>
-      <description>[News] SecurityWeek: Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 11:50:21 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking</title>
-      <link>https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/</guid>
-      <description>[News] SecurityWeek: Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 10:44:44 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine</title>
-      <link>https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/</guid>
-      <description>[News] SecurityWeek: The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 10:35:04 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 24 Nov 2026 02:13:42 +0000</pubDate>
-      <category>Cloud</category>
     </item>
   </channel>
 </rss>
