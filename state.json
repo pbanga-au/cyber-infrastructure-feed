@@ -15871,6 +15871,30 @@
       "category": "Cloud",
       "published": "2026-12-06T00:59:59.444143+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:9c8fc6459cc822c8fd280336": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-06T08:52:19.387926+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:076f41af6563b51ef9011594": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-06T08:52:19.387926+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:25a0798da4ac50180c1d2386": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-06T08:52:19.387926+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15878,9 +15902,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "4d77226fd2d51296985fc8343926a5916952f20b3558ffd9b85d9a749b882a59",
-    "https://azure.status.microsoft/en-us/status": "50ef6b2e98a19ce4b22d0a2f24f75480eb02577fc873b06657ee9893c9d6e7c1",
-    "https://status.cloud.google.com/": "f14b8001e9b6f55a7cc3f2ab2563fcf495040658d42fa0787cdf56d9377e3c1e",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "16a2b3f83f1e0341f574e3d1ebf5706530a343fb94ba62ac684ef9fd5ce408c9",
+    "https://azure.status.microsoft/en-us/status": "5d6ac366a19604d48ca95944f203be43cb9bad01b5ad5e5d942b810929118b1a",
+    "https://status.cloud.google.com/": "88956f551e0f592cbcffb62109909cd59eaf25d9c1758f753be084797cf21191",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",
