@@ -15967,6 +15967,38 @@
       "category": "Cloud",
       "published": "2026-12-07T00:14:13.169843+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day": {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-07T07:48:45+00:00",
+      "description": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek ."
+    },
+    "page:44b3513a89b34ca08467d125": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-07T08:22:39.385364+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:523f359a3efe451bb95111c6": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-07T08:22:39.385364+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:02dcf80a0d25ff825522d0d2": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-07T08:22:39.385364+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -15974,9 +16006,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "931b4a15e4f7bc96ada2c5a5ba5cda9e8375775d2eaee1cef2e02bf03a8b0e3b",
-    "https://azure.status.microsoft/en-us/status": "ba56a852ad1ef17b6d5fac34724683a2c4d2438bfb81f713ea13bfee76ad55d4",
-    "https://status.cloud.google.com/": "4b747ce2637b95e2cdfc98e42de6cfd4a89d6a19bbeb5b3b14fb2603492f7bb2",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "563c34095ad893b4ce7740f9fbca277aa0677ca92c8117506d85e6d41d69b0e1",
+    "https://azure.status.microsoft/en-us/status": "097ea4f93fd433fba8e8aaf85803e91a4fcc50c9ee0dfc161bed2ca70d190e7a",
+    "https://status.cloud.google.com/": "a43fcc6aa5c89d79e925b681bb797019353487433da81d560c9e17bc4b27698d",
     "https://cloud.google.com/support/bulletins": "c7d5e8146206abe3164ef7c286b989b0efa593131cc27ac2d3dc2f92bb22845f",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",
