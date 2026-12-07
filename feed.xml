@@ -5,8 +5,56 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:53:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:14:13 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 07 Dec 2026 00:14:13 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 07 Dec 2026 00:14:13 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 07 Dec 2026 00:14:13 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
+      <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
+      <description>[News] BleepingComputer: An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]</description>
+      <pubDate>Sun, 06 Dec 2026 21:27:55 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Liberty Mutual investigates data breach after hackers email customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</guid>
+      <description>[News] BleepingComputer: Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]</description>
+      <pubDate>Sun, 06 Dec 2026 21:01:30 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Principal Financial Group hit by cyberattack, takes systems offline</title>
+      <link>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</guid>
+      <description>[News] BleepingComputer: Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]</description>
+      <pubDate>Sun, 06 Dec 2026 18:36:49 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2397,54 +2445,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <description>[News] BleepingComputer: AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise and improve software resilience. [...]</description>
       <pubDate>Tue, 24 Nov 2026 15:01:11 +0000</pubDate>
       <category>News</category>
-    </item>
-    <item>
-      <title>European Commission Uncovers Data Breach in Cyberattack Investigation</title>
-      <link>https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/</guid>
-      <description>[News] SecurityWeek: Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October. The post European Commission Uncovers Data Breach in Cyberattack Investigation appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 14:49:59 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Check Point Security Management Servers Hacked in AI-Assisted Campaign</title>
-      <link>https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/</guid>
-      <description>[News] SecurityWeek: The attacks were launched from 99 IP addresses and targeted organizations across multiple industries and countries. The post Check Point Security Management Servers Hacked in AI-Assisted Campaign appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 14:21:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>McDonald's Japan data breach exposes customer location information</title>
-      <link>https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/</guid>
-      <description>[News] BleepingComputer: McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]</description>
-      <pubDate>Tue, 24 Nov 2026 14:09:37 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>New Shirudo tool uses AI to shield unpatched Linux systems from exploits</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/</guid>
-      <description>[News] BleepingComputer: OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]</description>
-      <pubDate>Tue, 24 Nov 2026 13:34:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Anthropic Expands Enterprise Safeguards for Detecting AI Misuse</title>
-      <link>https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</guid>
-      <description>[News] SecurityWeek: EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 24 Nov 2026 13:30:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 24 Nov 2026 12:31:35 +0000</pubDate>
-      <category>Cloud</category>
     </item>
   </channel>
 </rss>
