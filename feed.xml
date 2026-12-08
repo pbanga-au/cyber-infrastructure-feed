@@ -5,8 +5,487 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:12:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:29:03 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 08 Dec 2026 20:29:03 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 08 Dec 2026 20:29:03 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
+      <link>https://cloud.google.com/support/bulletins</link>
+      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
+      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 08 Dec 2026 20:29:03 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: &gt;= 13.3.0 AND &lt; 13.7.4 Refer to the article for the most up-to-date and co</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:26 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Microsoft releases Windows 10 KB5134642 extended security update</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</guid>
+      <description>[News] BleepingComputer: Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 19:55:16 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft president says AI models converse using "language" humans don't understand</title>
+      <link>https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</link>
+      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</guid>
+      <description>[News] Ars Technica Security: Executive floats pre-release testing or halting of models "deemed too dangerous."</description>
+      <pubDate>Tue, 08 Dec 2026 19:44:47 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Texas Workforce Commission down for days amid account hijack reports</title>
+      <link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</guid>
+      <description>[News] BleepingComputer: The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing "emergency maintenance." The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 19:34:56 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</guid>
+      <description>[News] BleepingComputer: Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 19:03:53 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</title>
+      <link>https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</guid>
+      <description>[News] SecurityWeek: Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 18:58:50 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>New macOS malware hides remote access behind virtual display</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
+      <description>[News] BleepingComputer: A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 18:55:03 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</guid>
+      <description>[News] BleepingComputer: Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 18:41:02 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Nestlé investigates cyberattack claimed by two hacking groups</title>
+      <link>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</guid>
+      <description>[News] BleepingComputer: Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 16:41:24 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
+      <link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</guid>
+      <description>[News] SecurityWeek: The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 16:29:40 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity</title>
+      <link>https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</guid>
+      <description>[News] SecurityWeek: As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
+      <link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</guid>
+      <description>[News] SecurityWeek: The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 15:02:56 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</guid>
+      <description>[News] BleepingComputer: Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>HashiCorp Restricts Software Releases Following Cyberattack</title>
+      <link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</guid>
+      <description>[News] SecurityWeek: Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 13:29:32 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Security Advisory 0239</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25286-security-advisory-0239</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25286-security-advisory-0239</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+The CVE-ID tracking this issue: CVE-2026-136818 CVSSv3.1 Base Score: 6.5 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L) CVSSv4.0 Base Score: 6.3 (CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:L/SI:L/SA:N) Common Weakness Enumeration: CWE-636 Not Failing Securely This vulnerability is being tracked by NGFW-15939 and NGFW-16090
+ 
+Description
+A license-state handling vulnerability exi ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:01:37 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0238</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+The CVE-ID tracking this issue: CVE-2026-136817 CVSSv3.1 Base Score: 7.2 (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H) CVSSv4.0 Base Score: 8.6 (CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N) Common Weakness Enumeration: CWE-78: Improper Neutralization of Special Elements used in an OS Command This vulnerability is being tracked by NGFW-15694
+Description
+On affected ver ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:01:35 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0237</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+Description
+Several vulnerabilities exist for the Arista Edge Threat Management - Arista NG Firewall (NGFW). On affected platforms, exploitation requirements and potential impacts apply to general application functionality and are described below.
+These issues were reported externally by Ronan Kervella from Bishop Fox, and Arista is not aware of any malicious exploitation of these vulnera ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:01:25 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0236</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+The CVE-ID tracking this issue: CVE-2026-136811 CVSSv3.1 Base Score: 8.8 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H) CVSSv4.0 Base Score: 8.7 (CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N) Common Weakness Enumeration: CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')This vulnerability is being tracked by BUG 1893979
+Des ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:01:15 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0235</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+Description
+Multiple vulnerabilities were discovered in DANZ Monitoring Fabric (DMF) Recorder Node (RN) and Service Node (SN). One vulnerability (CVE-2026-136806) affects only the RN during general usage, and another vulnerability (CVE-2026-136808) affects only the SN when sFlow aggregation is in use. There is one additional vulnerability (CVE-2026-136807) which affects both the RN and SN  ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:01:05 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0234</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25281-security-advisory-0234</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25281-security-advisory-0234</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+The CVE-ID tracking this issue: CVE-2026-136805 CVSSv3.1 Base Score: 8.1 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:L) CVSSv4.0 Base Score: 9.1 (CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L) Common Weakness Enumeration: CWE-306: Missing Authentication for Critical Function This vulnerability is being tracked by BUG 1701032, BUG 1701495, BUG 1701551
+Description
+On affec ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:55 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0233</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25280-security-advisory-0233</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25280-security-advisory-0233</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+Description
+These vulnerabilities were discovered on the Arista DANZ Monitoring Fabric (DMF) Analytics Node (AN) appliance. On affected platforms, exploitation requirements and potential impacts apply to Kibana and ElasticSearch alert features and are described below.
+These issues were discovered internally by Arista, and the company is not aware of any malicious exploitation of these vul ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:35 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Security Advisory 0232</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25279-security-advisory-0232</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25279-security-advisory-0232</guid>
+      <description>[Network] Arista Security: Date: December 8, 2026
+
+
+
+Revision
+Date
+Changes
+
+
+1.0
+December 8, 2026
+Initial release
+
+
+
+The CVE-ID tracking this issue: CVE-2026-136809 CVSSv3.1 Base Score: 9.0 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H) CVSSv4.0 Base Score: 7.1 (CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:H/SI:H/SA:H) Common Weakness Enumeration: CWE-295: Improper Certificate Validation This vulnerability is being tracked by BUG 1172538
+Description
+The vulnerability affects both CloudVision Port ...</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:16 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Siemens Mendix OIDC Provider</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Mendix OIDC Provider (Mendix 10 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 11 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 9 compatible) vers:intdot/&lt;4.3.0 (CVE-2026-124981) CVSS Vendor Equipment v3 8.7 Siemens Mendix OIDC Provider (Mendix 10 compatible) 1 Vulnerability Improper Verification of Cryptographic Signa</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>CISA Malcolm</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264) CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 Vulnerabilities Generation of Error Message Containing Sensitive Information, Unintended Proxy or Intermediary ('Confused Deputy'), Improper Certificate Validation, Improper Neutralization of Input Dur</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Hitachi Energy RTU500 series CMU</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/&gt;=13.5.1|&lt;=13.5.4, vers:RTU500_series_CMU_Firmware/&gt;=13.6.1|&lt;=13.6.3, vers:RTU500_series_CMU_Firmware/&gt;=13.7.1|&lt;=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/&gt;=13.8.1|&lt;=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/&gt;=12.7.1|&lt;=1</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Desigo CC, Siveillance Control</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as "Java4Shell" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI -</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>CEFALY Connected</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certa</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Industrial Edge Management Pro/Virtual</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI - Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded() - A JIT-compiled decoder Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens I</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Schneider Electric Oracle Java SE and OpenJDK</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below may risk compromise of the affected products, which could result in takeover of the affected Java c</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Mendix Runtime</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens Mendix Runtime are affected: Mendix Runtime V10 vers:all/* (CVE-2026-135278) Mendix Runtime V11 vers:intdot/&lt;11.17.0 (CVE-2026-135278) Mendix Runtime V11.12 vers:intdot/&lt;11.12.9 (CVE-2026-135278) Mendix R</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Industrial Edge</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - arm64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - x86-64 vers:all/* (CVE-2026-113425, CVE-2026</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>SIM swap fraud: how criminals use phone numbers to access your online accounts</title>
+      <link>https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</guid>
+      <description>[Security] UK NCSC: Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
+      <link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</guid>
+      <description>[News] SecurityWeek: Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026</title>
+      <link>https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</guid>
+      <description>[News] SecurityWeek: CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 11:53:13 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISA orders feds to mitigate exploited Exchange flaw by Thursday</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
+      <description>[News] BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 11:35:20 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</title>
+      <link>https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</guid>
+      <description>[News] SecurityWeek: LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 10:50:20 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Researcher Earns $75,000 for Google.com Vulnerability</title>
+      <link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</guid>
+      <description>[News] SecurityWeek: A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 10:40:24 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</title>
+      <link>https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</guid>
+      <description>[News] SecurityWeek: Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 08 Dec 2026 10:30:19 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Australia Post discloses data breach affecting 5 million customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</guid>
+      <description>[News] BleepingComputer: Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 09:57:06 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Woolworths shuts down website, online shopping after new breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</guid>
+      <description>[News] BleepingComputer: Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 08:38:40 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2100,350 +2579,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/</guid>
       <description>[News] BleepingComputer: Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]</description>
       <pubDate>Fri, 27 Nov 2026 09:08:16 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>New NFS2ROOT Linux flaw can let attackers gain root privileges</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/</guid>
-      <description>[News] BleepingComputer: ​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 08:06:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hex Package Manager Warns of Potential Data Breach</title>
-      <link>https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/</guid>
-      <description>[News] SecurityWeek: A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 27 Nov 2026 07:44:49 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>SAP Confirms Cyberattack, Source Code Reportedly Compromised</title>
-      <link>https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</guid>
-      <description>[News] SecurityWeek: SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 27 Nov 2026 07:36:14 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 02:51:10 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 02:51:10 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 02:51:10 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug</title>
-      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</guid>
-      <description>[News] BleepingComputer: OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]</description>
-      <pubDate>Thu, 26 Nov 2026 21:06:22 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 19:37:53 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 19:37:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 19:37:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Sectigo Knowledge Base — official page changed (review required)</title>
-      <link>https://www.sectigo.com/knowledge-base</link>
-      <guid isPermaLink="false">https://www.sectigo.com/knowledge-base</guid>
-      <description>[PKI] Sectigo Knowledge Base: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 19:37:53 +0000</pubDate>
-      <category>PKI</category>
-    </item>
-    <item>
-      <title>NordVPN Black Friday Deal: Get 78% off VPN plans in 2026</title>
-      <link>https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/</guid>
-      <description>[News] BleepingComputer: NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]</description>
-      <pubDate>Thu, 26 Nov 2026 17:58:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Fake paid expert interviews impersonate brands to steal Google logins</title>
-      <link>https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/</guid>
-      <description>[News] BleepingComputer: An ongoing phishing campaign dubbed "GoodGuys" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]</description>
-      <pubDate>Thu, 26 Nov 2026 17:15:27 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’</title>
-      <link>https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/</guid>
-      <description>[News] SecurityWeek: FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 26 Nov 2026 17:06:55 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Remus malware steals Gmail messages via fake Google Sheets extension</title>
-      <link>https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/</guid>
-      <description>[News] BleepingComputer: The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]</description>
-      <pubDate>Thu, 26 Nov 2026 15:23:28 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Critical Juniper Session Smart Conductor Flaw Exploited in Attacks</title>
-      <link>https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 26 Nov 2026 13:04:06 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>SYS010 malware abuses browser management to spy on Gmail, Outlook</title>
-      <link>https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/</guid>
-      <description>[News] BleepingComputer: A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]</description>
-      <pubDate>Thu, 26 Nov 2026 11:50:17 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks</title>
-      <link>https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/</guid>
-      <description>[News] SecurityWeek: Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 26 Nov 2026 11:35:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 09:31:59 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 09:31:59 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 09:31:59 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 09:31:59 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Drupal Installer Patch Left a Gap Attackers Are Already Exploiting</title>
-      <link>https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/</guid>
-      <description>[News] SecurityWeek: Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 26 Nov 2026 09:12:26 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>1Password Breach Exposes Customer Data, Internal Source Code</title>
-      <link>https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/</guid>
-      <description>[News] SecurityWeek: A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 26 Nov 2026 08:32:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 01:00:40 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 01:00:40 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 26 Nov 2026 01:00:40 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/</guid>
-      <description>[News] BleepingComputer: Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]</description>
-      <pubDate>Wed, 25 Nov 2026 22:05:09 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>1Password customer data stolen after employee GitHub account breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/</guid>
-      <description>[News] BleepingComputer: 1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]</description>
-      <pubDate>Wed, 25 Nov 2026 21:33:33 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-203-AWS Publication Date: 11/25/2026 11:30 AM PST Description: AWS Systems Manager Automation provides AWS-managed runbooks that customers can run directly or through integrations such as AWS Config remediation. Session Manager, a capability of AWS Systems Manager, stores each account's regional session preferences in the SSM-SessionManagerRunShell document. We identified CVE-2026-134070, where improper input validation in the AWS-managed AWS Systems Manager Automation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3 might allow an authenticated remote user who is permitted to run the runbook to set unintended configuration in the account's Regio</description>
-      <pubDate>Wed, 25 Nov 2026 19:41:20 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Italy and Switzerland warn of autonomous AI-driven cyberattacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/</guid>
-      <description>[News] BleepingComputer: Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]</description>
-      <pubDate>Wed, 25 Nov 2026 19:39:31 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 25 Nov 2026 17:15:22 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 25 Nov 2026 17:15:22 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 25 Nov 2026 17:15:22 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-202-AWS Publication Date: 11/25/2026 09:00 AM PST Description: Kiro Web is a cloud-hosted, AI-powered integrated development environment where subscribers use AI agents to work on software development tasks in the browser. We are aware of CVE-2026-136267, an issue in Kiro Web where tool-call markup inside content an agent session read, such as a repository file or a web page, could be repeated by certain models and run as a command in the subscriber's hosted development environment without a consent prompt. The issue affected agent sessions using DeepSeek v3.2, GLM-5, MiniMax M2.1, MiniMax M2.5, or Qwen3-coder-next from 2026-05-18 through 2026-10-30. Impacted versions: Kiro</description>
-      <pubDate>Wed, 25 Nov 2026 17:08:36 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CISA warns of critical unpatched flaw in Danfoss refrigeration controllers</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/</guid>
-      <description>[News] BleepingComputer: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]</description>
-      <pubDate>Wed, 25 Nov 2026 16:13:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Two Newly Disclosed GeoServer Vulnerabilities Under Attack</title>
-      <link>https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/</guid>
-      <description>[News] SecurityWeek: Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE. The post Two Newly Disclosed GeoServer Vulnerabilities Under Attack appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 25 Nov 2026 15:27:36 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>More Pentests Without More Pentesters: Where AI Safely Helps</title>
-      <link>https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/</guid>
-      <description>[News] BleepingComputer: Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitive client data within their own infrastructure. [...]</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>InfraTrust warns of exploited supply chain flaws in network appliances</title>
-      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/</guid>
-      <description>[News] BleepingComputer: Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves. [...]</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>A familiar Iranian hacking group has found a new way to cause chaos</title>
-      <link>https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/</guid>
-      <description>[News] Ars Technica Security: France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.</description>
-      <pubDate>Wed, 25 Nov 2026 14:29:43 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties</title>
-      <link>https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/</guid>
-      <description>[News] SecurityWeek: An account tied to ShinyHunters announced the group’s return, as Okta spots possible links between Inception and ShinyHunters hackers. The post ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 25 Nov 2026 14:15:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>US Treasury’s FinCEN Disconnects Systems Following Cyber Incident</title>
-      <link>https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/</guid>
-      <description>[News] SecurityWeek: FinCEN has extended deadlines for filers affected by the disruptions while it is investigating the incident. The post US Treasury’s FinCEN Disconnects Systems Following Cyber Incident appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 25 Nov 2026 13:39:21 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget</title>
-      <link>https://www.securityweek.com/ground-truth-ciso-matt-martin-on-building-a-real-security-program-without-an-enterprise-budget/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ground-truth-ciso-matt-martin-on-building-a-real-security-program-without-an-enterprise-budget/</guid>
-      <description>[News] SecurityWeek: Matthew Martin is Chief Information Security and Privacy Officer at Western Carolina University. The post Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 25 Nov 2026 13:30:00 +0000</pubDate>
       <category>News</category>
     </item>
   </channel>
