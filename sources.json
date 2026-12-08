@@ -113,11 +113,6 @@
       "category": "Network"
     },
     {
-      "name": "Microsoft Security Response Center",
-      "url": "https://msrc.microsoft.com/update-guide",
-      "category": "Cloud"
-    },
-    {
       "name": "Azure Service Health",
       "url": "https://azure.status.microsoft/en-us/status",
       "category": "Cloud"
@@ -151,6 +146,14 @@
       "name": "GoDaddy Help",
       "url": "https://www.godaddy.com/help/ssl-certificates-1000006",
       "category": "PKI"
+    }
+  ],
+  "microsoft": [
+    {
+      "name": "Microsoft Security Response Center",
+      "url": "https://api.msrc.microsoft.com/cvrf/v3.0/updates",
+      "category": "Cloud",
+      "document_base": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf"
     }
   ]
 }
