@@ -16135,6 +16135,46 @@
       "category": "Cloud",
       "published": "2026-12-07T22:52:38.744080+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack": {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-08T07:36:09+00:00",
+      "description": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns": {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-08T01:25:53+00:00",
+      "description": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]"
+    },
+    "page:8fe14c028ca5d3ffc99bd958": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-08T08:12:53.999732+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:33fa8fcd8115d5614d1791f2": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-08T08:12:53.999732+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:ca088e477a3ea88b7cdff675": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-08T08:12:53.999732+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -16142,9 +16182,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "24814eb4cabe6e04e9c04f9cdc8c5e18ad629e7cb5e62d64fea39151dfb082b7",
-    "https://azure.status.microsoft/en-us/status": "898e511e739f1c1bcfd5ff29de2b536ef6db8467921866f35c51c0baef6f7942",
-    "https://status.cloud.google.com/": "02c8370ddaeb63bed538a9d3f36d65e6737ccc37fca16156fa8f122dc9339dba",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "bd072c521b2ec230b5e5b5445913273b5c9cad1b0ceb96d8cc91170dfea04c72",
+    "https://azure.status.microsoft/en-us/status": "b1b3b42a78c3f38e4f09b5f4d5a41a38867d83cc166a54f319f1abb517a200e1",
+    "https://status.cloud.google.com/": "eecbb4828b11535e7bab00f4f32db66d8603f821ea6ddecaa1747e4eff7af07f",
     "https://cloud.google.com/support/bulletins": "0888910bd052eeef8dc13d6dddd99551c8c9603c2f3994e7e6c211ebcad46724",
     "https://www.sectigo.com/knowledge-base": "8f359ed1d453095a032d5d68a457ad70f0fcd2fa389d2cbeada66e130dd15426",
     "https://letsencrypt.org/blog/": "7ef85383b2eae987965a895954cf1bf593feb54c0615bf6059d03cdff9f13af6",
