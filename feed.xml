@@ -5,8 +5,64 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:29:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:47:01 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 09 Dec 2026 05:47:01 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 09 Dec 2026 05:47:01 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 09 Dec 2026 05:47:01 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
+      <description>[News] BleepingComputer: Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]</description>
+      <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</guid>
+      <description>[News] BleepingComputer: A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 22:26:09 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>AGCO cyberattack disrupts manufacturing, delays customer orders</title>
+      <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</guid>
+      <description>[News] BleepingComputer: AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 21:55:55 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>ExtendThemes supply chain attack creates rogue WordPress admins</title>
+      <link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</guid>
+      <description>[News] BleepingComputer: A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]</description>
+      <pubDate>Tue, 08 Dec 2026 20:55:48 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2524,62 +2580,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Fri, 27 Nov 2026 12:22:40 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD </description>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Microsoft removes WSUS server role in Windows Server 2028</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/</guid>
-      <description>[News] BleepingComputer: Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 11:18:36 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities</title>
-      <link>https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/</guid>
-      <description>[News] SecurityWeek: Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Drupal warns of new site takeover flaw exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/</guid>
-      <description>[News] BleepingComputer: The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 10:10:15 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>SAP confirms security incident after suspicious GitHub activity</title>
-      <link>https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/</guid>
-      <description>[News] BleepingComputer: SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 09:56:36 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>100,000 Potentially Impacted by Colorado Data Breach</title>
-      <link>https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</guid>
-      <description>[News] SecurityWeek: Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 27 Nov 2026 09:30:54 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft pushes emergency hotpatch to fix Windows Server crashes</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/</guid>
-      <description>[News] BleepingComputer: Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]</description>
-      <pubDate>Fri, 27 Nov 2026 09:08:16 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>
