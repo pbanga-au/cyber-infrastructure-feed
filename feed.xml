@@ -5,8 +5,192 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:47:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:00:23 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:23 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:23 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:23 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Bare metal host Latitude.sh breach led to customer server hacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</guid>
+      <description>[News] BleepingComputer: Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 20:57:15 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>ClickFix attacks install OpenCode AI agent to steal victim’s data</title>
+      <link>https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/</guid>
+      <description>[News] BleepingComputer: A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 20:11:08 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: &lt; 2026.09 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Wed, 09 Dec 2026 19:50:02 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
+      <link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</guid>
+      <description>[News] BleepingComputer: A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 15:52:58 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
+      <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</guid>
+      <description>[News] BleepingComputer: Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
+      <link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</guid>
+      <description>[News] SecurityWeek: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 14:23:45 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Australia Post Data Breach Impacts 5.3 Million People</title>
+      <link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</guid>
+      <description>[News] SecurityWeek: The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
+      <link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</guid>
+      <description>[News] SecurityWeek: Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 13:39:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
+      <link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</guid>
+      <description>[News] SecurityWeek: The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 12:41:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
+      <link>https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</link>
+      <guid isPermaLink="false">https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</guid>
+      <description>[Security] UK NCSC: The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Microsoft resolves SQL Server issues caused by Windows updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</guid>
+      <description>[News] BleepingComputer: Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 11:56:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</title>
+      <link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</guid>
+      <description>[News] SecurityWeek: Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 11:41:47 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Chrome, Firefox Updates Patch 387 Vulnerabilities</title>
+      <link>https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</guid>
+      <description>[News] SecurityWeek: The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 11:30:21 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Emperador ransomware uses new SystemKiller tool to disable security</title>
+      <link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
+      <description>[News] BleepingComputer: A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cyberattacks Hit Several Munich Re Group Companies</title>
+      <link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</guid>
+      <description>[News] SecurityWeek: The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 10:54:02 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Ivanti warns of max-severity ITSM remote code execution flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</guid>
+      <description>[News] BleepingComputer: ​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 10:50:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft fixes boot issues caused by recent Windows updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</guid>
+      <description>[News] BleepingComputer: Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 09:44:22 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
+      <link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</guid>
+      <description>[News] SecurityWeek: Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 09:11:10 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</guid>
+      <description>[News] BleepingComputer: A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:37 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>SAP patches max severity flaws in Commerce Cloud, API Gateway</title>
+      <link>https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</guid>
+      <description>[News] BleepingComputer: SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 08:25:38 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2395,190 +2579,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <guid isPermaLink="false">https://status.cloud.google.com/</guid>
       <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Sun, 29 Nov 2026 02:05:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 20:55:35 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 20:55:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 20:55:35 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>College Board confirms data breach after unauthorized password changes</title>
-      <link>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</guid>
-      <description>[News] BleepingComputer: College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]</description>
-      <pubDate>Sat, 28 Nov 2026 17:45:59 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
-      <link>https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</guid>
-      <description>[News] BleepingComputer: Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]</description>
-      <pubDate>Sat, 28 Nov 2026 15:32:49 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 12:59:48 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 12:59:48 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 12:59:48 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 03:54:24 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 03:54:24 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 28 Nov 2026 03:54:24 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 21:58:18 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 21:58:18 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 21:58:18 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>pCloud confirms password manager hack after suspicious login alerts</title>
-      <link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/</guid>
-      <description>[News] BleepingComputer: The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 19:26:04 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>New Boston Scientific data breach exposes personal, medical info</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</guid>
-      <description>[News] BleepingComputer: Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 18:57:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Unpatched Cacti zero-day with public PoC gives remote code execution</title>
-      <link>https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/</guid>
-      <description>[News] BleepingComputer: A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 17:06:13 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>US Air Force cloud platform reportedly hacked in latest federal breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</guid>
-      <description>[News] BleepingComputer: Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 15:09:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs</title>
-      <link>https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/</guid>
-      <description>[News] BleepingComputer: Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 15:00:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Malwarebytes Antivirus: Get 50% off during Black Friday 2026</title>
-      <link>https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/</guid>
-      <description>[News] BleepingComputer: Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]</description>
-      <pubDate>Fri, 27 Nov 2026 14:22:06 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 12:22:40 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 12:22:40 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 27 Nov 2026 12:22:40 +0000</pubDate>
       <category>Cloud</category>
     </item>
   </channel>
