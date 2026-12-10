@@ -5,8 +5,176 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:39:37 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 10 Dec 2026 09:39:37 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 10 Dec 2026 09:39:37 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 10 Dec 2026 09:39:37 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Microsoft confirms Bluetooth issues after December Windows updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/</guid>
+      <description>[News] BleepingComputer: Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]</description>
+      <pubDate>Thu, 10 Dec 2026 08:40:20 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
+      <link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</guid>
+      <description>[News] BleepingComputer: The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]</description>
+      <pubDate>Thu, 10 Dec 2026 08:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</title>
+      <link>https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</guid>
+      <description>[News] SecurityWeek: The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 10 Dec 2026 07:40:54 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical NemesIIS Microsoft flaw now widely exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</guid>
+      <description>[News] BleepingComputer: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]</description>
+      <pubDate>Thu, 10 Dec 2026 07:35:31 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>HashiCorp confirms Terraform cloud breach, suspends services</title>
+      <link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</guid>
+      <description>[News] BleepingComputer: IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]</description>
+      <pubDate>Wed, 09 Dec 2026 23:05:10 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>The Hidden Cost of Bias in Cybersecurity</title>
+      <link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</guid>
+      <description>[News] SecurityWeek: Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0335</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0335</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0336</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0336</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0334</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0334</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0339</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0339</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)</title>
+      <link>https://security.paloaltonetworks.com/PAN-SA-2026-0016</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/PAN-SA-2026-0016</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0337</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0337</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0333</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0333</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0340</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0340</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0342</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0342</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0343</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0343</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0341</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0341</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0332</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0332</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -112,6 +280,14 @@
       <category>Security</category>
     </item>
     <item>
+      <title>CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability CVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability CVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability </description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
       <title>Microsoft resolves SQL Server issues caused by Windows updates</title>
       <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</guid>
@@ -158,6 +334,14 @@
       <description>[News] BleepingComputer: ​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]</description>
       <pubDate>Wed, 09 Dec 2026 10:50:25 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)</title>
+      <link>https://security.paloaltonetworks.com/CVE-2026-0338</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0338</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Wed, 09 Dec 2026 10:20:00 +0000</pubDate>
+      <category>Network</category>
     </item>
     <item>
       <title>Microsoft fixes boot issues caused by recent Windows updates</title>
@@ -2396,190 +2580,6 @@ Recent enhancements to our vulnerability detection processes have resulted in  .
       <description>[Security] CISA Advisories: Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. Actions to Take AOFs do not</description>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
-    </item>
-    <item>
-      <title>Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask</title>
-      <link>https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/</guid>
-      <description>[News] SecurityWeek: Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 30 Nov 2026 11:36:47 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 30 Nov 2026 11:36:47 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 30 Nov 2026 11:36:47 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Com group leader gets 14.5 years for blackmailing young girls</title>
-      <link>https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/</guid>
-      <description>[News] BleepingComputer: One of the leaders of "The Com," an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]</description>
-      <pubDate>Mon, 30 Nov 2026 11:24:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>RuneScape dev discloses breach, warns players to change passwords</title>
-      <link>https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</guid>
-      <description>[News] BleepingComputer: Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]</description>
-      <pubDate>Mon, 30 Nov 2026 10:10:14 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Boston Scientific Data Breach Exposes 177,000 People</title>
-      <link>https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</guid>
-      <description>[News] SecurityWeek: The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 30 Nov 2026 10:02:45 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>easyDNS data breach exposes customer personal info, AWS keys</title>
-      <link>https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</guid>
-      <description>[News] BleepingComputer: Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]</description>
-      <pubDate>Mon, 30 Nov 2026 08:53:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack</title>
-      <link>https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/</guid>
-      <description>[News] SecurityWeek: The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .</description>
-      <pubDate>Mon, 30 Nov 2026 08:22:53 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 30 Nov 2026 01:23:49 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 30 Nov 2026 01:23:49 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 30 Nov 2026 01:23:49 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 19:14:31 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 19:14:31 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 19:14:31 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>New Balance Japan suffers breach exposing 3.7 million customer records</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</guid>
-      <description>[News] BleepingComputer: New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]</description>
-      <pubDate>Sun, 29 Nov 2026 15:16:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Webz.io launches self-service dark web APIs with free monthly credits</title>
-      <link>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/</guid>
-      <description>[News] BleepingComputer: Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]</description>
-      <pubDate>Sun, 29 Nov 2026 14:20:29 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 10:25:19 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 10:25:19 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
-      <link>https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</guid>
-      <description>[News] SecurityWeek: The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .</description>
-      <pubDate>Sun, 29 Nov 2026 08:30:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 02:05:53 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 02:05:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sun, 29 Nov 2026 02:05:53 +0000</pubDate>
-      <category>Cloud</category>
     </item>
   </channel>
 </rss>
