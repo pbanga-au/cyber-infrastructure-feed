@@ -69,6 +69,26 @@
       "name": "AWS Service Health RSS",
       "url": "https://status.aws.amazon.com/rss/all.rss",
       "category": "Cloud"
+    },
+    {
+      "name": "Microsoft Security Response Center",
+      "url": "https://api.msrc.microsoft.com/update-guide/rss",
+      "category": "Cloud"
+    },
+    {
+      "name": "Citrix Security Bulletins",
+      "url": "https://support.citrix.com/feed/products/all/securitybulletins.rss",
+      "category": "Security"
+    },
+    {
+      "name": "HPE Security Bulletins",
+      "url": "https://support.hpe.com/hpesc/public/api/document/sec_bull_rss_feed",
+      "category": "Network"
+    },
+    {
+      "name": "Cisco Security Advisories",
+      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+      "category": "Network"
     }
   ],
   "pages": [
@@ -80,11 +100,6 @@
     {
       "name": "Megaport Updates",
       "url": "https://docs.megaport.com/whatsnew/",
-      "category": "Network"
-    },
-    {
-      "name": "HPE Security Bulletins",
-      "url": "https://www.hpe.com/us/en/support/security-bulletins.html",
       "category": "Network"
     },
     {
@@ -111,11 +126,6 @@
       "name": "HPE Aruba Security Bulletins",
       "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c04249485",
       "category": "Network"
-    },
-    {
-      "name": "Microsoft Security Response Center",
-      "url": "https://msrc.microsoft.com/update-guide",
-      "category": "Cloud"
     },
     {
       "name": "Azure Service Health",
