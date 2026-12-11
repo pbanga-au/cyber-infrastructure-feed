@@ -88,11 +88,6 @@
   ],
   "pages": [
     {
-      "name": "ZPE PSIRT",
-      "url": "https://psirt.zpesystems.com/portal/en/kb/psirt/cve",
-      "category": "Network"
-    },
-    {
       "name": "Megaport Updates",
       "url": "https://docs.megaport.com/whatsnew/",
       "category": "Network"
@@ -101,11 +96,6 @@
       "name": "Azure Updates",
       "url": "https://azure.microsoft.com/en-us/updates/",
       "category": "Cloud"
-    },
-    {
-      "name": "GoDaddy Certificate Advisories",
-      "url": "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095",
-      "category": "PKI"
     },
     {
       "name": "Mozilla CA Incidents",
@@ -118,18 +108,8 @@
       "category": "Network"
     },
     {
-      "name": "HPE Aruba Security Bulletins",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c04249485",
-      "category": "Network"
-    },
-    {
       "name": "Azure Service Health",
       "url": "https://azure.status.microsoft/en-us/status",
-      "category": "Cloud"
-    },
-    {
-      "name": "AWS Health Status",
-      "url": "https://health.aws.amazon.com/health/status",
       "category": "Cloud"
     },
     {
@@ -143,18 +123,8 @@
       "category": "Cloud"
     },
     {
-      "name": "Sectigo Knowledge Base",
-      "url": "https://www.sectigo.com/knowledge-base",
-      "category": "PKI"
-    },
-    {
       "name": "Lets Encrypt Blog",
       "url": "https://letsencrypt.org/blog/",
-      "category": "PKI"
-    },
-    {
-      "name": "GoDaddy Help",
-      "url": "https://www.godaddy.com/help/ssl-certificates-1000006",
       "category": "PKI"
     }
   ]
