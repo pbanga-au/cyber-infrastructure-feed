@@ -6,6 +6,11 @@
       "category": "Security"
     },
     {
+      "name": "CERT-EU Security Advisories",
+      "url": "https://cert.europa.eu/publications/security-advisories-rss",
+      "category": "Security"
+    },
+    {
       "name": "ACSC Alerts",
       "url": "https://www.cyber.gov.au/rss/alerts",
       "category": "Security"
