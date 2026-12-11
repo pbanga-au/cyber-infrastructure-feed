@@ -5,8 +5,152 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:51:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:54:25 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 20:54:25 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 20:54:25 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 20:54:25 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
+      <link>https://cloud.google.com/support/bulletins</link>
+      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
+      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 20:54:25 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Ryanair data breach at payment provider impacts 500,000 passengers</title>
+      <link>https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/</guid>
+      <description>[News] BleepingComputer: Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 20:16:48 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Logitech Harmony cloud outage leaves TV remotes unusable for days</title>
+      <link>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</guid>
+      <description>[News] BleepingComputer: Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 19:28:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Czech government shuts down IT systems to contain cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</guid>
+      <description>[News] BleepingComputer: The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]</description>
+      <pubDate>Fri, 11 Dec 2026 18:20:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-212-AWS Publication Date: 12/11/2026 09:00 AM PST Description: Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft identified (i) CVE-2026-142748, a remote code execution issue in Microsoft .NET Framework affecting IIS/ASP.NET hosts on Windows Server, (ii) CVE-2026-145705 an information disclosure issue in Windows HTTP.sys affecting IIS hosts on Windows Server and Windows client versions, and (iii) CVE-2026-105519 a remote code execution issue in Microsoft IIS affecting IIS/ASP.NET hosts on Windows Server. Refer to the </description>
+      <pubDate>Fri, 11 Dec 2026 17:53:38 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Unpatched critical orjson Python library flaws allow code execution</title>
+      <link>https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/</guid>
+      <description>[News] BleepingComputer: Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 17:48:35 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>FL Studio tells users 'please update' to fix code execution flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/</guid>
+      <description>[News] BleepingComputer: Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 17:30:58 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Police seize Chaos ransomware sites, confirm link to BlackSuit</title>
+      <link>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</guid>
+      <description>[News] BleepingComputer: In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 17:09:20 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187</guid>
+      <description>[Cloud] Microsoft Security Response Center: Affected software updated with new package information.</description>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590</guid>
+      <description>[Cloud] Microsoft Security Response Center: Corrected security updates table.  This is an informational change only.</description>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522</guid>
+      <description>[Cloud] Microsoft Security Response Center: Corrected security updates table.  This is an informational change only.</description>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</title>
+      <link>https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/</guid>
+      <description>[News] SecurityWeek: Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 15:25:18 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Telecom is a Production System: Closing the Enterprise Security Blind Spot</title>
+      <link>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</guid>
+      <description>[News] BleepingComputer: Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?</title>
+      <link>https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/</guid>
+      <description>[News] SecurityWeek: Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 14:15:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption</title>
+      <link>https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/</guid>
+      <description>[News] SecurityWeek: Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -70,6 +214,14 @@
       <description>[News] SecurityWeek: Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .</description>
       <pubDate>Fri, 11 Dec 2026 12:15:28 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically th</description>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
     </item>
     <item>
       <title>Avant Data Breach Impacts Close to 11 Million People</title>
@@ -606,6 +758,14 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</link>
       <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</guid>
       <description>[Security] CISA Advisories: Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</guid>
+      <description>[Security] CISA Advisories: Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actor</description>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
     </item>
@@ -2383,166 +2543,6 @@ The vulnerability affects both CloudVision Port ...</description>
       <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Sat, 05 Dec 2026 10:42:49 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 05 Dec 2026 01:47:47 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 05 Dec 2026 01:47:47 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Sat, 05 Dec 2026 01:47:47 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>G.SKILL website hacked to distribute malware in software downloads</title>
-      <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
-      <description>[News] BleepingComputer: The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 21:56:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1</link>
-      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1</guid>
-      <description>[Network] Cisco Security Advisories: Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-force acquire these private keys within seconds. For more information, see eMudhra Intermediate CA Compromise and the Cisco Talos blog post Compromised eMudhra intermediate certificates . For information about Splunk products and offerings, see Compromised eMudhra Intermediate Certificate Authorities on Splunk </description>
-      <pubDate>Fri, 04 Dec 2026 21:28:40 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Chrome will stop trusting popular HTTPS certificates in March</title>
-      <link>https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</guid>
-      <description>[News] Ars Technica Security: Google is suddenly hitting the gas on post-quantum HTTPS.</description>
-      <pubDate>Fri, 04 Dec 2026 20:09:20 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
-      <link>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</guid>
-      <description>[News] BleepingComputer: Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 19:18:19 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Megaport Updates — official page changed (review required)</title>
-      <link>https://docs.megaport.com/whatsnew/</link>
-      <guid isPermaLink="false">https://docs.megaport.com/whatsnew/</guid>
-      <description>[Network] Megaport Updates: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 19:04:21 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</title>
-      <link>https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/</guid>
-      <description>[News] BleepingComputer: Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 18:09:49 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>ClamAV Vulnerabilities Affecting Cisco Products: November 2026</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</link>
-      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</guid>
-      <description>[Network] Cisco Security Advisories: Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this advisory. For additional information on these vulnerabilities in ClamAV, see the ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that address these vulnerabilities. Notes: The Security Impact Rating (SIR) for these vulnerabilities is High only for Windows-based platforms because those platforms run the ClamAV scanning process in a p</description>
-      <pubDate>Fri, 04 Dec 2026 17:26:50 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</title>
-      <link>https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/</guid>
-      <description>[News] SecurityWeek: Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 15:13:53 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Vibe hacking: AI lowers the bar for tinkerers and attackers</title>
-      <link>https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</guid>
-      <description>[News] BleepingComputer: AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 15:00:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hackers use 820 YouTube videos to spread Roblox-themed malware</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</guid>
-      <description>[News] BleepingComputer: A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 14:15:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</title>
-      <link>https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</guid>
-      <description>[News] SecurityWeek: Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 13:18:36 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>OpenEMR healthcare software bugs exploited for credential theft</title>
-      <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</guid>
-      <description>[News] BleepingComputer: Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 13:05:24 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Fe</description>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>DoorDash User Information Compromised in AI-Assisted Attack</title>
-      <link>https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/</guid>
-      <description>[News] SecurityWeek: The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 11:50:11 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>
