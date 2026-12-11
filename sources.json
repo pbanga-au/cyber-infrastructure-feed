@@ -76,11 +76,6 @@
       "category": "Cloud"
     },
     {
-      "name": "Citrix Security Bulletins",
-      "url": "https://support.citrix.com/feed/products/all/securitybulletins.rss",
-      "category": "Security"
-    },
-    {
       "name": "HPE Security Bulletins",
       "url": "https://support.hpe.com/hpesc/public/api/document/sec_bull_rss_feed",
       "category": "Network"
