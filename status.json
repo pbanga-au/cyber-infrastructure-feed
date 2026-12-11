@@ -1,14 +1,9 @@
 {
-  "last_run_utc": "2026-12-11T03:29:46.427465+00:00",
+  "last_run_utc": "2026-12-11T13:29:08.674786+00:00",
   "sources_successful": 23,
   "failures": [
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
-    "ACSC Advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/advisories (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ww",
-    "ZPE PSIRT: Page content unavailable or too short",
-    "HPE Security Bulletins: HTTPSConnectionPool(host='www.hpe.com', port=443): Max retries exceeded with url: /us/en/support/security-bulletins.html (Caused by ReadTimeoutError(\"HTTPSConne",
-    "HPE Aruba Security Bulletins: Page content unavailable or too short",
-    "Microsoft Security Response Center: Page content unavailable or too short",
-    "AWS Health Status: Page content unavailable or too short"
+    "ACSC Advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/advisories (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ww"
   ],
   "items_published": 300,
   "source_results": [
@@ -97,10 +92,22 @@
       "entries_available": 38
     },
     {
-      "source": "ZPE PSIRT",
-      "mode": "page-change",
-      "status": "failed",
-      "error": "Page content unavailable or too short"
+      "source": "Microsoft Security Response Center",
+      "mode": "rss",
+      "status": "ok",
+      "entries_available": 5946
+    },
+    {
+      "source": "HPE Security Bulletins",
+      "mode": "rss",
+      "status": "ok",
+      "entries_available": 50
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "mode": "rss",
+      "status": "ok",
+      "entries_available": 50
     },
     {
       "source": "Megaport Updates",
@@ -110,20 +117,7 @@
       "note": "Page monitoring only; no individual advisories extracted"
     },
     {
-      "source": "HPE Security Bulletins",
-      "mode": "page-change",
-      "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.hpe.com', port=443): Max retries exceeded with url: /us/en/support/security-bulletins.html (Caused by ReadTimeoutError(\"HTTPSConne"
-    },
-    {
       "source": "Azure Updates",
-      "mode": "page-change",
-      "status": "ok",
-      "changed": false,
-      "note": "Page monitoring only; no individual advisories extracted"
-    },
-    {
-      "source": "GoDaddy Certificate Advisories",
       "mode": "page-change",
       "status": "ok",
       "changed": false,
@@ -144,29 +138,11 @@
       "note": "Page monitoring only; no individual advisories extracted"
     },
     {
-      "source": "HPE Aruba Security Bulletins",
-      "mode": "page-change",
-      "status": "failed",
-      "error": "Page content unavailable or too short"
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "mode": "page-change",
-      "status": "failed",
-      "error": "Page content unavailable or too short"
-    },
-    {
       "source": "Azure Service Health",
       "mode": "page-change",
       "status": "ok",
       "changed": true,
       "note": "Page monitoring only; no individual advisories extracted"
-    },
-    {
-      "source": "AWS Health Status",
-      "mode": "page-change",
-      "status": "failed",
-      "error": "Page content unavailable or too short"
     },
     {
       "source": "Google Cloud Service Health",
@@ -179,32 +155,18 @@
       "source": "Google Cloud Security Bulletins",
       "mode": "page-change",
       "status": "ok",
-      "changed": true,
-      "note": "Page monitoring only; no individual advisories extracted"
-    },
-    {
-      "source": "Sectigo Knowledge Base",
-      "mode": "page-change",
-      "status": "ok",
-      "changed": true,
+      "changed": false,
       "note": "Page monitoring only; no individual advisories extracted"
     },
     {
       "source": "Lets Encrypt Blog",
       "mode": "page-change",
       "status": "ok",
-      "changed": true,
-      "note": "Page monitoring only; no individual advisories extracted"
-    },
-    {
-      "source": "GoDaddy Help",
-      "mode": "page-change",
-      "status": "ok",
       "changed": false,
       "note": "Page monitoring only; no individual advisories extracted"
     }
   ],
-  "feed_sources": 14,
-  "page_monitors": 16,
+  "feed_sources": 17,
+  "page_monitors": 8,
   "note": "Page-monitor success means page readable, not that advisories were extracted"
 }

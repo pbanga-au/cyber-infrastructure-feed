@@ -5,8 +5,128 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:29:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:29:08 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 13:29:08 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 13:29:08 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 13:29:08 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Authorities Dismantle Chaos Ransomware Infrastructure</title>
+      <link>https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/</guid>
+      <description>[News] SecurityWeek: Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 12:15:28 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Avant Data Breach Impacts Close to 11 Million People</title>
+      <link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</guid>
+      <description>[News] SecurityWeek: With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 11:54:55 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>The passport data of world leaders was exposed by flaws in border systems</title>
+      <link>https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/</link>
+      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/</guid>
+      <description>[News] Ars Technica Security: Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.</description>
+      <pubDate>Fri, 11 Dec 2026 11:00:59 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>GitHub says hackers breached 4,300 internal repos in May incident</title>
+      <link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</guid>
+      <description>[News] BleepingComputer: In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 10:58:58 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability</title>
+      <link>https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</guid>
+      <description>[News] SecurityWeek: CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 10:42:05 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</guid>
+      <description>[News] BleepingComputer: F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 09:34:17 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route</title>
+      <link>https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/</guid>
+      <description>[News] SecurityWeek: Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 09:33:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Fri, 11 Dec 2026 09:06:13 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</title>
+      <link>https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/</guid>
+      <description>[News] SecurityWeek: There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 08:56:38 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft confirms Windows Hello issues after December updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/</guid>
+      <description>[News] BleepingComputer: Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 08:23:15 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
+      <link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</guid>
+      <description>[News] SecurityWeek: The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers reportedly breach US Cyber Command, target Pentagon</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</guid>
+      <description>[News] BleepingComputer: Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]</description>
+      <pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -72,6 +192,14 @@
       <category>News</category>
     </item>
     <item>
+      <title>Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco IOS XE Software startup configuration. An attacker could exploit this vulnerability by polling an affected device from a source address that should have been denied. A successful exploit could allow </description>
+      <pubDate>Thu, 10 Dec 2026 22:30:25 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
       <title>New TurnTag ICS malware changed settings in attacks on water utilities</title>
       <link>https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</guid>
@@ -104,6 +232,14 @@
       <category>News</category>
     </item>
     <item>
+      <title>Cisco Advance Notification for Publication of December 16, 2026, Security Advisories</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threat Defense (FTD) Software To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories. For more information about changes in Cisco PSIRT vulnerability disclosure, see Strengthening the Foundation: A Predictable, Customer-Focused Response to AI-Accelerated Vulnerability Discovery . &lt;br/&gt;Security</description>
+      <pubDate>Thu, 10 Dec 2026 19:15:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
       <title>Threat hunting with Wazuh: Finding threats that evade detection</title>
       <link>https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/</guid>
@@ -118,6 +254,168 @@
       <description>[News] BleepingComputer: Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]</description>
       <pubDate>Thu, 10 Dec 2026 17:14:11 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713</guid>
+      <description>[Cloud] Microsoft Security Response Center: Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712</guid>
+      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711</guid>
+      <description>[Cloud] Microsoft Security Response Center: Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/ADV260002</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/ADV260002</guid>
+      <description>[Cloud] Microsoft Security Response Center: Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector configurations, these messages could pass sender authentication checks such as SPF and DMARC at the receiving mail system, making spoofed mail appear legitimate to recipients at other organizations.
+
+Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cause mail matching this pattern to fail authentication at the receiving mail system, which allows that system to block or filter it. Microsoft has</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
     </item>
     <item>
       <title>Exploitation of NemesIIS .NET Framework Flaw Surges</title>
@@ -512,6 +810,46 @@
       <category>Cloud</category>
     </item>
     <item>
+      <title>Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory: CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters CVE</description>
+      <pubDate>Wed, 09 Dec 2026 18:24:24 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added Window software to the Security Updates table.  Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</guid>
+      <description>[Cloud] Microsoft Security Response Center: Removed incorrectly added rows from the Security Updates table.  This is an informational change only.</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558</guid>
+      <description>[Cloud] Microsoft Security Response Center: Added FAQ information. This is an informational change only.</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Cisco Secure Email Gateway Code Injection Vulnerability</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned t</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
       <title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
       <link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</guid>
@@ -776,6 +1114,14 @@
       <category>News</category>
     </item>
     <item>
+      <title>Vulnerabilities in nginx Affecting Cisco Products: November 2026</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be upda</description>
+      <pubDate>Tue, 08 Dec 2026 19:25:19 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
       <title>Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
       <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</guid>
@@ -816,6 +1162,14 @@
       <category>News</category>
     </item>
     <item>
+      <title>HPESBNW05195 rev.2 - Vulnerability identified in HPE Networking SSE Agent for Windows</title>
+      <link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05195en_us&amp;docLocale=en_US</link>
+      <guid isPermaLink="false">https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05195en_us&amp;docLocale=en_US</guid>
+      <description>[Network] HPE Security Bulletins: HPESBNW05195 rev.2 - Vulnerability identified in HPE Networking SSE Agent for Windows</description>
+      <pubDate>Tue, 08 Dec 2026 16:30:51 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
       <title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
       <link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
       <guid isPermaLink="false">https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</guid>
@@ -830,6 +1184,294 @@
       <description>[News] SecurityWeek: As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity appeared first on SecurityWeek .</description>
       <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696</guid>
+      <description>[Cloud] Microsoft Security Response Center: Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-145697 Windows Storage Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697</guid>
+      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458</guid>
+      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-139913 Windows Workstation Service Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913</guid>
+      <description>[Cloud] Microsoft Security Response Center: Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173</guid>
+      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061</guid>
+      <description>[Cloud] Microsoft Security Response Center: Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648</guid>
+      <description>[Cloud] Microsoft Security Response Center: Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568</guid>
+      <description>[Cloud] Microsoft Security Response Center: Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709</guid>
+      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362</guid>
+      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363</guid>
+      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146</guid>
+      <description>[Cloud] Microsoft Security Response Center: Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147</guid>
+      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151</guid>
+      <description>[Cloud] Microsoft Security Response Center: Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153</guid>
+      <description>[Cloud] Microsoft Security Response Center: Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155</guid>
+      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156</guid>
+      <description>[Cloud] Microsoft Security Response Center: Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157</guid>
+      <description>[Cloud] Microsoft Security Response Center: Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134160 Windows Storage Spaces Controller Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134161 Windows Hyper-V Denial of Service Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161</guid>
+      <description>[Cloud] Microsoft Security Response Center: Null pointer dereference in Windows Hyper-V allows an authorized attacker to deny service locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-134162 Windows IP Routing Management Snapin Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162</guid>
+      <description>[Cloud] Microsoft Security Response Center: Improper access control in Windows IP Routing Management Snapin allows an authorized attacker to disclose information locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-135302 Microsoft Windows Search Component Information Disclosure Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302</guid>
+      <description>[Cloud] Microsoft Security Response Center: Access of resource using incompatible type ('type confusion') in Microsoft Windows Search Component allows an authorized attacker to disclose information locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-135303 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-135304 Windows iSCSI Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304</guid>
+      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-135305 Windows Fax and Scan Service Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305</guid>
+      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-135306 Windows iSCSI Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306</guid>
+      <description>[Cloud] Microsoft Security Response Center: Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
     </item>
     <item>
       <title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
@@ -1703,6 +2345,14 @@ The vulnerability affects both CloudVision Port ...</description>
       <category>News</category>
     </item>
     <item>
+      <title>Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-force acquire these private keys within seconds. For more information, see eMudhra Intermediate CA Compromise and the Cisco Talos blog post Compromised eMudhra intermediate certificates . For information about Splunk products and offerings, see Compromised eMudhra Intermediate Certificate Authorities on Splunk </description>
+      <pubDate>Fri, 04 Dec 2026 21:28:40 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
       <title>Chrome will stop trusting popular HTTPS certificates in March</title>
       <link>https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</link>
       <guid isPermaLink="false">https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</guid>
@@ -1757,6 +2407,14 @@ The vulnerability affects both CloudVision Port ...</description>
       <description>[News] BleepingComputer: Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]</description>
       <pubDate>Fri, 04 Dec 2026 18:09:49 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>ClamAV Vulnerabilities Affecting Cisco Products: November 2026</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</guid>
+      <description>[Network] Cisco Security Advisories: Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this advisory. For additional information on these vulnerabilities in ClamAV, see the ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that address these vulnerabilities. Notes: The Security Impact Rating (SIR) for these vulnerabilities is High only for Windows-based platforms because those platforms run the ClamAV scanning process in a p</description>
+      <pubDate>Fri, 04 Dec 2026 17:26:50 +0000</pubDate>
+      <category>Network</category>
     </item>
     <item>
       <title>In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</title>
@@ -1885,701 +2543,6 @@ The vulnerability affects both CloudVision Port ...</description>
       <description>[PKI] Lets Encrypt Blog: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
       <category>PKI</category>
-    </item>
-    <item>
-      <title>F5 Bets $700 Million on AI Agent Security With Zenity Deal</title>
-      <link>https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</guid>
-      <description>[News] SecurityWeek: This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 08:54:17 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Woolworths discloses data breach affecting up to 14 million Australians</title>
-      <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
-      <description>[News] BleepingComputer: Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 08:38:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Another Acronis Backup Plugin Zero-Day Exploited in Attacks</title>
-      <link>https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</guid>
-      <description>[News] SecurityWeek: A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 08:02:45 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
-      <link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</guid>
-      <description>[News] BleepingComputer: Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 07:37:14 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
-      <description>[News] BleepingComputer: DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Security Advisory 0231</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231</guid>
-      <description>[Network] Arista Security: Date: December 3, 2026
- 
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 3, 2026
-Initial release
-
-
-
-Description
-Arista Networks is providing this security update in response to the following security vulnerabilities in nginx, an open-source software application widely deployed as a web server, reverse proxy, and load balancer for high-volume internet traffic management.
-This set of vulnerabilities were discovered by external security researchers and disclosed on the nginx official we ...</description>
-      <pubDate>Fri, 04 Dec 2026 00:35:18 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>The NSA's six steps to prepare for post-quantum cryptography</title>
-      <link>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</link>
-      <guid isPermaLink="false">https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</guid>
-      <description>[News] Ars Technica Security: Preparing for quantum-safe encryption means securing today's systems.</description>
-      <pubDate>Thu, 03 Dec 2026 22:46:16 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected. Impacted versions: &lt; &lt; 0.9.0 Refer to the article for the most up-to-date and complete information.</description>
-      <pubDate>Thu, 03 Dec 2026 22:14:57 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Fake Meta Ads Manager apps in App Store stole Facebook accounts</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/</guid>
-      <description>[News] BleepingComputer: Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 22:14:03 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>American Bar Association battles AI-powered cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</guid>
-      <description>[News] BleepingComputer: The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 21:39:06 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Critical vBulletin flaw lets attackers run commands without logging in</title>
-      <link>https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</guid>
-      <description>[News] BleepingComputer: A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 21:04:26 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>NSA advises immediate transition to quantum-safe crypto. What you should know.</title>
-      <link>https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/</guid>
-      <description>[News] Ars Technica Security: Something is definitely afoot, but the NSA's vagueness makes it hard to know what.</description>
-      <pubDate>Thu, 03 Dec 2026 19:28:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</title>
-      <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</guid>
-      <description>[News] BleepingComputer: A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 19:21:39 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 03 Dec 2026 18:10:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 03 Dec 2026 18:10:34 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 03 Dec 2026 18:10:34 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
-      <link>https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</guid>
-      <description>[News] SecurityWeek: The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 16:51:28 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>GitHub History Exposes Two Years of Chinese Espionage Orders</title>
-      <link>https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/</guid>
-      <description>[News] SecurityWeek: The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 16:04:12 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
-      <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</guid>
-      <description>[News] BleepingComputer: ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
-      <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</guid>
-      <description>[News] BleepingComputer: Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 14:14:17 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</title>
-      <link>https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/</guid>
-      <description>[News] SecurityWeek: The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 13:51:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
-      <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
-      <description>[News] BleepingComputer: Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 13:30:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</title>
-      <link>https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/</guid>
-      <description>[News] SecurityWeek: Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 12:23:15 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Django Patches ‘Django4Shell’ Flaw Leading to RCE</title>
-      <link>https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/</guid>
-      <description>[News] SecurityWeek: Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 12:13:50 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Accenture Responds to INC Ransomware Group’s Data Theft Claims</title>
-      <link>https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/</guid>
-      <description>[News] SecurityWeek: Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 12:01:49 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cryptographic agility: part of your PQC migration</title>
-      <link>https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</guid>
-      <description>[Security] UK NCSC: Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.</description>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those ide</description>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>UK announces ransomware payment ban for public sector orgs</title>
-      <link>https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</guid>
-      <description>[News] BleepingComputer: The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 11:33:14 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>HPE Patches Critical Flaws in Central On-Premises Platform</title>
-      <link>https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/</guid>
-      <description>[News] SecurityWeek: Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 10:54:19 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</title>
-      <link>https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/</guid>
-      <description>[News] SecurityWeek: Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 10:32:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft: November Windows updates break Autodesk cloud sync</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/</guid>
-      <description>[News] BleepingComputer: Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]</description>
-      <pubDate>Thu, 03 Dec 2026 10:20:08 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Aikido Security’s Valuation Climbs to $4B With $370M Funding Round</title>
-      <link>https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/</guid>
-      <description>[News] SecurityWeek: The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 03 Dec 2026 09:29:48 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Port of Rotterdam Authority discloses data breach after cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</guid>
-      <description>[News] BleepingComputer: The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 09:08:34 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft: Recent Windows updates cause boot issues on some PCs</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</guid>
-      <description>[News] BleepingComputer: Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]</description>
-      <pubDate>Thu, 03 Dec 2026 07:25:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Osaic Wealth data breach impacts personal info of 3.3 million people</title>
-      <link>https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</guid>
-      <description>[News] BleepingComputer: Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 22:32:39 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: &gt;= 0.0.9 AND &lt; 0.1.10 Refer to the article for the most up-to-date and complete information.</description>
-      <pubDate>Wed, 02 Dec 2026 21:36:14 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
-      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</guid>
-      <description>[News] BleepingComputer: Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>New TZRat Android malware silently livestreams victims’ screens</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</guid>
-      <description>[News] BleepingComputer: A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 20:57:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: &lt; 0.2.0 Refer to the article for the most up-to-date and complete information.</description>
-      <pubDate>Wed, 02 Dec 2026 20:15:37 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</guid>
-      <description>[News] BleepingComputer: Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 19:30:57 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Foxconn confirms security breach after hackers demand $15 million</title>
-      <link>https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</guid>
-      <description>[News] BleepingComputer: Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 19:28:48 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</guid>
-      <description>[News] BleepingComputer: AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the "checkpoint web" and why AI agents need distinct identities, permissions, and accountability. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 17:18:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Sectigo Knowledge Base — official page changed (review required)</title>
-      <link>https://www.sectigo.com/knowledge-base</link>
-      <guid isPermaLink="false">https://www.sectigo.com/knowledge-base</guid>
-      <description>[PKI] Sectigo Knowledge Base: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
-      <category>PKI</category>
-    </item>
-    <item>
-      <title>pCloud confirms hackers accessed encrypted password vaults</title>
-      <link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</guid>
-      <description>[News] BleepingComputer: pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 16:06:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
-      <link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</guid>
-      <description>[News] SecurityWeek: Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 14:40:38 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Mint Security Emerges From Stealth With $35 Million in Funding</title>
-      <link>https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</guid>
-      <description>[News] SecurityWeek: The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 14:24:38 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>2026 CISO Salary Report: Company Size Matters More Than AI</title>
-      <link>https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/</guid>
-      <description>[News] SecurityWeek: Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Chrome 158 Update Patches 229 Vulnerabilities</title>
-      <link>https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/</guid>
-      <description>[News] SecurityWeek: Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 13:59:24 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million</title>
-      <link>https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/</guid>
-      <description>[News] SecurityWeek: A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 13:11:38 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>WhatsApp blocks logins on iPhones running older iOS versions</title>
-      <link>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</guid>
-      <description>[News] BleepingComputer: WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]</description>
-      <pubDate>Wed, 02 Dec 2026 13:05:42 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>NCSC advises urgent action on migration to post-quantum cryptography</title>
-      <link>https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography</guid>
-      <description>[Security] UK NCSC: US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Outsourced IT? Make Cyber Essentials easier</title>
-      <link>https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier</guid>
-      <description>[Security] UK NCSC: A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Defense Critical Infrastructure Community Coordination Guide</title>
-      <link>https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide</link>
-      <guid isPermaLink="false">https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide</guid>
-      <description>[Security] CISA Advisories: Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It out</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Telegram, WhatsApp Urge Users to Immediately Update Older iPhones</title>
-      <link>https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/</guid>
-      <description>[News] SecurityWeek: Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 11:50:57 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat</title>
-      <link>https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/</guid>
-      <description>[News] SecurityWeek: Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 11:33:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>HPE warns of hardcoded credentials in Networking COP platform</title>
-      <link>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</guid>
-      <description>[News] BleepingComputer: Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 11:31:04 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance</title>
-      <link>https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/</guid>
-      <description>[News] SecurityWeek: AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 10:55:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round</title>
-      <link>https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</guid>
-      <description>[News] SecurityWeek: OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 10:47:13 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>FBI warns of scammers impersonating European venture capitalists</title>
-      <link>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</guid>
-      <description>[News] BleepingComputer: The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 10:16:28 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Google upgrades Android security and scam protection features</title>
-      <link>https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</guid>
-      <description>[News] BleepingComputer: Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]</description>
-      <pubDate>Wed, 02 Dec 2026 08:54:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Osaic Wealth Data Breach Affects 3.3 Million Individuals</title>
-      <link>https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/</guid>
-      <description>[News] SecurityWeek: The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 02 Dec 2026 08:15:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
-      <link>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</guid>
-      <description>[News] BleepingComputer: A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]</description>
-      <pubDate>Tue, 01 Dec 2026 21:59:05 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If an installation has no network access or uses a pinned or fallback runtime, it might not update on </description>
-      <pubDate>Tue, 01 Dec 2026 21:12:05 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
-      <description>[News] BleepingComputer: Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]</description>
-      <pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>UK probes suspected AI-powered cyberattack on pensions department</title>
-      <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
-      <description>[News] BleepingComputer: The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]</description>
-      <pubDate>Tue, 01 Dec 2026 19:59:41 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log directory that are readable by the database server process by supplying a crafted foreign table file name. Impacted versions: &lt; 1.5 Refer to the article for the most up-to-date and complete informati</description>
-      <pubDate>Tue, 01 Dec 2026 19:45:30 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Megaport Updates — official page changed (review required)</title>
-      <link>https://docs.megaport.com/whatsnew/</link>
-      <guid isPermaLink="false">https://docs.megaport.com/whatsnew/</guid>
-      <description>[Network] Megaport Updates: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Sectigo Knowledge Base — official page changed (review required)</title>
-      <link>https://www.sectigo.com/knowledge-base</link>
-      <guid isPermaLink="false">https://www.sectigo.com/knowledge-base</guid>
-      <description>[PKI] Sectigo Knowledge Base: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 01 Dec 2026 19:18:05 +0000</pubDate>
-      <category>PKI</category>
-    </item>
-    <item>
-      <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
-      <link>https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</guid>
-      <description>[News] Ars Technica Security: New algorithm is wildly impractical. Here's why it matters anyway.</description>
-      <pubDate>Tue, 01 Dec 2026 19:17:08 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Canada says AI-driven attack breached its export permit system</title>
-      <link>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</guid>
-      <description>[News] BleepingComputer: Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]</description>
-      <pubDate>Tue, 01 Dec 2026 18:07:57 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
-      <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</guid>
-      <description>[News] BleepingComputer: Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]</description>
-      <pubDate>Tue, 01 Dec 2026 17:50:15 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Security Advisory 0230</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25241-security-advisory-0230</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25241-security-advisory-0230</guid>
-      <description>[Network] Arista Security: Date: December 1, 2026
-Advance Notice for Publication of Dec 08, 2026 Security Advisories Release
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 1, 2026
-Initial release
-
-
-
-Update Type:
-Informational
-Overview:
-As part of Arista’s ongoing commitment to security and transparency, Arista is providing advance notice for multiple Security Advisories scheduled for publication on December 8th, 2026.
-Background
-Recent enhancements to our vulnerability detection processes have resulted in  ...</description>
-      <pubDate>Tue, 01 Dec 2026 16:56:46 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google lets users opt out of AI training on Search activity without disabling Search history</title>
-      <link>https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</guid>
-      <description>[News] BleepingComputer: Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]</description>
-      <pubDate>Tue, 01 Dec 2026 16:10:33 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Why the Service Desk Must Rethink Identity Verification</title>
-      <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
-      <description>[News] BleepingComputer: AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]</description>
-      <pubDate>Tue, 01 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>OpenSSL 3.5.10</title>
-      <link>https://github.com/openssl/openssl/releases/tag/openssl-3.5.10</link>
-      <guid isPermaLink="false">https://github.com/openssl/openssl/releases/tag/openssl-3.5.10</guid>
-      <description>[Infrastructure] OpenSSL Releases: OpenSSL 3.5.10 is a security patch release.  The most severe CVE fixed in this release is Low. This release incorporates the following bug fixes and mitigations: Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE-2026-84786 ) Fixed use of uninitialized stack data in QUIC automated peer detection. ( CVE-2026-88822 ) Fixed AES-GCM-SIV AAD forgery after a zero-length incremental AAD update. ( CVE-2026-88823 ) Fixed use-after-free on retransmitted QUIC CRYPTO frames. ( CVE-2026-95691 ) Fixed out-of-bounds </description>
-      <pubDate>Tue, 01 Dec 2026 14:29:51 +0000</pubDate>
-      <category>Infrastructure</category>
-    </item>
-    <item>
-      <title>OpenSSL 4.0.4</title>
-      <link>https://github.com/openssl/openssl/releases/tag/openssl-4.0.4</link>
-      <guid isPermaLink="false">https://github.com/openssl/openssl/releases/tag/openssl-4.0.4</guid>
-      <description>[Infrastructure] OpenSSL Releases: OpenSSL 4.0.4 is a security patch release.  The most severe CVE fixed in this release is Moderate. This release incorporates the following bug fixes and mitigations: Fixed ECH server name verification bypass after HelloRetryRequest . ( CVE-2026-120665 ) Fixed heap buffer overflow when re-encoding cached ASN.1 items above INT_MAX . ( CVE-2026-120667 ) Fixed unbounded memory growth in ECH transcript buffer from repeated ClientHello s. ( CVE-2026-123780 ) Fixed out-of-bounds read in TLS 1.3 key-share processing with Suite B flag. ( CVE-2026-35190 ) Fixed unbounded out-of-order fragment reassembly in QUIC streams. ( CVE-2026-84785 ) Fixed possible NULL dereference in non-SMTP DANE clients. ( CVE</description>
-      <pubDate>Tue, 01 Dec 2026 14:22:37 +0000</pubDate>
-      <category>Infrastructure</category>
     </item>
   </channel>
 </rss>
