@@ -18119,6 +18119,118 @@
       "category": "Cloud",
       "published": "2026-12-11T13:29:08.674786+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-027": {
+      "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-10T23:19:17+00:00",
+      "description": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely. At the time of writing, there are no public reports of exploitation or attempted exploitation of the vulnerabilities. CERT-EU strongly recommends upgrading affected appliances to the fixed releases as soon as possible, prioritising internet-facing NetScaler instances."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-024": {
+      "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-10T22:05:24+00:00",
+      "description": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145705 (dubbed iis2bleed), a high severity information disclosure vulnerability in HTTP.sys that can leak \"web.config\" contents. When Microsoft published its advisory, CVE-2026-142748 was not known to be exploited. Searchlight Cyber, which discovered the vulnerability, has since reported that a proof-of-concept exploit was published by VulnCheck and that GreyNoise recorded in-the-wild exploitation. ["
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-026": {
+      "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-10T14:36:06+00:00",
+      "description": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device. The Cisco PSIRT reports active exploitation of this vulnerability. CERT-EU strongly recommends reviewing the appliances for indicators of compromise and preserving logs, then updating the Anti-Spam engine to a fixed version as soon as possible."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-025": {
+      "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-10T14:35:33+00:00",
+      "description": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code. F5 reports that this vulnerability is being exploited in the wild. CERT-EU strongly recommends applying the relevant F5 engineering hotfix as soon as possible, prioritising internet-facing BIG-IP APM instances with a VDI profile configured, and checking affected devices for signs of compromise."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-023": {
+      "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-07T15:16:17+00:00",
+      "description": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends immediately verifying that the Microsoft mitigation is applied on all on-premise Exchange Server SE instances hosting OWA, and installing the security update as soon as it is released."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-022": {
+      "title": "2026-022: Critical vulnerabilities in Nginx",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-11-18T18:30:42+00:00",
+      "description": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process. While researchers managed to successfully demonstrate the use of CVE-2026-123007, no exploitation in the wild has been reported yet. It is recommended to swiftly update NGINX as soon as possible, prioritising internet facing appliances."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-021": {
+      "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-11-18T10:11:05+00:00",
+      "description": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE). CERT-EU recommends updating vulnerable version of OpenJDK, prioritising internet facing applications."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-020": {
+      "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-11-12T18:20:53+00:00",
+      "description": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service. Citrix reports no exploitation, and no public proof-of-concept has been confirmed. CERT-EU strongly recommends upgrading all customer-managed NetScaler ADC and NetScaler Gateway appliances to the fixed releases. Internet-facing Gateway and AAA appliances should be upgraded first."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-018": {
+      "title": "2026-018: Critical Vulnerabilities in PHP",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-018/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-10-23T16:36:26+00:00",
+      "description": "On 20 October 2026, the PHP project announced an upcoming security release addressing two critical vulnerabilities in PHP. Public reports indicated that these vulnerabilities could lead to remote code execution (RCE). The PHP team released the fixes today, 21 October 2026 at 13:30 UTC, in PHP versions 8.5.12, 8.4.27, 8.3.36 and 8.2.35. Both vulnerabilities can allow unauthenticated remote code execution. Technical details are now being discussed publicly, and initial proofs of concept (PoCs) have begun to circulate. This raises the likelihood that attackers are already exploiting the vulnerabilities. [New] On 23 October, PHP disclosed a new RCE vulnerability. However, it affects only web app"
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-019": {
+      "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-019/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-10-22T11:14:22+00:00",
+      "description": "On 21 October 2026, GitLab published a security advisory addressing several vulnerabilities among which a critical flaw that could allow an unauthenticated user to execute arbitrary code on a GitLab server. CERT-EU recommends organisations to update affected assets as soon as possible, prioritising internet facing assets, and to run an assessment to identify compromised assets."
+    },
+    "url:https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack": {
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-11T13:32:50+00:00",
+      "description": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek ."
+    },
+    "page:8d10118ce9715494ef1b10bb": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-11T13:51:53.426443+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:2ae30fa8f82c0d0e47787f24": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-11T13:51:53.426443+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:db6bb255823bfe9cbd5b09a3": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-11T13:51:53.426443+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -18126,9 +18238,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "7b11e209f4f18466292a18e810a4ce4a0b84f64cbd18c72e7d0a2bee6257f114",
-    "https://azure.status.microsoft/en-us/status": "aa27efc2bac6d00ef4b1ce5ddffda9a3ba50723c51615639029f2199963feecc",
-    "https://status.cloud.google.com/": "02c576f9bc76215a7e3ca9ea3ab66d0b7987ea6adc5abdbe53e6c71b82389f74",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "04399d982463a43de3a974f10782e381abcc2deaa7a3587b958e493f2bc7650e",
+    "https://azure.status.microsoft/en-us/status": "ed4fb746690374f546b8682c55e2e6fd5eaf56729e0a39846a3286fd5b166807",
+    "https://status.cloud.google.com/": "389ed1d90c2ec72af300b7a14c8299b15dcdf15e4caccf39fb83b86467a25482",
     "https://cloud.google.com/support/bulletins": "8faa79bd26ed46fad1d3c8d9011f124485f481ebf0bb76fb1d97c83993b12629",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",

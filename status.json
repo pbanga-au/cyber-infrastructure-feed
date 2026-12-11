@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-11T13:29:08.674786+00:00",
-  "sources_successful": 23,
+  "last_run_utc": "2026-12-11T13:51:53.426443+00:00",
+  "sources_successful": 24,
   "failures": [
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
     "ACSC Advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/advisories (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ww"
@@ -12,6 +12,12 @@
       "mode": "rss",
       "status": "ok",
       "entries_available": 30
+    },
+    {
+      "source": "CERT-EU Security Advisories",
+      "mode": "rss",
+      "status": "ok",
+      "entries_available": 10
     },
     {
       "source": "ACSC Alerts",
@@ -166,7 +172,7 @@
       "note": "Page monitoring only; no individual advisories extracted"
     }
   ],
-  "feed_sources": 17,
+  "feed_sources": 18,
   "page_monitors": 8,
   "note": "Page-monitor success means page readable, not that advisories were extracted"
 }

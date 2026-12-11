@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:29:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:51:53 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 13:51:53 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 13:51:53 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 11 Dec 2026 13:51:53 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>GitHub Confirms Customer Data Stolen in May Cyberattack</title>
+      <link>https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/</guid>
+      <description>[News] SecurityWeek: A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 11 Dec 2026 13:32:50 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -176,6 +208,14 @@
       <category>PKI</category>
     </item>
     <item>
+      <title>2026-027: Critical Vulnerabilities in Citrix NetScaler Products</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-027/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-027/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a Denial-of-Service (DoS) and possibly execute arbitrary code remotely. At the time of writing, there are no public reports of exploitation or attempted exploitation of the vulnerabilities. CERT-EU strongly recommends upgrading affected appliances to the fixed releases as soon as possible, prioritising internet-facing NetScaler instances.</description>
+      <pubDate>Thu, 10 Dec 2026 23:19:17 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
       <title>Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
       <link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</guid>
@@ -198,6 +238,14 @@
       <description>[Network] Cisco Security Advisories: A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco IOS XE Software startup configuration. An attacker could exploit this vulnerability by polling an affected device from a source address that should have been denied. A successful exploit could allow </description>
       <pubDate>Thu, 10 Dec 2026 22:30:25 +0000</pubDate>
       <category>Network</category>
+    </item>
+    <item>
+      <title>2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-024/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-024/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145705 (dubbed iis2bleed), a high severity information disclosure vulnerability in HTTP.sys that can leak "web.config" contents. When Microsoft published its advisory, CVE-2026-142748 was not known to be exploited. Searchlight Cyber, which discovered the vulnerability, has since reported that a proof-of-concept exploit was published by VulnCheck and that GreyNoise recorded in-the-wild exploitation. [</description>
+      <pubDate>Thu, 10 Dec 2026 22:05:24 +0000</pubDate>
+      <category>Security</category>
     </item>
     <item>
       <title>New TurnTag ICS malware changed settings in attacks on water utilities</title>
@@ -424,6 +472,22 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <description>[News] SecurityWeek: More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .</description>
       <pubDate>Thu, 10 Dec 2026 15:31:31 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-026/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-026/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device. The Cisco PSIRT reports active exploitation of this vulnerability. CERT-EU strongly recommends reviewing the appliances for indicators of compromise and preserving logs, then updating the Anti-Spam engine to a fixed version as soon as possible.</description>
+      <pubDate>Thu, 10 Dec 2026 14:36:06 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-025/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-025/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code. F5 reports that this vulnerability is being exploited in the wild. CERT-EU strongly recommends applying the relevant F5 engineering hotfix as soon as possible, prioritising internet-facing BIG-IP APM instances with a VDI profile configured, and checking affected devices for signs of compromise.</description>
+      <pubDate>Thu, 10 Dec 2026 14:35:33 +0000</pubDate>
+      <category>Security</category>
     </item>
     <item>
       <title>Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</title>
@@ -1945,6 +2009,14 @@ The vulnerability affects both CloudVision Port ...</description>
       <category>News</category>
     </item>
     <item>
+      <title>2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-023/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-023/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends immediately verifying that the Microsoft mitigation is applied on all on-premise Exchange Server SE instances hosting OWA, and installing the security update as soon as it is released.</description>
+      <pubDate>Mon, 07 Dec 2026 15:16:17 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
       <title>Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem</title>
       <link>https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</guid>
@@ -2471,78 +2543,6 @@ The vulnerability affects both CloudVision Port ...</description>
       <description>[News] SecurityWeek: The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .</description>
       <pubDate>Fri, 04 Dec 2026 11:50:11 +0000</pubDate>
       <category>News</category>
-    </item>
-    <item>
-      <title>Acquia Data Breach Puts Customer Credentials at Risk</title>
-      <link>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</guid>
-      <description>[News] SecurityWeek: The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 11:34:01 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</title>
-      <link>https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 10:51:24 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hackers now exploiting critical Veeam flaws patched in August</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</guid>
-      <description>[News] BleepingComputer: Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 10:50:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>UK Advances Targeted Ransomware Payment Ban</title>
-      <link>https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</guid>
-      <description>[News] SecurityWeek: Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 04 Dec 2026 10:42:06 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Meta faces massive EU fine over Facebook, Instagram scam ads</title>
-      <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</guid>
-      <description>[News] BleepingComputer: The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]</description>
-      <pubDate>Fri, 04 Dec 2026 09:44:22 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Lets Encrypt Blog — official page changed (review required)</title>
-      <link>https://letsencrypt.org/blog/</link>
-      <guid isPermaLink="false">https://letsencrypt.org/blog/</guid>
-      <description>[PKI] Lets Encrypt Blog: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 04 Dec 2026 09:41:16 +0000</pubDate>
-      <category>PKI</category>
     </item>
   </channel>
 </rss>
