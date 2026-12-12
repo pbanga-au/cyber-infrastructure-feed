@@ -18391,6 +18391,54 @@
       "category": "Cloud",
       "published": "2026-12-11T20:54:25.328535+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "cve:CVE-2026-149916": {
+      "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-11T21:56:26+00:00",
+      "description": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets but can be configured to do so. Builds without the FIPS TLS provider feature are not affected. Refer to the article "
+    },
+    "cve:CVE-2026-150127": {
+      "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-11T21:56:36+00:00",
+      "description": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: < v1.93.0 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million": {
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-12T10:06:50+00:00",
+      "description": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek ."
+    },
+    "page:10d9c31a80641b0885971917": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-12T11:08:04.131432+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:f90f9d20c1473fe876818472": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-12T11:08:04.131432+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:0faeac14280bc96b97d10366": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-12T11:08:04.131432+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -18398,9 +18446,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "941b38c33332984e201f42dbeb643e113bf316326280fae344b9d2fa856e373a",
-    "https://azure.status.microsoft/en-us/status": "fb04eeeae87fe4fe7feed0f78f32755a4b0fd9f86be9a10374436411cc3a09f7",
-    "https://status.cloud.google.com/": "413cf7f188a09c0174c9b18b68b2e1891e8ac5d9e82c5853f856693a1f81e274",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "c034797c4b6f53d88c0e02264ad0a87477cf12a99eb7a1aa2c2904708dea5545",
+    "https://azure.status.microsoft/en-us/status": "11ecf54a6b4d1e74f8e5075015c4fe1f54f91e20729313462062a7cc57efa0f7",
+    "https://status.cloud.google.com/": "598b9debf979a5c405a7251566d72ee6e9d587d75ac86a00036511bb835b6483",
     "https://cloud.google.com/support/bulletins": "9d8a2531036066dceccbe1d7cffd50f203e908f3aefd3486b012964b00d1e6e4",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
