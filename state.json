@@ -408,142 +408,6 @@
       "published": "2026-10-16T00:00:00+00:00",
       "description": ""
     },
-    "cve:CVE-2026-102081": {
-      "title": "2026-10 Security Bulletin: Junos OS: SRX 4000 Series, SRX5000 Series and MX Series with SPC3: With application services configured, high session churn causes memory leak which will ultimately impact traffic (CVE-2026-102081)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-SRX-4000-Series-SRX5000-Series-with-SPC3-With-application-services-configured-high-session-churn-causes-memory-leak-which-will-ultimately-impact-traffic-CVE-2026-102081",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-Evolved-Multiple-vulnerabilities-resolved": {
-      "title": "2026-10 Security Bulletin: Junos OS Evolved: Multiple vulnerabilities resolved",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-Evolved-Multiple-vulnerabilities-resolved",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-MX-Series-Multiple-vulnerabilities-resolved": {
-      "title": "2026-10 Security Bulletin: Junos OS: MX Series: Multiple vulnerabilities resolved",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-MX-Series-Multiple-vulnerabilities-resolved",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-Multiple-vulnerabilities-resolved": {
-      "title": "2026-10 Security Bulletin: Junos OS: Multiple vulnerabilities resolved",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-Multiple-vulnerabilities-resolved",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-Multiple-vulnerabilities-resolved": {
-      "title": "2026-10 Security Bulletin: Junos OS and Junos OS Evolved: Multiple vulnerabilities resolved",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-Multiple-vulnerabilities-resolved",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-SRX-Series-Multiple-vulnerabilities-resolved": {
-      "title": "2026-10 Security Bulletin: Junos OS and Junos OS Evolved: SRX Series: Multiple vulnerabilities resolved",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-SRX-Series-Multiple-vulnerabilities-resolved",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Juniper-Cloud-Native-Router-Multiple-vulnerabilities-resolved-in-26-2-release": {
-      "title": "2026-10 Security Bulletin: Juniper Cloud-Native Router: Multiple vulnerabilities resolved in 26.2 release",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Juniper-Cloud-Native-Router-Multiple-vulnerabilities-resolved-in-26-2-release",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102077": {
-      "title": "2026-10 Security Bulletin: Junos OS: MX Series with SPC3: In a NAT scenario malformed packets will lead to resource leaks and eventually traffic stops (CVE-2026-102077)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-MX-Series-with-SPC3-In-a-NAT-scenario-malformed-packets-will-lead-to-resource-leaks-and-eventually-traffic-stops-CVE-2026-102077",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102078": {
-      "title": "2026-10 Security Bulletin: Junos OS: SRX Series: A high volume of DNS traffic over TCP can lead to a flowd crash (CVE-2026-102078)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-SRX-Series-A-high-volume-of-DNS-traffic-over-TCP-can-lead-to-a-flowd-crash-CVE-2026-102078",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102079": {
-      "title": "2026-10 Security Bulletin: Junos OS: MX Series: Missing Authorization for specific 'request' CLI commands allows command injection (CVE-2026-102079)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-MX-Series-Missing-Authorization-for-specific-request-CLI-commands-allows-command-injection-CVE-2026-102079",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102080": {
-      "title": "2026-10 Security Bulletin: Junos OS: MX Series: Malformed SyncE or PTP clock input causes continuous RE switchover (CVE-2026-102080)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-MX-Series-Malformed-SyncE-or-PTP-clock-input-causes-continuous-RE-switchover-CVE-2026-102080",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102082": {
-      "title": "2026-10 Security Bulletin: Junos OS: SRX Series: If TLS session resumption is configured and a specific TLS message is received a PFE crash occurs (CVE-2026-102082)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-SRX-Series-If-TLS-session-resumption-is-configured-and-a-specific-TLS-message-is-received-a-PFE-crash-occurs-CVE-2026-102082",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102083": {
-      "title": "2026-10 Security Bulletin: Junos OS: SRX Series: With WebFiltering enabled prolonged HTTP session load can cause a crash (CVE-2026-102083)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-SRX-Series-With-WebFiltering-enabled-prolonged-HTTP-session-load-can-cause-a-crash-CVE-2026-102083",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102084": {
-      "title": "2026-10 Security Bulletin: Junos OS: SRX Series: In an ADVPN scenario a malformed message from a peer causes Remote Code Execution (CVE-2026-102084)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-SRX-Series-In-an-ADVPN-scenario-a-malformed-message-from-a-peer-causes-Remote-Code-Execution-CVE-2026-102084",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102085": {
-      "title": "2026-10 Security Bulletin: Junos OS Evolved: A port which has been inadvertently exposed can be reached by an attacker (CVE-2026-102085)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-Evolved-A-port-which-has-been-inadvertently-exposed-can-be-reached-by-an-attacker-CVE-2026-102085",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102086": {
-      "title": "2026-10 Security Bulletin: Junos OS: SRX Series: Multiple DNS queries processed by SecIntel and DGA in the same session cause a flowd crash (CVE-2026-102086)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-SRX-Series-Multiple-DNS-queries-processed-by-SecIntel-and-DGA-in-the-same-session-cause-a-flowd-crash-CVE-2026-102086",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-102087": {
-      "title": "2026-10 Security Bulletin: Junos OS and Junos OS Evolved: If in a traffic engineering scenario a specific valid BGP-LS attribute is received rpd crashes (CVE-2026-102087)",
-      "url": "https://supportportal.juniper.net/s/article/2026-10-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-If-in-a-traffic-engineering-scenario-a-specific-valid-BGP-LS-attribute-is-received-rpd-crashes-CVE-2026-102087",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-14T00:00:00+00:00",
-      "description": ""
-    },
     "url:https://aws.amazon.com/security/security-bulletins/rss/2026-137-aws": {
       "title": "Issue in the Linux kernel virtio-net/TAP networking path affecting KVM-based hypervisors",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-137-aws/",
@@ -18439,6 +18303,54 @@
       "category": "Cloud",
       "published": "2026-12-12T11:08:04.131432+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities": {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-12T17:50:56+00:00",
+      "description": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout": {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-12T15:16:54+00:00",
+      "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime": {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-12T14:10:19+00:00",
+      "description": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
+    },
+    "page:2d3cb02a97978b8a77453312": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-13T02:56:03.863298+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:4a12aadfb6e971a1a2ca2ae5": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-13T02:56:03.863298+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:a790e6292d9d04a11f37fbde": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-13T02:56:03.863298+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -18446,9 +18358,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "c034797c4b6f53d88c0e02264ad0a87477cf12a99eb7a1aa2c2904708dea5545",
-    "https://azure.status.microsoft/en-us/status": "11ecf54a6b4d1e74f8e5075015c4fe1f54f91e20729313462062a7cc57efa0f7",
-    "https://status.cloud.google.com/": "598b9debf979a5c405a7251566d72ee6e9d587d75ac86a00036511bb835b6483",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "b8e703734ccc22982343f62789008d2da8cd700af49138ec97e5e381b4eaae2f",
+    "https://azure.status.microsoft/en-us/status": "29f73aa694ac037e06a62e32ae758a915cf33cebd118e07f67e682ebd90b27a3",
+    "https://status.cloud.google.com/": "eba7267b055c7fe5122cfcf6485f295d38ce7513a1c17a1359ddb5a486cb8f5a",
     "https://cloud.google.com/support/bulletins": "9d8a2531036066dceccbe1d7cffd50f203e908f3aefd3486b012964b00d1e6e4",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",

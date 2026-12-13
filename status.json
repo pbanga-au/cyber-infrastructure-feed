@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-12T11:08:04.131432+00:00",
+  "last_run_utc": "2026-12-13T02:56:03.863298+00:00",
   "sources_successful": 24,
   "failures": [
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
@@ -101,7 +101,7 @@
       "source": "Microsoft Security Response Center",
       "mode": "rss",
       "status": "ok",
-      "entries_available": 5950
+      "entries_available": 5944
     },
     {
       "source": "HPE Security Bulletins",
