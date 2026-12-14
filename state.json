@@ -392,14 +392,6 @@
       "published": "2026-10-16T17:34:49+00:00",
       "description": "Bulletin ID: 2026-139-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/16/2026 10:15 AM PDT Description: FreeRTOS-Plus-TCP is an open-source, thread-safe TCP/IP stack for the FreeRTOS kernel, distributed by Amazon for use on embedded and IoT devices. AWS identified two issues with FreeRTOS-Plus-TCP, affecting multiple versions. CVE-2026-102551: improper verification of the source of a communication channel in the IPv6 Router Advertisement handler. The handler does not fully validate that a received Router Advertisement originates from an on-link source before acting on it. Under certain conditions, a remote third-party might influence an endpoint's IPv6 gatewa"
     },
-    "cve:CVE-2026-110310": {
-      "title": "CVE-2026-110310 - RSA PKCS#1 v1.5 padding oracle via legacy envelope key format downgrade in Amazon S3 Encryption Client for .NET",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-135-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-14T19:48:49+00:00",
-      "description": "Bulletin ID: 2026-135-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/14/2026 12:30 PM PDT Description: We identified CVE-2026-110310, an issue in Amazon S3 encryption client for .NET that could allow a remote user who can read encrypted objects in the S3 bucket can force a padding downgrade by altering the padding scheme recorded in an object's metadata to legacy PKCS#1 v1.5. Since this padding scheme is susceptible to the Bleichenbacher attack, the user can use a PKCS#1 v1.5 padding oracle to recover the RSA-wrapped envelope key and decrypt the object. Impacted versions: >= 2.1.0; 3.0.0 to 3.2.1; 4.0.0 to 4.0.2 Please refer to the article below for the most"
-    },
     "cve:CVE-2026-112408": {
       "title": "CVE-2026-112408 - Missing bucket ownership verification in Amazon SageMaker Python SDK default_bucket()",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-142-aws/",
@@ -431,14 +423,6 @@
       "category": "Cloud",
       "published": "2026-10-22T20:40:51+00:00",
       "description": "Bulletin ID: 2026-147-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/22/2026 13:30 PM PDT Description: aws-c-mqtt is a C99 implementation of the MQTT 3.1.1 and MQTT5 specifications, distributed as part of the AWS Common Runtime (CRT) and bundled in the AWS IoT Device SDK for C++ v2. We identified CVE-2026-115417, a memory allocation with excessive size value (CWE-789) in the library's MQTT 3.1.1 compatibility adapter. Under certain conditions, a remote actor could cause a denial of service of the client process. Impacted versions: >= 0.9.1 AND < 0.16.2 Please refer to the article below for the most up-to-date and complete information related to this AWS Secu"
-    },
-    "cve:CVE-2026-110248": {
-      "title": "CVE-2026-110248 - Insertion of sensitive information into log files in Amazon SageMaker Python SDK",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-134-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-14T18:38:55+00:00",
-      "description": "Bulletin ID: 2026-134-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/14/2026 11:30 AM PDT Description: Amazon SageMaker Python SDK is an open source library for training and deploying machine learning models on Amazon SageMaker. We identified CVE-2026-110248, an issue in the git_utils.py component of Amazon SageMaker Python SDK. When a Git clone operation fails, repository credentials in subprocess error output are written to CloudWatch Logs without redaction. An authenticated remote user with access to those logs is able to obtain the plaintext credentials. Impacted versions: - Amazon SageMaker Python SDK V2 versions before 2.257.3 - Amazon SageMaker Python"
     },
     "url:https://www.bleepingcomputer.com/news/security/you-gave-your-ai-agent-access-but-who-is-giving-it-orders": {
       "title": "You gave your AI agent access, but who is giving it orders?",
@@ -711,14 +695,6 @@
       "category": "News",
       "published": "2026-10-15T20:32:41+00:00",
       "description": "The incident is likely 1st confirmation of mercenary spyware delivered by targeted ads."
-    },
-    "url:https://arstechnica.com/security/2026/10/fridge-hack-costing-millions-and-sparking-fires-stemmed-from-poor-security": {
-      "title": "Fridge hack costing millions and sparking fires stemmed from poor security",
-      "url": "https://arstechnica.com/security/2026/10/fridge-hack-costing-millions-and-sparking-fires-stemmed-from-poor-security/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-14T21:35:09+00:00",
-      "description": "Incident hitting 700 supermarkets exploited outdated devices exposed to the Internet."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -18287,6 +18263,30 @@
       "category": "Cloud",
       "published": "2026-12-13T17:45:24.095679+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:bebf2ffa0315a72cd6faf791": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-14T07:55:25.935524+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:c3de90e5b3bef5e5fe212936": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-14T07:55:25.935524+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:e2383ce4b4a00f220b61e51e": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-14T07:55:25.935524+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -18294,9 +18294,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "47d448811ab36f4a0aaf58b94f6698bcfc1a753104a5d70ae80819fc4ecee17b",
-    "https://azure.status.microsoft/en-us/status": "d824071bc91c157dc63303cb5a725c3eb813c7bf5c122ba0251264c0d26b7f2f",
-    "https://status.cloud.google.com/": "19162cce86d28b88ffc7747517315acdfbeea8c0a9ed55b880bdcd444d4bdb1b",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "94569560f4f2aa9f914c0f643695e9b7f54519978d51478495a26bd6603e2a51",
+    "https://azure.status.microsoft/en-us/status": "703369a506362b20914fe341f63f5487a09d7479f4e9261ee0238b04b3f6b7f9",
+    "https://status.cloud.google.com/": "557f886c743d0933da310ed9b2a650a507eda1ec35caa36b52975dedd181173f",
     "https://cloud.google.com/support/bulletins": "9d8a2531036066dceccbe1d7cffd50f203e908f3aefd3486b012964b00d1e6e4",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
