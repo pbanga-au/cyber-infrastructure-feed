@@ -256,22 +256,6 @@
       "published": "2026-10-20T12:00:00+00:00",
       "description": "A revolution is underway at the intersection of AI and cyber security."
     },
-    "url:https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance": {
-      "title": "Post-quantum updates to our TLS guidance",
-      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
-      "source": "UK NCSC",
-      "category": "Security",
-      "published": "2026-10-15T12:00:00+00:00",
-      "description": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate."
-    },
-    "url:https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data": {
-      "title": "Using TLS to protect data",
-      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
-      "source": "UK NCSC",
-      "category": "Security",
-      "published": "2026-10-15T12:00:00+00:00",
-      "description": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions."
-    },
     "cve:CVE-2026-109618,CVE-2026-109619": {
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: HIGH)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
@@ -288,62 +272,6 @@
       "published": "2026-10-17T00:55:00+00:00",
       "description": ""
     },
-    "cve:CVE-2026-0317": {
-      "title": "CVE-2026-0317 PAN-OS: Denial of Service Vulnerability (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0317",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-15T18:30:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-0322": {
-      "title": "CVE-2026-0322 PAN-OS: Authenticated Remote Code Execution (RCE) in the Management Interface (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0322",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-15T18:30:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-0320": {
-      "title": "CVE-2026-0320 PAN-OS: Authenticated Admin Command Injection Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0320",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-15T18:30:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2026-0321": {
-      "title": "CVE-2026-0321 PAN-OS: Denial of Service (DoS) Vulnerabilities in Network Services (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0321",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-15T18:30:00+00:00",
-      "description": ""
-    },
-    "cve:CVE-2025-52989": {
-      "title": "2025-07 Security Bulletin: Junos OS and Junos OS Evolved: Annotate configuration command can be used for privilege escalation (CVE-2025-52989)",
-      "url": "https://supportportal.juniper.net/s/article/2025-07-Security-Bulletin-Junos-OS-and-Junos-OS-Evolved-Annotate-configuration-command-can-be-used-for-privilege-escalation-CVE-2025-52989",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-16T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://supportportal.juniper.net/s/article/On-Demand-Session-Smart-Router-SSR-and-Conductor-patch-release-notification": {
-      "title": "On Demand: Session Smart Router (SSR) and Conductor patch release notification",
-      "url": "https://supportportal.juniper.net/s/article/On-Demand-Session-Smart-Router-SSR-and-Conductor-patch-release-notification",
-      "source": "Juniper Security",
-      "category": "Network",
-      "published": "2026-10-16T00:00:00+00:00",
-      "description": ""
-    },
-    "url:https://aws.amazon.com/security/security-bulletins/rss/2026-137-aws": {
-      "title": "Issue in the Linux kernel virtio-net/TAP networking path affecting KVM-based hypervisors",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-137-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-15T19:03:20+00:00",
-      "description": "Bulletin ID: 2026-137-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/15/2026 10:30 AM PDT Description: AWS is aware of an issue in the Linux kernel's virtio-net/TAP networking path (CVE-2026-99999) that affects KVM-based hypervisors running unpatched Linux kernel versions 4.4 through 6.18. This issue could allow an actor with privileged access inside a guest virtual machine to send specially crafted network packets that corrupt host kernel memory that could result in disclosure of host memory or a denial of service. AWS-managed compute and container services, including Amazon EC2 instances, AWS Lambda, and AWS Fargate, are not affected. There is no action re"
-    },
     "cve:CVE-2026-115419": {
       "title": "CVE-2026-115419 - Unintended disclosure of data element to wrong session in Strands Agents SDK A2A Server",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-146-aws/",
@@ -359,14 +287,6 @@
       "category": "Cloud",
       "published": "2026-10-20T20:19:42+00:00",
       "description": "Bulletin ID: 2026-140-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/20/2026 13:00 PM PDT Description: Kiro Crew is an open-source personal AI agent that can be reached from a web dashboard, a CLI, or messaging channels such as WhatsApp, and that runs tools on the operator's machine. We identified CVE-2026-112380, an authorization issue in the WhatsApp channel and the internal subagent run-control endpoints. In certain configurations where a WhatsApp group was added to an operator's allowed groups, or where the direct-message policy was set to open, a member of that WhatsApp group could send instructions to another session's subagent. The subagent then execu"
-    },
-    "cve:CVE-2026-110812": {
-      "title": "CVE-2026-110812 - Deserialization of untrusted data in the Gremlin graph-import path in Amazon Neptune",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-136-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-15T16:41:28+00:00",
-      "description": "Bulletin ID: 2026-136-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/15/2026 09:30 AM PDT Description: Amazon Neptune is a fully managed graph database service. We identified CVE-2026-110812, an issue in Apache TinkerPop related to Gremlin functionality used by Amazon Neptune. Under certain conditions, an authenticated principal with Neptune data-plane (query) permissions could submit a request that causes the query engine to process untrusted input unsafely, which could lead to unintended activity within the query engine environment. This issue has been addressed in the engine versions listed below; we recommend customers upgrade. Impacted versions: >=1.2.0"
     },
     "cve:CVE-2026-112407": {
       "title": "CVE-2026-112407 - Incorrect privilege assignment in AWS CICD-toolchain-for-serverless-applications",
@@ -687,14 +607,6 @@
       "category": "News",
       "published": "2026-10-16T20:59:01+00:00",
       "description": "The actions could have resulted in criminal charges had humans been behind the keyboard."
-    },
-    "url:https://arstechnica.com/security/2026/10/targeted-ads-delivered-0-click-exploits-to-install-mercenary-malware": {
-      "title": "Targeted ads delivered 0-click exploits to install mercenary malware",
-      "url": "https://arstechnica.com/security/2026/10/targeted-ads-delivered-0-click-exploits-to-install-mercenary-malware/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-15T20:32:41+00:00",
-      "description": "The incident is likely 1st confirmation of mercenary spyware delivered by targeted ads."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -18287,6 +18199,238 @@
       "category": "Cloud",
       "published": "2026-12-14T07:55:25.935524+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises": {
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-14T12:00:00+00:00",
+      "description": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise. The statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that ca"
+    },
+    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/25288-security-advisory-0240": {
+      "title": "Security Advisory 0240",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25288-security-advisory-0240",
+      "source": "Arista Security",
+      "category": "Network",
+      "published": "2026-12-14T05:23:10+00:00",
+      "description": "Date: December 14, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nDecember 14, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-139281 CVSSv3.1 Base Score: 9.1 (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N) Common Weakness Enumeration: CWE-681: Incorrect Conversion between Numeric TypesThis vulnerability is being tracked by BUG2100919 (EOS), BUG2120700 (DANZ Monitoring Fabric (DMF)), BUG2123157 (CloudVision Portal), BUG2124654 (WiFi AP),  BUG2125159 (VeloCloud Gateway), BUG ..."
+    },
+    "cve:CVE-2026-150272": {
+      "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-14T17:54:16+00:00",
+      "description": "Bulletin ID: 2026-215-AWS Publication Date: 12/14/2026 09:30 AM PST Description: We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes document in AWS Systems Manager when it runs with Chef Client 11 or 12. During an active document run, Chef local mode starts a local server without authentication, which might allow a local user on the managed instance to run code as root. Linux and Windows instances are affected. Impacted versions: Chef Client 12 prior to 2026-11-03; Chef Client 11 (all versions) Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-150126,CVE-2026-150290,CVE-2026-150291": {
+      "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-14T22:00:47+00:00",
+      "description": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. Authorization bypass through a user-controlled bucket name might allow an authenticated remote user to read and write objects in Amazon S3 buckets outside their use case, via a crafted S3 location. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32. Reliance on an untrusted request value might allow an authenticated remote user who is not a member of a use case to start model compilation"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites": {
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T21:56:54+00:00",
+      "description": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware": {
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T20:59:49+00:00",
+      "description": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure": {
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T19:32:22+00:00",
+      "description": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains": {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T16:36:17+00:00",
+      "description": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack": {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T15:01:11+00:00",
+      "description": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails": {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T14:04:56+00:00",
+      "description": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month": {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T12:53:26+00:00",
+      "description": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs": {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T11:46:23+00:00",
+      "description": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info": {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T10:40:07+00:00",
+      "description": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues": {
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-14T08:44:29+00:00",
+      "description": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]"
+    },
+    "url:https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco": {
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T14:27:10+00:00",
+      "description": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents": {
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T14:20:20+00:00",
+      "description": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication": {
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T13:30:05+00:00",
+      "description": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks": {
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T12:53:15+00:00",
+      "description": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people": {
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T12:19:01+00:00",
+      "description": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach": {
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T12:06:52+00:00",
+      "description": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks": {
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T11:03:06+00:00",
+      "description": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june": {
+      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T11:00:00+00:00",
+      "description": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states": {
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T09:26:25+00:00",
+      "description": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches": {
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-14T09:02:47+00:00",
+      "description": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek ."
+    },
+    "url:https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered": {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source": "Ars Technica Security",
+      "category": "News",
+      "published": "2026-12-14T21:38:06+00:00",
+      "description": "The NemesIIS fallout is still very much in play."
+    },
+    "cve:CVE-2026-130134": {
+      "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-14T16:00:00+00:00",
+      "description": "Corrected CVSS score. This is an informational change only."
+    },
+    "page:d1163991f684a385f9f3665e": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-15T05:09:41.180269+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:e9cdb8d9ddc971fcd610683f": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-15T05:09:41.180269+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:a0ccbc8a39af2094a8775d1d": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-15T05:09:41.180269+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -18294,9 +18438,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "94569560f4f2aa9f914c0f643695e9b7f54519978d51478495a26bd6603e2a51",
-    "https://azure.status.microsoft/en-us/status": "703369a506362b20914fe341f63f5487a09d7479f4e9261ee0238b04b3f6b7f9",
-    "https://status.cloud.google.com/": "557f886c743d0933da310ed9b2a650a507eda1ec35caa36b52975dedd181173f",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "83d6237f209416d6a4a0aa48fbfcfeab64e6b539cf9510ddf23e6f070ec3b365",
+    "https://azure.status.microsoft/en-us/status": "6cf991eeb62f7a100363c28f2437706577e8039523ce01d157496529015c4aa8",
+    "https://status.cloud.google.com/": "eb9f22d5380d65171d582eade4f08d621e476cb613bbcf4315b7fa96df845366",
     "https://cloud.google.com/support/bulletins": "9d8a2531036066dceccbe1d7cffd50f203e908f3aefd3486b012964b00d1e6e4",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
