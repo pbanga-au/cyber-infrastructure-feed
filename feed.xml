@@ -5,8 +5,864 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:09:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:12:57 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chromium CVE-2026-148062: Missing authorization</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:39:30 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141875: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:35:34 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141830: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:35:28 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:35:23 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141765: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:35:15 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141752: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:35:09 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141724: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:35:02 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141717: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:34:54 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141685: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:34:48 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-141683: Use after free</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683</guid>
+      <description>[Cloud] Microsoft Security Response Center: Information published.</description>
+      <pubDate>Wed, 16 Dec 2026 05:34:43 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 16 Dec 2026 01:12:57 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 16 Dec 2026 01:12:57 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 16 Dec 2026 01:12:57 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations. Impacted versions: &gt;= 2.36.0 AND &lt; 2.39.1 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Tue, 15 Dec 2026 21:25:43 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0. The generator did not keep the per-user scoping of Gen1 private and protected storage paths, so in a migrated application any authenticated user might perform the storage actions the application granted authenticated users in Gen1 on other users' private and protected files, including files uploaded before the migration. Impacted versions: &gt;= 14.4.0 AND &lt; 14.6.0 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Tue, 15 Dec 2026 21:25:30 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-218-AWS Publication Date: 12/15/2026 11:30 AM PST Description: We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Tue, 15 Dec 2026 21:25:13 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-217-AWS Publication Date: 12/15/2026 11:00 AM PST Description: We identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An authenticated user could update attributes on their own user profile that the deployment used to determine administrator status, and obtain administrator access to the deployment. We identified CVE-2026-152803, an issue in the API authorizer of Media Resource Manager versions before 1.0.4. The authorizer did not verify the signature of Cognito identity tokens, which might allow a remote unauthenticated actor to obtain administrator access to the deployment and its managed workstation</description>
+      <pubDate>Tue, 15 Dec 2026 21:24:53 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Hackers breach Redsys payment gateway, 500,000 credit cards exposed</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</guid>
+      <description>[News] BleepingComputer: Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 20:53:52 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
+      <description>[News] BleepingComputer: Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 20:00:03 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
+      <link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</guid>
+      <description>[News] SecurityWeek: Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Aurascape Raises $55 Million in Series B Funding</title>
+      <link>https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</guid>
+      <description>[News] SecurityWeek: The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 16:32:56 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</guid>
+      <description>[News] BleepingComputer: A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Trend Micro discloses data breach after NemesIIS attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</guid>
+      <description>[News] BleepingComputer: Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:30 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720</guid>
+      <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147919: Improper input validation in Save to Drive in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys &amp; Security Keys) in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147921: Use after free in Autofill in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147994: Incorrect authorization in Modularization in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147995: Use after free in PDFium in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147922: Use of uninitialized variable in ANGLE in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147856: Uninitialized resource in GPU in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148063: Observable discrepancy in Animation in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147997: Improper state validation in WebRTC in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147923: Missing authorization in Passwords in Google Chrome on on Mac</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147923</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147923</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147857: Use after free in WebMCP in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147857</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147857</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147858: Incorrect provision of specified functionality in WebRTC in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147858</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147858</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148065: Use after free in PictureInPicture in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148065</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148065</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147999: Uninitialized resource in Skia in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147999</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147999</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147859: Missing authorization in Core in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147859</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147859</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147924: Information leak in MediaRecording in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147924</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147924</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147861: Incorrect authorization in Network in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147861</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147861</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147862: Use after free in Compositing in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147862</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147862</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148000: Expired pointer dereference in DOM in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148000</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148000</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147863: Incorrect type conversion or cast in Skia in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147863</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147863</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148067: Out of bounds read in V8 in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148067</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148067</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147864: Uninitialized resource in ANGLE in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147864</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147864</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147865: Improper control of a resource through its lifetime in Skia in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147865</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147865</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147925: Race condition in Views in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147925</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147925</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147866: Incorrect authorization in Passwords in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147866</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147866</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148001: Improper state validation in V8 in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148001</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148001</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147867: Incorrect authorization in DevTools in Google Chrome on on Mac</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147867</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147867</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148068: Use after free in Extensions in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148068</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148068</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147926: Race condition in Canvas in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147926</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147926</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148002: Use after free in Network in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148002</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148002</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148069: Improper input validation in Network in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148069</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148069</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147927: Buffer overflow in CrashReporting in Google Chrome on on Windows</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147927</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147927</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147868: Use after free in PDFium in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147868</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147868</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147869: Incorrect authorization in Network in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147869</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147869</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147870: Use after free in Images in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147870</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147870</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-148070: Missing authorization in Frames in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148070</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148070</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-147871: Incorrect authorization in Paint in Google Chrome</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147871</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147871</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Cloud security: Credentials can be rotated, but trust can't</title>
+      <link>https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</guid>
+      <description>[News] BleepingComputer: The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
+      <link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</guid>
+      <description>[News] SecurityWeek: The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 13:24:51 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</title>
+      <link>https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</guid>
+      <description>[News] SecurityWeek: The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</title>
+      <link>https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</guid>
+      <description>[News] SecurityWeek: Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 12:54:33 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Vulnerability Exploited in Chrome Among 347 Fixed by Apple</title>
+      <link>https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</guid>
+      <description>[News] SecurityWeek: Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 12:28:46 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Siemens Polarion</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttling, Server-Side Request Forgery (SSRF), Exposure of Sensitive Information Through Data Queries, Impro</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens COMOS</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361) CVSS Vendor Equipment v3 8.8 Siemens COMOS 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide </description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens WIBU CodeMeter Runtime</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Schneider Electric PowerLogic Engineering Suite</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens SENTRON 7KT PAC1261 Data Manager</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected: SENTRON 7KT PAC1261 Data Manager vers:all/* (CVE-2026-98432) CVSS Vendor Equipment v3 9.8 Siemens SENTRON 7KT PAC1261 Data Manager 1 Vulnerability Use After Free Background Critical Infrastructure Se</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV C</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens SIMATIC S7 PLCs Web Server</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMAT</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System are affected</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Schneider Electric Google Brotli Decoder</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified pot</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens SCALANCE LPE9403 and LPE9423</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) SCALANCE LPE9423 (6GK5998-3GS10-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) CVSS Vendor Equipment v3 7.1 Siemens SCALANCE LPE9403 (6GK5998-3GS00-2AC2) 2 Vulnerabilities Out-of-bounds Write, Integer Underflow (Wrap or Wra</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens debsbom</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Head</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Tecnomatix Plant Simulation</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/&lt;2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant Simulation V2606 vers:intdot/&lt;2606.0008 (CVE-2026-121004, CVE-2026-121005) CVSS Vendor Equipment v3 7.8</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Building X Access for Android/iOS</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) CVSS Vendor Equipment v3 6.5 Siemens Building X Access for Android 2 V</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Advance Care IP Nurse Call System</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Australia Vulnerabilities CVE-2026-146700 The Advance Care IP Nurse Call System web management interfac</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens SIMATIC S7 PLCs Web Server</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens Private Mendix Platform</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as "Java4Shell" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. The following versions of Siemens Private Mendix Platform are affected: Private Mendix Platform V1.24 vers:intdot/&lt;2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8.0 vers:intdot/&lt;2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8.1 vers:intdot/&lt;2.8.2 (CVE-2026-</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens SIMATIC S7-1500</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-136161, C</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Siemens SICAM FCM Configurator</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-121879 D</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>CISA Malcolm</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm &lt;=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311) CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of Hard-coded Credentials, Missing Authentication for Critical Function, Improper Link Resolution Before File Access ('Link Following'), Improper Certificate Validation, Synchronous Access of Remote Resourc</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Mitsubishi Electric GX Works3</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi Electric GX Works3 1 Vulnerability Authentication Bypass Using an Alternate Path or Channel Background Cri</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Webinar Today: Testing and Verifying AI Agents</title>
+      <link>https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/</guid>
+      <description>[News] SecurityWeek: From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</title>
+      <link>https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</guid>
+      <description>[News] SecurityWeek: Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 11:37:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</title>
+      <link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</guid>
+      <description>[News] SecurityWeek: Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 11:29:22 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Woolworths reports $180 million sales loss after cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</guid>
+      <description>[News] BleepingComputer: Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 11:14:19 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft warns of freezes, performance issues on PCs without TPM</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</guid>
+      <description>[News] BleepingComputer: Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 09:54:27 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers automate NemesIIS exploitation with self-spreading malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</guid>
+      <description>[News] BleepingComputer: New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 08:55:30 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft pushes emergency hotpatch for Windows startup issues</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/</guid>
+      <description>[News] BleepingComputer: Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 08:47:51 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</title>
+      <link>https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</guid>
+      <description>[News] SecurityWeek: Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 15 Dec 2026 07:56:38 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Barnes &amp; Noble discloses data breach exposing customer info</title>
+      <link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</guid>
+      <description>[News] BleepingComputer: US retail bookstore chain giant Barnes &amp; Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 07:29:12 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -1566,997 +2422,6 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
       <description>[News] BleepingComputer: A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]</description>
       <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cyberattacks Hit Several Munich Re Group Companies</title>
-      <link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</guid>
-      <description>[News] SecurityWeek: The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 10:54:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Ivanti warns of max-severity ITSM remote code execution flaw</title>
-      <link>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</guid>
-      <description>[News] BleepingComputer: ​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 10:50:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)</title>
-      <link>https://security.paloaltonetworks.com/CVE-2026-0338</link>
-      <guid isPermaLink="false">https://security.paloaltonetworks.com/CVE-2026-0338</guid>
-      <description>[Network] Palo Alto Networks: </description>
-      <pubDate>Wed, 09 Dec 2026 10:20:00 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Microsoft fixes boot issues caused by recent Windows updates</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</guid>
-      <description>[News] BleepingComputer: Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 09:44:22 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
-      <link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</guid>
-      <description>[News] SecurityWeek: Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 09:11:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</guid>
-      <description>[News] BleepingComputer: A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 09:00:37 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>SAP patches max severity flaws in Commerce Cloud, API Gateway</title>
-      <link>https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</guid>
-      <description>[News] BleepingComputer: SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 08:25:38 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 09 Dec 2026 05:47:01 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 09 Dec 2026 05:47:01 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Wed, 09 Dec 2026 05:47:01 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
-      <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
-      <description>[News] BleepingComputer: Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]</description>
-      <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</guid>
-      <description>[News] BleepingComputer: A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 22:26:09 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AGCO cyberattack disrupts manufacturing, delays customer orders</title>
-      <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</guid>
-      <description>[News] BleepingComputer: AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 21:55:55 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>ExtendThemes supply chain attack creates rogue WordPress admins</title>
-      <link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</guid>
-      <description>[News] BleepingComputer: A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 20:55:48 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 08 Dec 2026 20:29:03 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 08 Dec 2026 20:29:03 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 08 Dec 2026 20:29:03 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: &gt;= 13.3.0 AND &lt; 13.7.4 Refer to the article for the most up-to-date and co</description>
-      <pubDate>Tue, 08 Dec 2026 20:27:26 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Microsoft releases Windows 10 KB5134642 extended security update</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</guid>
-      <description>[News] BleepingComputer: Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 19:55:16 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft president says AI models converse using "language" humans don't understand</title>
-      <link>https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</guid>
-      <description>[News] Ars Technica Security: Executive floats pre-release testing or halting of models "deemed too dangerous."</description>
-      <pubDate>Tue, 08 Dec 2026 19:44:47 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Texas Workforce Commission down for days amid account hijack reports</title>
-      <link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</guid>
-      <description>[News] BleepingComputer: The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing "emergency maintenance." The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 19:34:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Vulnerabilities in nginx Affecting Cisco Products: November 2026</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</link>
-      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1</guid>
-      <description>[Network] Cisco Security Advisories: On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be upda</description>
-      <pubDate>Tue, 08 Dec 2026 19:25:19 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</guid>
-      <description>[News] BleepingComputer: Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 19:03:53 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</title>
-      <link>https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</guid>
-      <description>[News] SecurityWeek: Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 18:58:50 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>New macOS malware hides remote access behind virtual display</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
-      <description>[News] BleepingComputer: A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 18:55:03 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</guid>
-      <description>[News] BleepingComputer: Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 18:41:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Nestlé investigates cyberattack claimed by two hacking groups</title>
-      <link>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</guid>
-      <description>[News] BleepingComputer: Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 16:41:24 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>HPESBNW05195 rev.2 - Vulnerability identified in HPE Networking SSE Agent for Windows</title>
-      <link>https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05195en_us&amp;docLocale=en_US</link>
-      <guid isPermaLink="false">https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05195en_us&amp;docLocale=en_US</guid>
-      <description>[Network] HPE Security Bulletins: HPESBNW05195 rev.2 - Vulnerability identified in HPE Networking SSE Agent for Windows</description>
-      <pubDate>Tue, 08 Dec 2026 16:30:51 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
-      <link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</guid>
-      <description>[News] SecurityWeek: The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 16:29:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity</title>
-      <link>https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</guid>
-      <description>[News] SecurityWeek: As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696</guid>
-      <description>[Cloud] Microsoft Security Response Center: Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-145697 Windows Storage Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697</guid>
-      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458</guid>
-      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-139913 Windows Workstation Service Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913</guid>
-      <description>[Cloud] Microsoft Security Response Center: Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173</guid>
-      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061</guid>
-      <description>[Cloud] Microsoft Security Response Center: Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648</guid>
-      <description>[Cloud] Microsoft Security Response Center: Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568</guid>
-      <description>[Cloud] Microsoft Security Response Center: Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709</guid>
-      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362</guid>
-      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363</guid>
-      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146</guid>
-      <description>[Cloud] Microsoft Security Response Center: Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147</guid>
-      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151</guid>
-      <description>[Cloud] Microsoft Security Response Center: Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153</guid>
-      <description>[Cloud] Microsoft Security Response Center: Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155</guid>
-      <description>[Cloud] Microsoft Security Response Center: Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156</guid>
-      <description>[Cloud] Microsoft Security Response Center: Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157</guid>
-      <description>[Cloud] Microsoft Security Response Center: Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134160 Windows Storage Spaces Controller Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134161 Windows Hyper-V Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161</guid>
-      <description>[Cloud] Microsoft Security Response Center: Null pointer dereference in Windows Hyper-V allows an authorized attacker to deny service locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-134162 Windows IP Routing Management Snapin Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper access control in Windows IP Routing Management Snapin allows an authorized attacker to disclose information locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-135302 Microsoft Windows Search Component Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302</guid>
-      <description>[Cloud] Microsoft Security Response Center: Access of resource using incompatible type ('type confusion') in Microsoft Windows Search Component allows an authorized attacker to disclose information locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-135303 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-135304 Windows iSCSI Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304</guid>
-      <description>[Cloud] Microsoft Security Response Center: Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-135305 Windows Fax and Scan Service Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305</guid>
-      <description>[Cloud] Microsoft Security Response Center: Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-135306 Windows iSCSI Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306</guid>
-      <description>[Cloud] Microsoft Security Response Center: Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
-      <link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</guid>
-      <description>[News] SecurityWeek: The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 15:02:56 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</guid>
-      <description>[News] BleepingComputer: Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>HashiCorp Restricts Software Releases Following Cyberattack</title>
-      <link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</guid>
-      <description>[News] SecurityWeek: Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 13:29:32 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Security Advisory 0239</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25286-security-advisory-0239</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25286-security-advisory-0239</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-136818 CVSSv3.1 Base Score: 6.5 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L) CVSSv4.0 Base Score: 6.3 (CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:L/SI:L/SA:N) Common Weakness Enumeration: CWE-636 Not Failing Securely This vulnerability is being tracked by NGFW-15939 and NGFW-16090
- 
-Description
-A license-state handling vulnerability exi ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:01:37 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0238</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-136817 CVSSv3.1 Base Score: 7.2 (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H) CVSSv4.0 Base Score: 8.6 (CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N) Common Weakness Enumeration: CWE-78: Improper Neutralization of Special Elements used in an OS Command This vulnerability is being tracked by NGFW-15694
-Description
-On affected ver ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:01:35 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0237</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-Description
-Several vulnerabilities exist for the Arista Edge Threat Management - Arista NG Firewall (NGFW). On affected platforms, exploitation requirements and potential impacts apply to general application functionality and are described below.
-These issues were reported externally by Ronan Kervella from Bishop Fox, and Arista is not aware of any malicious exploitation of these vulnera ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:01:25 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0236</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-136811 CVSSv3.1 Base Score: 8.8 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H) CVSSv4.0 Base Score: 8.7 (CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N) Common Weakness Enumeration: CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')This vulnerability is being tracked by BUG 1893979
-Des ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:01:15 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0235</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-Description
-Multiple vulnerabilities were discovered in DANZ Monitoring Fabric (DMF) Recorder Node (RN) and Service Node (SN). One vulnerability (CVE-2026-136806) affects only the RN during general usage, and another vulnerability (CVE-2026-136808) affects only the SN when sFlow aggregation is in use. There is one additional vulnerability (CVE-2026-136807) which affects both the RN and SN  ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:01:05 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0234</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25281-security-advisory-0234</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25281-security-advisory-0234</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-136805 CVSSv3.1 Base Score: 8.1 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:L) CVSSv4.0 Base Score: 9.1 (CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L) Common Weakness Enumeration: CWE-306: Missing Authentication for Critical Function This vulnerability is being tracked by BUG 1701032, BUG 1701495, BUG 1701551
-Description
-On affec ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:55 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0233</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25280-security-advisory-0233</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25280-security-advisory-0233</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-Description
-These vulnerabilities were discovered on the Arista DANZ Monitoring Fabric (DMF) Analytics Node (AN) appliance. On affected platforms, exploitation requirements and potential impacts apply to Kibana and ElasticSearch alert features and are described below.
-These issues were discovered internally by Arista, and the company is not aware of any malicious exploitation of these vul ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:35 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Security Advisory 0232</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25279-security-advisory-0232</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25279-security-advisory-0232</guid>
-      <description>[Network] Arista Security: Date: December 8, 2026
-
-
-
-Revision
-Date
-Changes
-
-
-1.0
-December 8, 2026
-Initial release
-
-
-
-The CVE-ID tracking this issue: CVE-2026-136809 CVSSv3.1 Base Score: 9.0 (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H) CVSSv4.0 Base Score: 7.1 (CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:H/SI:H/SA:H) Common Weakness Enumeration: CWE-295: Improper Certificate Validation This vulnerability is being tracked by BUG 1172538
-Description
-The vulnerability affects both CloudVision Port ...</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:16 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Siemens Mendix OIDC Provider</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Mendix OIDC Provider (Mendix 10 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 11 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 9 compatible) vers:intdot/&lt;4.3.0 (CVE-2026-124981) CVSS Vendor Equipment v3 8.7 Siemens Mendix OIDC Provider (Mendix 10 compatible) 1 Vulnerability Improper Verification of Cryptographic Signa</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>CISA Malcolm</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264) CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 Vulnerabilities Generation of Error Message Containing Sensitive Information, Unintended Proxy or Intermediary ('Confused Deputy'), Improper Certificate Validation, Improper Neutralization of Input Dur</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Hitachi Energy RTU500 series CMU</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/&gt;=13.5.1|&lt;=13.5.4, vers:RTU500_series_CMU_Firmware/&gt;=13.6.1|&lt;=13.6.3, vers:RTU500_series_CMU_Firmware/&gt;=13.7.1|&lt;=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/&gt;=13.8.1|&lt;=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/&gt;=12.7.1|&lt;=1</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Siemens Desigo CC, Siveillance Control</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as "Java4Shell" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI -</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>CEFALY Connected</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certa</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Siemens Industrial Edge Management Pro/Virtual</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI - Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded() - A JIT-compiled decoder Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens I</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Schneider Electric Oracle Java SE and OpenJDK</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below may risk compromise of the affected products, which could result in takeover of the affected Java c</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Siemens Mendix Runtime</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens Mendix Runtime are affected: Mendix Runtime V10 vers:all/* (CVE-2026-135278) Mendix Runtime V11 vers:intdot/&lt;11.17.0 (CVE-2026-135278) Mendix Runtime V11.12 vers:intdot/&lt;11.12.9 (CVE-2026-135278) Mendix R</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Siemens Industrial Edge</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - arm64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - x86-64 vers:all/* (CVE-2026-113425, CVE-2026</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>SIM swap fraud: how criminals use phone numbers to access your online accounts</title>
-      <link>https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</guid>
-      <description>[Security] UK NCSC: Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
-      <link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</guid>
-      <description>[News] SecurityWeek: Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026</title>
-      <link>https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</guid>
-      <description>[News] SecurityWeek: CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 11:53:13 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISA orders feds to mitigate exploited Exchange flaw by Thursday</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
-      <description>[News] BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 11:35:20 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</title>
-      <link>https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</guid>
-      <description>[News] SecurityWeek: LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 10:50:20 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Researcher Earns $75,000 for Google.com Vulnerability</title>
-      <link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</guid>
-      <description>[News] SecurityWeek: A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 10:40:24 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</title>
-      <link>https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</guid>
-      <description>[News] SecurityWeek: Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 08 Dec 2026 10:30:19 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Australia Post discloses data breach affecting 5 million customers</title>
-      <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</guid>
-      <description>[News] BleepingComputer: Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 09:57:06 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Woolworths shuts down website, online shopping after new breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</guid>
-      <description>[News] BleepingComputer: Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 08:38:40 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 08 Dec 2026 08:12:53 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 08 Dec 2026 08:12:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Tue, 08 Dec 2026 08:12:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
-      <description>[News] BleepingComputer: Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an "AI-driven cybersecurity event." [...]</description>
-      <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AARP takes systems offline over AI-related security concerns</title>
-      <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</guid>
-      <description>[News] BleepingComputer: AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]</description>
-      <pubDate>Tue, 08 Dec 2026 01:25:53 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 07 Dec 2026 22:52:38 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 07 Dec 2026 22:52:38 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 07 Dec 2026 22:52:38 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
-      <link>https://cloud.google.com/support/bulletins</link>
-      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
-      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 07 Dec 2026 22:52:38 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Hackers flood GitHub with fake Windows apps to spread infostealers</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</guid>
-      <description>[News] BleepingComputer: Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]</description>
-      <pubDate>Mon, 07 Dec 2026 22:32:02 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</guid>
-      <description>[News] BleepingComputer: Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]</description>
-      <pubDate>Mon, 07 Dec 2026 22:15:18 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>LG Energy Solution cyberattack disrupts global production</title>
-      <link>https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</guid>
-      <description>[News] BleepingComputer: LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]</description>
-      <pubDate>Mon, 07 Dec 2026 20:30:40 +0000</pubDate>
       <category>News</category>
     </item>
   </channel>
