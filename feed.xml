@@ -5,8 +5,104 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:12:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:26:44 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 16 Dec 2026 12:26:44 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 16 Dec 2026 12:26:44 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 16 Dec 2026 12:26:44 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
+      <link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</guid>
+      <description>[News] SecurityWeek: Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</title>
+      <link>https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</title>
+      <link>https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</guid>
+      <description>[News] SecurityWeek: The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft fixes Windows Hello issues caused by December updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</guid>
+      <description>[News] BleepingComputer: Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]</description>
+      <pubDate>Wed, 16 Dec 2026 10:54:04 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</guid>
+      <description>[News] BleepingComputer: Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [...]</description>
+      <pubDate>Wed, 16 Dec 2026 09:34:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
+      <link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</guid>
+      <description>[News] SecurityWeek: The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 16 Dec 2026 09:30:43 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISA: Ransomware gangs now exploiting VMware auth bypass flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</guid>
+      <description>[News] BleepingComputer: Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]</description>
+      <pubDate>Wed, 16 Dec 2026 08:29:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
+      <link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</guid>
+      <description>[News] SecurityWeek: A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 16 Dec 2026 08:18:44 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Insurance giant MetLife discloses breach of groups benefits portals</title>
+      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</guid>
+      <description>[News] BleepingComputer: MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]</description>
+      <pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Chromium CVE-2026-148062: Missing authorization</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062</link>
@@ -179,6 +275,14 @@
       <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</guid>
+      <description>[News] BleepingComputer: A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
+      <pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</guid>
       <description>[News] BleepingComputer: A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
       <pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
       <category>News</category>
@@ -2319,110 +2423,6 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <description>[Cloud] Microsoft Security Response Center: Added FAQ information. This is an informational change only.</description>
       <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>Cisco Secure Email Gateway Code Injection Vulnerability</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1</link>
-      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1</guid>
-      <description>[Network] Cisco Security Advisories: A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned t</description>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
-      <link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</guid>
-      <description>[News] BleepingComputer: A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 15:52:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
-      <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</guid>
-      <description>[News] BleepingComputer: Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
-      <link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</guid>
-      <description>[News] SecurityWeek: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 14:23:45 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Australia Post Data Breach Impacts 5.3 Million People</title>
-      <link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</guid>
-      <description>[News] SecurityWeek: The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
-      <link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</guid>
-      <description>[News] SecurityWeek: Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 13:39:14 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
-      <link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</guid>
-      <description>[News] SecurityWeek: The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 12:41:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
-      <link>https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</link>
-      <guid isPermaLink="false">https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</guid>
-      <description>[Security] UK NCSC: The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.</description>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability CVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability CVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability </description>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Microsoft resolves SQL Server issues caused by Windows updates</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</guid>
-      <description>[News] BleepingComputer: Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 11:56:28 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</title>
-      <link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 11:41:47 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Chrome, Firefox Updates Patch 387 Vulnerabilities</title>
-      <link>https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</guid>
-      <description>[News] SecurityWeek: The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 11:30:21 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Emperador ransomware uses new SystemKiller tool to disable security</title>
-      <link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
-      <description>[News] BleepingComputer: A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>
