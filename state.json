@@ -19335,6 +19335,182 @@
       "category": "Cloud",
       "published": "2026-12-16T12:26:44.194694+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography": {
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "source": "UK NCSC",
+      "category": "Security",
+      "published": "2026-12-16T12:00:00+00:00",
+      "description": "How the NCSC will help organisations renew focus on PQC migration."
+    },
+    "cve:CVE-2026-152905": {
+      "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-16T19:17:15+00:00",
+      "description": "Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Kiro CLI keeps a list of command options that always require approval, even when the base command is trusted, but the entry for the tar command omitted options that run an external program. When a user has trusted tar, an actor who can place content that the agent processes might cause it to run arbitrary programs as the local user without an approval prompt. Impacted versions: < 2.18.1 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details": {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T21:37:40+00:00",
+      "description": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident": {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T20:46:03+00:00",
+      "description": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts": {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T20:42:34+00:00",
+      "description": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks": {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T19:04:36+00:00",
+      "description": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands": {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T18:15:05+00:00",
+      "description": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives": {
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T16:46:07+00:00",
+      "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks": {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T15:28:51+00:00",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure": {
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T15:00:10+00:00",
+      "description": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses": {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T13:01:09+00:00",
+      "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
+    },
+    "url:https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack": {
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-16T14:22:28+00:00",
+      "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu": {
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-16T13:05:45+00:00",
+      "description": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion": {
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-16T13:00:23+00:00",
+      "description": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability": {
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-16T12:30:20+00:00",
+      "description": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek ."
+    },
+    "cve:CVE-2026-118740": {
+      "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-16T16:00:00+00:00",
+      "description": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later."
+    },
+    "url:https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV": {
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+      "source": "Cisco Security Advisories",
+      "category": "Network",
+      "published": "2026-12-16T16:00:00+00:00",
+      "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root , possibly resulting in the complete compromise of the affected device. Cisco has released software updates that addr"
+    },
+    "url:https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x": {
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+      "source": "Cisco Security Advisories",
+      "category": "Network",
+      "published": "2026-12-16T16:00:00+00:00",
+      "description": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x This advisory is "
+    },
+    "page:55e8eb41b10a15c5ef4e0075": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-16T21:45:06.048257+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:d7fbcd5b1e43f924a5200e8e": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-16T21:45:06.048257+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:fa099cfcb1b85c4f59f68cb9": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-16T21:45:06.048257+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:c6e50da6c6586d9c174e7bce": {
+      "title": "Google Cloud Security Bulletins — official page changed (review required)",
+      "url": "https://cloud.google.com/support/bulletins",
+      "source": "Google Cloud Security Bulletins",
+      "category": "Cloud",
+      "published": "2026-12-16T21:45:06.048257+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -19342,10 +19518,10 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "91b2b2df506dcf15c56e6ddd74b94588db718ce25c0df19b2e69410920996f9f",
-    "https://azure.status.microsoft/en-us/status": "0ea07cdb11e9948a96f0df359a02aa749d982742fe303e657c58c5ed67241d7c",
-    "https://status.cloud.google.com/": "d5f4bc15b98773ecfceb695f3eefc70fb944af2523fdf55675d3eab027bd6cc4",
-    "https://cloud.google.com/support/bulletins": "9d8a2531036066dceccbe1d7cffd50f203e908f3aefd3486b012964b00d1e6e4",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "5dc08fbd6dd0ed9a36e3b7afaae702ae3d9409c843f5147802d96ff1db7c5c62",
+    "https://azure.status.microsoft/en-us/status": "cb7c1351148ecb81e6e819c0382df5097327fc227dc7e2f1f33eb067c292f7ad",
+    "https://status.cloud.google.com/": "90c54ba7938700d566c1bc85d1d631d70cf191c396df7fcf18fbb04e18131e1b",
+    "https://cloud.google.com/support/bulletins": "7a850be836731b0e3e6283e26936526d733d91591e107ad1c150eb7860b9f601",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
     "https://www.godaddy.com/help/ssl-certificates-1000006": "482713561b5a08da478014c2bc6ccb3c9f2c3c41e2d43414573ba6c1ce50aa32"
