@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:26:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:52:09 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 09:52:09 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 09:52:09 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 09:52:09 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
+      <link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</guid>
+      <description>[News] SecurityWeek: The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2391,38 +2423,6 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <description>[Security] CISA Advisories: Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actor</description>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
-    </item>
-    <item>
-      <title>Fortinet Warns of Exploited FortiManager Vulnerability</title>
-      <link>https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 11:32:54 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
-      <link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</guid>
-      <description>[News] SecurityWeek: Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft fixes printing issues triggered by security updates</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</guid>
-      <description>[News] BleepingComputer: Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 10:52:26 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</title>
-      <link>https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/</guid>
-      <description>[News] SecurityWeek: The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 10:47:11 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>
