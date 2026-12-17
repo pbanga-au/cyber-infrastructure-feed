@@ -5,8 +5,72 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:26:35 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 02:26:35 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 02:26:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 02:26:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
+      <link>https://cloud.google.com/support/bulletins</link>
+      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
+      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 02:26:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</guid>
+      <description>[News] BleepingComputer: The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 &lt; 1.46.3; V2 &lt; 2.39.2 Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Wed, 16 Dec 2026 23:39:14 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin</title>
+      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/</guid>
+      <description>[Cloud] AWS Security: Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level Security restrictions and read protected fields of an index, when another index in the same search request has a Document-Level Security rule with a terms_lookup that references the protected index. Refer to the article for the most up-to-date and complete information.</description>
+      <pubDate>Wed, 16 Dec 2026 23:36:10 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Luxury watchmaker OMEGA discloses data breach impacting customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</guid>
+      <description>[News] BleepingComputer: Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]</description>
+      <pubDate>Wed, 16 Dec 2026 22:32:21 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -120,6 +184,22 @@
       <category>Network</category>
     </item>
     <item>
+      <title>Chromium CVE-2026-134401: Improper input validation</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Chromium CVE-2026-126882: Information leak</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882</guid>
+      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
       <title>CISA warns of critical VMware vCenter Server flaw exploited in attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/</guid>
@@ -204,6 +284,14 @@
       <link>https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</link>
       <guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</guid>
       <description>[Security] UK NCSC: How the NCSC will help organisations renew focus on PQC migration.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability CVE-2024-37152 Argo Project Argo CD Improper Authentication Vulnerability CVE-2024-38474 Apache HTTP Server Improper Encoding or Escaping of Ou</description>
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
     </item>
@@ -2334,94 +2422,6 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <guid isPermaLink="false">https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/</guid>
       <description>[News] SecurityWeek: The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .</description>
       <pubDate>Thu, 10 Dec 2026 10:47:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Xage Security Raises $65 Million to Expand Zero Trust Platform</title>
-      <link>https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</guid>
-      <description>[News] SecurityWeek: The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</guid>
-      <description>[News] BleepingComputer: Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 09:44:22 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 10 Dec 2026 09:39:37 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 10 Dec 2026 09:39:37 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 10 Dec 2026 09:39:37 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Microsoft confirms Bluetooth issues after December Windows updates</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/</guid>
-      <description>[News] BleepingComputer: Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 08:40:20 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
-      <link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</guid>
-      <description>[News] BleepingComputer: The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 08:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</title>
-      <link>https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</guid>
-      <description>[News] SecurityWeek: The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 07:40:54 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Critical NemesIIS Microsoft flaw now widely exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</guid>
-      <description>[News] BleepingComputer: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 07:35:31 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>HashiCorp confirms Terraform cloud breach, suspends services</title>
-      <link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</guid>
-      <description>[News] BleepingComputer: IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]</description>
-      <pubDate>Wed, 09 Dec 2026 23:05:10 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>The Hidden Cost of Bias in Cybersecurity</title>
-      <link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</guid>
-      <description>[News] SecurityWeek: Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .</description>
-      <pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
       <category>News</category>
     </item>
   </channel>

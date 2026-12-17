@@ -19511,6 +19511,94 @@
       "category": "Cloud",
       "published": "2026-12-16T21:45:06.048257+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog": {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-16T12:00:00+00:00",
+      "description": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability CVE-2024-37152 Argo Project Argo CD Improper Authentication Vulnerability CVE-2024-38474 Apache HTTP Server Improper Encoding or Escaping of Ou"
+    },
+    "cve:CVE-2026-151802": {
+      "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-16T23:36:10+00:00",
+      "description": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level Security restrictions and read protected fields of an index, when another index in the same search request has a Document-Level Security rule with a terms_lookup that references the protected index. Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-149930": {
+      "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-16T23:39:14+00:00",
+      "description": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 < 1.46.3; V2 < 2.39.2 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave": {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T01:34:34+00:00",
+      "description": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers": {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-16T22:32:21+00:00",
+      "description": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+    },
+    "cve:CVE-2026-134401": {
+      "title": "Chromium CVE-2026-134401: Improper input validation",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-16T16:00:00+00:00",
+      "description": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+    },
+    "cve:CVE-2026-126882": {
+      "title": "Chromium CVE-2026-126882: Information leak",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-16T16:00:00+00:00",
+      "description": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+    },
+    "page:de62f8481837faf07a4c9909": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-17T02:26:35.906952+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:5d39dfcdc0763d9e6472b0f7": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-17T02:26:35.906952+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:70d465007a91aee4705f01b9": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-17T02:26:35.906952+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:b4c4762f41288ee04d81cc11": {
+      "title": "Google Cloud Security Bulletins — official page changed (review required)",
+      "url": "https://cloud.google.com/support/bulletins",
+      "source": "Google Cloud Security Bulletins",
+      "category": "Cloud",
+      "published": "2026-12-17T02:26:35.906952+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -19518,10 +19606,10 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "5dc08fbd6dd0ed9a36e3b7afaae702ae3d9409c843f5147802d96ff1db7c5c62",
-    "https://azure.status.microsoft/en-us/status": "cb7c1351148ecb81e6e819c0382df5097327fc227dc7e2f1f33eb067c292f7ad",
-    "https://status.cloud.google.com/": "90c54ba7938700d566c1bc85d1d631d70cf191c396df7fcf18fbb04e18131e1b",
-    "https://cloud.google.com/support/bulletins": "7a850be836731b0e3e6283e26936526d733d91591e107ad1c150eb7860b9f601",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "15a44d8fd5ba01be17a6f322d1ecbf43172979052ebdc186ffd62e9f70070be5",
+    "https://azure.status.microsoft/en-us/status": "f6011ec8da70ce3979154444fd227330fe3e05179486b7eaec776e17fab7c134",
+    "https://status.cloud.google.com/": "b7053d9a2863b16f91cb3259c56691c0b4f41df2c3206ad3a89f3f289498cea0",
+    "https://cloud.google.com/support/bulletins": "72be0d7df8a59f902d6877dd7b6fc7ca6ed0f3d00f9e22b3e94fdb758c9e7710",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
     "https://www.godaddy.com/help/ssl-certificates-1000006": "482713561b5a08da478014c2bc6ccb3c9f2c3c41e2d43414573ba6c1ce50aa32"
