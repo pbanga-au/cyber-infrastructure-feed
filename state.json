@@ -19799,6 +19799,198 @@
       "category": "Cloud",
       "published": "2026-12-17T16:36:02.383477+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03": {
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database o"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05": {
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02": {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, Authentication Bypass by Spoofing, Out-of-bounds Wr"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07": {
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities Expand All + "
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog": {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) age"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08": {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-147761 The Tozed ZLT X300 5G CPE router conta"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09": {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infras"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06": {
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains a hidden, undocumented function in its web management interface, whi"
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04": {
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through unprotected web-based interfaces. Read More 1"
+    },
+    "url:https://supportportal.juniper.net/s/article/On-demand-Contrail-Networking-Multiple-internally-discovered-vulnerabilities-resolved": {
+      "title": "On demand: Contrail Networking: Multiple internally discovered vulnerabilities resolved",
+      "url": "https://supportportal.juniper.net/s/article/On-demand-Contrail-Networking-Multiple-internally-discovered-vulnerabilities-resolved",
+      "source": "Juniper Security",
+      "category": "Network",
+      "published": "2026-12-17T00:00:00+00:00",
+      "description": ""
+    },
+    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/25289-security-advisory-0241": {
+      "title": "Security Advisory 0241",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25289-security-advisory-0241",
+      "source": "Arista Security",
+      "category": "Network",
+      "published": "2026-12-17T10:00:00+00:00",
+      "description": "Revision\nDate\nChanges\n\n\n1.0\nDecember 17, 2026\nInitial release\n\n\n\nDescription\nThese vulnerabilities were discovered in Open Source Software by external security researchers and disclosed in the OpenSSH 10.6 release announcement. Arista is not aware of any malicious exploitation of these vulnerabilities in customer networks.\nCVE-2026-106552\nThe Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH before 10.6 does not properly constrain the destination pat ..."
+    },
+    "cve:CVE-2026-149929": {
+      "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T19:55:24+00:00",
+      "description": "Bulletin ID: 2026-228-AWS Publication Date: 12/17/2026 11:30 AM PST Description: We identified CVE-2026-149929, an issue in the training and AI Registry workflows of the SageMaker Python SDK. The SDK derived a predictable default Amazon S3 bucket name and used that bucket without verifying that the caller's account owns it. A remote actor who creates that bucket before the customer first uses it in a region could receive customer training data and replace model artifacts used by downstream workflows. Impacted versions: >= 3.1.0 AND < 3.22.1 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data": {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T20:19:23+00:00",
+      "description": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups": {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T19:24:00+00:00",
+      "description": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims": {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T17:32:37+00:00",
+      "description": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]"
+    },
+    "url:https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities": {
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-17T18:35:51+00:00",
+      "description": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek ."
+    },
+    "cve:CVE-2026-109500": {
+      "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "cve:CVE-2026-110054": {
+      "title": "CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "cve:CVE-2026-112720": {
+      "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "cve:CVE-2026-119987": {
+      "title": "CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "cve:CVE-2026-118732": {
+      "title": "CVE-2026-118732 Microsoft Office Excel Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "page:1025f2afcc26e3cad734fedd": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-17T21:14:20.547610+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:705b7842e620e96bbccfc260": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-17T21:14:20.547610+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:ff5b79974e4f2b31605b8835": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-17T21:14:20.547610+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -19806,9 +19998,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "917035726c68eb78800dd09023d0c4fabcb37496104190d4103d5a0ab88b5172",
-    "https://azure.status.microsoft/en-us/status": "fd087052cea65b52f1dae282129e50b4dce211844d9ea5a6d12672b615dab599",
-    "https://status.cloud.google.com/": "a289a492e476d4386b1679f40cb1dd36322eddbb3a4ca59d85f67a861da8f321",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "0860e9a81e8de7878bd503f94cd82732edc523f30c0acadaa16b31513c8cb835",
+    "https://azure.status.microsoft/en-us/status": "31b58249a7169cc9550c9b0ce4613bd7ba34ff207cb3d194c043d8926938a863",
+    "https://status.cloud.google.com/": "13cb849b823545fff74da209e7897da78dcfc5b30c4d1562a9dc87d7c041076e",
     "https://cloud.google.com/support/bulletins": "72be0d7df8a59f902d6877dd7b6fc7ca6ed0f3d00f9e22b3e94fdb758c9e7710",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
