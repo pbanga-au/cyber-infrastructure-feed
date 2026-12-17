@@ -19631,6 +19631,174 @@
       "category": "Cloud",
       "published": "2026-12-17T09:52:09.879220+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01": {
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts. Read Mo"
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01": {
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory"
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02": {
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-17T12:00:00+00:00",
+      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. A"
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-029": {
+      "title": "2026-029: Critical Vulnerability in Keycloak",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-17T11:31:50+00:00",
+      "description": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible."
+    },
+    "url:https://cert.europa.eu/publications/security-advisories/2026-028": {
+      "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+      "source": "CERT-EU Security Advisories",
+      "category": "Security",
+      "published": "2026-12-17T11:31:02+00:00",
+      "description": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026. In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. CERT-EU strongly recommends upgrading affected devices that expose the VPN web server to a "
+    },
+    "url:https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php": {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T16:38:25+00:00",
+      "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy": {
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T15:29:51+00:00",
+      "description": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware": {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T15:01:11+00:00",
+      "description": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks": {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T14:27:54+00:00",
+      "description": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design": {
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T13:24:48+00:00",
+      "description": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall": {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T12:21:42+00:00",
+      "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited": {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T11:19:46+00:00",
+      "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices": {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-17T10:00:00+00:00",
+      "description": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
+    },
+    "url:https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed": {
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-17T14:41:17+00:00",
+      "description": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability": {
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-17T12:34:51+00:00",
+      "description": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability": {
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-17T11:53:15+00:00",
+      "description": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people": {
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-17T10:54:33+00:00",
+      "description": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks": {
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-17T10:37:49+00:00",
+      "description": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek ."
+    },
+    "page:173b46c614ce5e2952b8bdeb": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-17T16:36:02.383477+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:9793fe9fcc0343a958f39df8": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-17T16:36:02.383477+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:008680d37e2f04f2312332f9": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-17T16:36:02.383477+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -19638,9 +19806,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "8b4a08f7fbc660645973e4943b45007b7060f9904079cb8514ed26145baf932f",
-    "https://azure.status.microsoft/en-us/status": "cd244f51b3dacd4402bceded13ec1bebf705e15ba9643a6c0252a2d997e154e8",
-    "https://status.cloud.google.com/": "9f44a9006b03aa2ebc7f72ba72ef9424016d06374bffe1512cf0676fe36b6ae3",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "917035726c68eb78800dd09023d0c4fabcb37496104190d4103d5a0ab88b5172",
+    "https://azure.status.microsoft/en-us/status": "fd087052cea65b52f1dae282129e50b4dce211844d9ea5a6d12672b615dab599",
+    "https://status.cloud.google.com/": "a289a492e476d4386b1679f40cb1dd36322eddbb3a4ca59d85f67a861da8f321",
     "https://cloud.google.com/support/bulletins": "72be0d7df8a59f902d6877dd7b6fc7ca6ed0f3d00f9e22b3e94fdb758c9e7710",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",

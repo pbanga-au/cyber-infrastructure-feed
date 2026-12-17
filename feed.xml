@@ -5,8 +5,176 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:52:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:36:02 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PHP fixes two critical RCE flaws in Apache mod_php</title>
+      <link>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</guid>
+      <description>[News] BleepingComputer: The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 16:38:25 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
+      <link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</guid>
+      <description>[News] BleepingComputer: The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 15:29:51 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>NemesIIS exploitation: From reconnaissance to ransomware</title>
+      <link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</guid>
+      <description>[News] BleepingComputer: NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Redis Development Systems Hacked, Customer Data Exposed</title>
+      <link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</guid>
+      <description>[News] SecurityWeek: A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Hackers now exploit max-severity SAP NetWeaver flaw in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</guid>
+      <description>[News] BleepingComputer: Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 14:27:54 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>TikTok fined $2 bilion in Europe over addictive design</title>
+      <link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</guid>
+      <description>[News] BleepingComputer: The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 13:24:48 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
+      <link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</guid>
+      <description>[News] SecurityWeek: Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft: Users may need to reinstall Windows to fix update failures</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</guid>
+      <description>[News] BleepingComputer: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 12:21:42 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Crebri Technologies ERP</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts. Read Mo</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>OFFIS DCMTK</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Oxford Instruments Imaris Viewer</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</guid>
+      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. A</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
+      <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</guid>
+      <description>[News] SecurityWeek: Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>2026-029: Critical Vulnerability in Keycloak</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-029/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-029/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.</description>
+      <pubDate>Thu, 17 Dec 2026 11:31:50 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>2026-028: Critical Vulnerability in Cisco ASA and FTD</title>
+      <link>https://cert.europa.eu/publications/security-advisories/2026-028/</link>
+      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-028/</guid>
+      <description>[Security] CERT-EU Security Advisories: On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026. In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. CERT-EU strongly recommends upgrading affected devices that expose the VPN web server to a </description>
+      <pubDate>Thu, 17 Dec 2026 11:31:02 +0000</pubDate>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>Microsoft: Windows IIS2Bleed flaw now exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</guid>
+      <description>[News] BleepingComputer: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 11:19:46 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
+      <link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</guid>
+      <description>[News] SecurityWeek: Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title>
+      <link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>New GhostBroker Android malware uses 133 exploits to root devices</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</guid>
+      <description>[News] BleepingComputer: A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]</description>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2255,174 +2423,6 @@ Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cau
       <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
       <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917</guid>
-      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921</guid>
-      <description>[Cloud] Microsoft Security Response Center: Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).</description>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Exploitation of NemesIIS .NET Framework Flaw Surges</title>
-      <link>https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</guid>
-      <description>[News] SecurityWeek: More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 15:31:31 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway</title>
-      <link>https://cert.europa.eu/publications/security-advisories/2026-026/</link>
-      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-026/</guid>
-      <description>[Security] CERT-EU Security Advisories: On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device. The Cisco PSIRT reports active exploitation of this vulnerability. CERT-EU strongly recommends reviewing the appliances for indicators of compromise and preserving logs, then updating the Anti-Spam engine to a fixed version as soon as possible.</description>
-      <pubDate>Thu, 10 Dec 2026 14:36:06 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager</title>
-      <link>https://cert.europa.eu/publications/security-advisories/2026-025/</link>
-      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-025/</guid>
-      <description>[Security] CERT-EU Security Advisories: On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code. F5 reports that this vulnerability is being exploited in the wild. CERT-EU strongly recommends applying the relevant F5 engineering hotfix as soon as possible, prioritising internet-facing BIG-IP APM instances with a VDI profile configured, and checking affected devices for signs of compromise.</description>
-      <pubDate>Thu, 10 Dec 2026 14:35:33 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</title>
-      <link>https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</guid>
-      <description>[News] SecurityWeek: The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 14:28:05 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Nestlé confirms cyberattack impacting customer, partner data</title>
-      <link>https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</guid>
-      <description>[News] BleepingComputer: Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 14:04:41 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Nestle Confirms Hackers Accessed Employee and Consumer Data</title>
-      <link>https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</guid>
-      <description>[News] SecurityWeek: The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says</title>
-      <link>https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</guid>
-      <description>[News] SecurityWeek: The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 12:29:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
-      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</guid>
-      <description>[News] BleepingComputer: ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]</description>
-      <pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs</title>
-      <link>https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</guid>
-      <description>[News] SecurityWeek: The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 10 Dec 2026 12:14:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prior</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Systerel S2OPC</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: France Vulnerabilities CVE-2026-142466 When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on SecurityPolicy None channels, and the ServerUri is not checked against the caller's certificate. Rea</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Sunhillo Sureline</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352, CVE-2026-119676, CVE-2026-91031) CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'), Reliance on Cookies without Validation and Integrity Checking, Improper </description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Google Cloud Injector &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) MQTT Engine &gt;=</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Dynon SkyView HDX EFIS</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) SkyView HDX SV-HDX800 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) CVSS Vendor Equipment v3 9.3 Dynon SkyView HDX SV-HDX1100 2 Vulnerabilities Missing Authentication for Critical Function, Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Transportati</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Sungrow Logger1000A</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities Expand All + CVE-2026-125935 In Sungrow Logger1000A, an attacker with access </description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>CyberPower Systems PowerPanel Business Edition (PPBE)</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Background Critical Infrastructure Sectors: Energy, Water and Wastewater Systems, Healthcare and Public Health, Emergency Services, Transportation Systems Countries/Areas Deployed: Worldwide Company Headquarte</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Mindray TE5, TE7, TE7 Max Ultrasound Machines</title>
-      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) CVSS Vendor Equipment v3 7.5 Mindray TE7 Max 3 Vulnerabilities Download of Code Without Integrity Check, Cleartext Transmission of Sensitive Information, Use of Hard-coded C</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</guid>
-      <description>[Security] CISA Advisories: Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</guid>
-      <description>[Security] CISA Advisories: Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actor</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
     </item>
   </channel>
 </rss>
