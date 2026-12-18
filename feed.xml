@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:40:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:36:37 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 18 Dec 2026 06:36:37 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 18 Dec 2026 06:36:37 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 18 Dec 2026 06:36:37 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)</title>
+      <link>https://security.paloaltonetworks.com/PAN-SA-2026-0006</link>
+      <guid isPermaLink="false">https://security.paloaltonetworks.com/PAN-SA-2026-0006</guid>
+      <description>[Network] Palo Alto Networks: </description>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+      <category>Network</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2403,38 +2435,6 @@ The CVE-ID tracking this issue: CVE-2026-139281 CVSSv3.1 Base Score: 9.1 (CVSS:3
       <description>[Security] CISA Advisories: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically th</description>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
-    </item>
-    <item>
-      <title>Avant Data Breach Impacts Close to 11 Million People</title>
-      <link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</guid>
-      <description>[News] SecurityWeek: With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 11:54:55 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>The passport data of world leaders was exposed by flaws in border systems</title>
-      <link>https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/</guid>
-      <description>[News] Ars Technica Security: Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.</description>
-      <pubDate>Fri, 11 Dec 2026 11:00:59 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>GitHub says hackers breached 4,300 internal repos in May incident</title>
-      <link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</guid>
-      <description>[News] BleepingComputer: In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]</description>
-      <pubDate>Fri, 11 Dec 2026 10:58:58 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability</title>
-      <link>https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</guid>
-      <description>[News] SecurityWeek: CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 10:42:05 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>

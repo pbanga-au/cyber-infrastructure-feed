@@ -20143,6 +20143,38 @@
       "category": "Cloud",
       "published": "2026-12-18T00:40:39.702196+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://security.paloaltonetworks.com/PAN-SA-2026-0006": {
+      "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+      "source": "Palo Alto Networks",
+      "category": "Network",
+      "published": "2026-12-18T02:00:00+00:00",
+      "description": ""
+    },
+    "page:c2bd9e013995b293f1fb0abb": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-18T06:36:37.754527+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:d97e4f9e1d109aba930e4c9d": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-18T06:36:37.754527+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:750287ecc745771ab69f9486": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-18T06:36:37.754527+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20150,9 +20182,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "740e72bf530de1d895cefac7d83a20f6e072266c34d38df846f0ed1943d1d92f",
-    "https://azure.status.microsoft/en-us/status": "1e885ceb264346f97b059232b972d0ac86cf20d3027e0d3ebc6342e4f0b303ad",
-    "https://status.cloud.google.com/": "a17b271e7271902ae93c9ddf7184ffa9fb7329e16fc8021c51e0225216a9c6d2",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "fc54497a22f7202b3754e10961d82aef22c601643f5344ce6c42acbd2d0fb432",
+    "https://azure.status.microsoft/en-us/status": "ef9dbbd6761d57e5d010e26c9eecc448e785483622dc2063a2b4cc835bc8c4bb",
+    "https://status.cloud.google.com/": "073ccd13cda904215a1429432e3d71fa55d98ea2faf2a75daad9a3c2e23267ee",
     "https://cloud.google.com/support/bulletins": "72be0d7df8a59f902d6877dd7b6fc7ca6ed0f3d00f9e22b3e94fdb758c9e7710",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
