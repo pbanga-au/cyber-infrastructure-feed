@@ -5,8 +5,112 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:36:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:53:49 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 18 Dec 2026 13:53:49 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 18 Dec 2026 13:53:49 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Fri, 18 Dec 2026 13:53:49 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Microsoft Security Scan Triggered Major Azure Outage</title>
+      <link>https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</guid>
+      <description>[News] SecurityWeek: An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 18 Dec 2026 12:53:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</title>
+      <link>https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/</guid>
+      <description>[News] SecurityWeek: Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 18 Dec 2026 12:20:42 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical Ping Identity Vulnerability Exploited in Attacks</title>
+      <link>https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 18 Dec 2026 11:41:57 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>New Barracuda ESG vulnerability exploited in zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</guid>
+      <description>[News] BleepingComputer: Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]</description>
+      <pubDate>Fri, 18 Dec 2026 11:24:48 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Second Anthropic-Found Drupal Flaw Comes Under Attack</title>
+      <link>https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</guid>
+      <description>[News] SecurityWeek: CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 18 Dec 2026 11:04:15 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Deloitte data breach exposed info of nearly 390,000 employees</title>
+      <link>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</guid>
+      <description>[News] BleepingComputer: Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]</description>
+      <pubDate>Fri, 18 Dec 2026 10:20:40 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</guid>
+      <description>[News] BleepingComputer: SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]</description>
+      <pubDate>Fri, 18 Dec 2026 09:16:32 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Barracuda Warns of Third Exploited ESG Vulnerability Since November</title>
+      <link>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</guid>
+      <description>[News] SecurityWeek: Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 18 Dec 2026 09:12:30 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</title>
+      <link>https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/</guid>
+      <description>[News] SecurityWeek: An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Fri, 18 Dec 2026 09:06:31 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>1Password links November security breach to fake job interview</title>
+      <link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</guid>
+      <description>[News] BleepingComputer: 1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]</description>
+      <pubDate>Fri, 18 Dec 2026 08:13:51 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2331,110 +2435,6 @@ The CVE-ID tracking this issue: CVE-2026-139281 CVSSv3.1 Base Score: 9.1 (CVSS:3
       <description>[Cloud] Microsoft Security Response Center: Corrected security updates table.  This is an informational change only.</description>
       <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</title>
-      <link>https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/</guid>
-      <description>[News] SecurityWeek: Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:18 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Telecom is a Production System: Closing the Enterprise Security Blind Spot</title>
-      <link>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</guid>
-      <description>[News] BleepingComputer: Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]</description>
-      <pubDate>Fri, 11 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?</title>
-      <link>https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/</guid>
-      <description>[News] SecurityWeek: Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 14:15:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption</title>
-      <link>https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/</guid>
-      <description>[News] SecurityWeek: Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 11 Dec 2026 13:51:53 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 11 Dec 2026 13:51:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 11 Dec 2026 13:51:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>GitHub Confirms Customer Data Stolen in May Cyberattack</title>
-      <link>https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/</guid>
-      <description>[News] SecurityWeek: A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 13:32:50 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 11 Dec 2026 13:29:08 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 11 Dec 2026 13:29:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Fri, 11 Dec 2026 13:29:08 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Authorities Dismantle Chaos Ransomware Infrastructure</title>
-      <link>https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/</guid>
-      <description>[News] SecurityWeek: Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .</description>
-      <pubDate>Fri, 11 Dec 2026 12:15:28 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
-      <description>[Security] CISA Advisories: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically th</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
     </item>
   </channel>
 </rss>
