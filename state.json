@@ -19981,7 +19981,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-12-17T21:14:20.547610+00:00",
+      "published": "2026-12-18T18:56:00.974391+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:ff5b79974e4f2b31605b8835": {
@@ -20279,6 +20279,62 @@
       "category": "Cloud",
       "published": "2026-12-18T13:53:49.243751+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk": {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-18T15:00:10+00:00",
+      "description": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]"
+    },
+    "url:https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft": {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-18T14:36:17+00:00",
+      "description": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach": {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-18T14:31:09+00:00",
+      "description": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek ."
+    },
+    "url:https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way": {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica Security",
+      "category": "News",
+      "published": "2026-12-18T17:23:52+00:00",
+      "description": "A raft of reports document that more than 100 sites have been infected in recent weeks."
+    },
+    "page:8a213f01bbcc0e34d907ab3b": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-18T18:56:00.974391+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:1c960f438a2672515b573010": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-18T18:56:00.974391+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:69776143c7e112f30a5e4f60": {
+      "title": "Google Cloud Security Bulletins — official page changed (review required)",
+      "url": "https://cloud.google.com/support/bulletins",
+      "source": "Google Cloud Security Bulletins",
+      "category": "Cloud",
+      "published": "2026-12-18T18:56:00.974391+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20286,10 +20342,10 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "1d49d704940b953f3cafc4b1993903cf0a58f214bccc20595636d3cfeafe8be0",
-    "https://azure.status.microsoft/en-us/status": "e311c809c936fab97f1714a7b70d66ace9f778c2dce4d980c4f5b9a489b6090c",
-    "https://status.cloud.google.com/": "cef94995783b7d0371ef588dc4bea4aefab795a55bd9790a7f86904c3ad47397",
-    "https://cloud.google.com/support/bulletins": "72be0d7df8a59f902d6877dd7b6fc7ca6ed0f3d00f9e22b3e94fdb758c9e7710",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "be5ae75d888b168cf76efd19e6167de69ce0fed1353fbd899c570fe7bf83f97a",
+    "https://azure.status.microsoft/en-us/status": "31b58249a7169cc9550c9b0ce4613bd7ba34ff207cb3d194c043d8926938a863",
+    "https://status.cloud.google.com/": "45ef10bb296259197758916293f7d94a7ebfb3fa2fcbaee5f7e73936c0250475",
+    "https://cloud.google.com/support/bulletins": "011c39347c33237f96467095d5e6532436121bc0942bc5f3348136f74ece608e",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
     "https://www.godaddy.com/help/ssl-certificates-1000006": "482713561b5a08da478014c2bc6ccb3c9f2c3c41e2d43414573ba6c1ce50aa32"
