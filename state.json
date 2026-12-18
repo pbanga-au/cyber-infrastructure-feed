@@ -19991,6 +19991,158 @@
       "category": "Cloud",
       "published": "2026-12-17T21:14:20.547610+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "cve:CVE-2026-127506,CVE-2026-127507,CVE-2026-127508": {
+      "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:41:44+00:00",
+      "description": "Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version. Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-151627,CVE-2026-151628": {
+      "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:41:55+00:00",
+      "description": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain. We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands in the bundling container and tamper with the Lambda deployment package. Refer "
+    },
+    "cve:CVE-2026-152764": {
+      "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:42:06+00:00",
+      "description": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data. Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-150292,CVE-2026-150370": {
+      "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:42:23+00:00",
+      "description": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. When an application configures a credential for a URL path prefix, an actor who can influence the URLs an agent requests could cause that credential to be attached to requests for other paths on the same origin. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2. When an application allows a private destination with a path-scoped allowlist entry, an actor who can influence the URLs an agent requests could reach other paths on that destination. Refer to the article"
+    },
+    "url:https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws": {
+      "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:42:32+00:00",
+      "description": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-154223": {
+      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:42:42+00:00",
+      "description": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application. Impacted versions: >= 0.8.0 AND < 1.1.2 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws": {
+      "title": "PHP Foundation Security Releases – December 17, 2026",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-17T22:42:51+00:00",
+      "description": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch. Refer to the article for the most up-to-date and complete information."
+    },
+    "cve:CVE-2026-109489": {
+      "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network."
+    },
+    "cve:CVE-2026-122186": {
+      "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network."
+    },
+    "cve:CVE-2026-124115": {
+      "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network."
+    },
+    "cve:CVE-2026-124132": {
+      "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network."
+    },
+    "cve:CVE-2026-116716": {
+      "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network."
+    },
+    "cve:CVE-2026-125457": {
+      "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network."
+    },
+    "cve:CVE-2026-125148": {
+      "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network."
+    },
+    "cve:CVE-2026-139928": {
+      "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network."
+    },
+    "cve:CVE-2026-136560": {
+      "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-17T16:00:00+00:00",
+      "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network."
+    },
+    "page:25cce1c60e64972a277b9f82": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-18T00:40:39.702196+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:306bc3c129e3b01c5ca13628": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-18T00:40:39.702196+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:41907b58dd64bf445d9e70cb": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-18T00:40:39.702196+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -19998,9 +20150,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "0860e9a81e8de7878bd503f94cd82732edc523f30c0acadaa16b31513c8cb835",
-    "https://azure.status.microsoft/en-us/status": "31b58249a7169cc9550c9b0ce4613bd7ba34ff207cb3d194c043d8926938a863",
-    "https://status.cloud.google.com/": "13cb849b823545fff74da209e7897da78dcfc5b30c4d1562a9dc87d7c041076e",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "740e72bf530de1d895cefac7d83a20f6e072266c34d38df846f0ed1943d1d92f",
+    "https://azure.status.microsoft/en-us/status": "1e885ceb264346f97b059232b972d0ac86cf20d3027e0d3ebc6342e4f0b303ad",
+    "https://status.cloud.google.com/": "a17b271e7271902ae93c9ddf7184ffa9fb7329e16fc8021c51e0225216a9c6d2",
     "https://cloud.google.com/support/bulletins": "72be0d7df8a59f902d6877dd7b6fc7ca6ed0f3d00f9e22b3e94fdb758c9e7710",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
