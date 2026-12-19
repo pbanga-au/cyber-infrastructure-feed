@@ -192,22 +192,6 @@
       "published": "2026-10-22T20:07:11+00:00",
       "description": "Bulletin ID: 2026-146-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/22/2026 13:00 PM PDT Description: Strands Agents is an open-source SDK, available for Python and TypeScript, for building AI agents. The SDK includes an Agent2Agent (A2A) server component that exposes an agent over HTTP so other agents and clients can call it. We identified CVE-2026-115419, an issue where the A2A server did not properly isolate conversation state between callers. An authenticated remote user could access another caller's conversation history or influence model behavior for other callers in multi-tenant deployments. Impacted versions: - strands-agents (Python): all versions "
     },
-    "cve:CVE-2026-112380": {
-      "title": "CVE-2026-112380 - Missing authorization in the WhatsApp channel in Kiro Crew",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-140-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-20T20:19:42+00:00",
-      "description": "Bulletin ID: 2026-140-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/20/2026 13:00 PM PDT Description: Kiro Crew is an open-source personal AI agent that can be reached from a web dashboard, a CLI, or messaging channels such as WhatsApp, and that runs tools on the operator's machine. We identified CVE-2026-112380, an authorization issue in the WhatsApp channel and the internal subagent run-control endpoints. In certain configurations where a WhatsApp group was added to an operator's allowed groups, or where the direct-message policy was set to open, a member of that WhatsApp group could send instructions to another session's subagent. The subagent then execu"
-    },
-    "cve:CVE-2026-112407": {
-      "title": "CVE-2026-112407 - Incorrect privilege assignment in AWS CICD-toolchain-for-serverless-applications",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-141-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-20T20:39:30+00:00",
-      "description": "Bulletin ID: 2026-141-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/20/2026 13:30 PM PDT Description: CICD-toolchain-for-serverless-applications is an AWS sample application that provisions a CI/CD pipeline for serverless applications through the AWS Serverless Application Repository. We identified CVE-2026-112407, an incorrect privilege assignment in the IAM policy of AWS CICD-toolchain-for-serverless-applications before 1.0.11 that allows remote authenticated users with push access to the application source repository to escalate privileges and access or modify resources outside the application stack in the same AWS account via application templates deplo"
-    },
     "cve:CVE-2026-115414": {
       "title": "CVE-2026-115414 - OS Command Injection Issue in SAM CLI Terraform Hook",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-145-aws/",
@@ -471,14 +455,6 @@
       "category": "News",
       "published": "2026-10-21T02:12:18+00:00",
       "description": "Unconfirmed report claims PHP2Shell exploit remotely executes code on PHP sites."
-    },
-    "url:https://arstechnica.com/security/2026/10/the-internet-goes-on-high-alert-after-discovery-of-8-compromised-tls-certs": {
-      "title": "The Internet goes on high alert after discovery of 8 compromised TLS certs",
-      "url": "https://arstechnica.com/security/2026/10/the-internet-goes-on-high-alert-after-discovery-of-8-compromised-tls-certs/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-20T19:47:35+00:00",
-      "description": "Intermediate certs allow anyone to mint web credentials for any Internet server."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -20975,6 +20951,30 @@
       "category": "Cloud",
       "published": "2026-12-19T18:27:26.337853+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:03826ee05f8671675f60e761": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-19T22:10:34.696112+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:a16a0d967667da5febc96ebe": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-19T22:10:34.696112+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:b63eadb04b4782c551c70ce0": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-19T22:10:34.696112+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20982,9 +20982,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "4acb81eae6a66b187e374ea02e9ddfbd37f2bebef4247638a3fc7135ddf4b508",
-    "https://azure.status.microsoft/en-us/status": "1ddf8e85c173e60aeda0af8cf93506618d05e90d376ad6799ffe6b42bccfe712",
-    "https://status.cloud.google.com/": "618ef834c6bb2e0f9335b1634a9809f7433de312c5a6545efdf806960066a6c8",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "042b3795274eedcdf831992e352492092fa450b9bad16b52bf73f90eca4d3daa",
+    "https://azure.status.microsoft/en-us/status": "855138cf8090a3f53a7885d0c0702f8a1d90970630d79298e547148ded2e399f",
+    "https://status.cloud.google.com/": "8274d0bd6e88c56bf266f6889b3ef2df920aa73ce46fdda0590fb8dad0036f39",
     "https://cloud.google.com/support/bulletins": "96b0a320218ee6d7477654620733362f549493a8221f4605cf11e935ca9a6e28",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
