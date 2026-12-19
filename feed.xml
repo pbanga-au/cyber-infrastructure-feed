@@ -5,8 +5,48 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:55:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:11:56 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 19 Dec 2026 14:11:56 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 19 Dec 2026 14:11:56 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 19 Dec 2026 14:11:56 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</title>
+      <link>https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Sat, 19 Dec 2026 12:58:06 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Russian Jailed in US for Role in ICS Hacking Spree</title>
+      <link>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</guid>
+      <description>[News] SecurityWeek: Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .</description>
+      <pubDate>Sat, 19 Dec 2026 12:24:27 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2380,46 +2420,6 @@ The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH be
       <description>[News] SecurityWeek: Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .</description>
       <pubDate>Tue, 15 Dec 2026 12:54:33 +0000</pubDate>
       <category>News</category>
-    </item>
-    <item>
-      <title>Vulnerability Exploited in Chrome Among 347 Fixed by Apple</title>
-      <link>https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</guid>
-      <description>[News] SecurityWeek: Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 15 Dec 2026 12:28:46 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Siemens Polarion</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttling, Server-Side Request Forgery (SSRF), Exposure of Sensitive Information Through Data Queries, Impro</description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Siemens COMOS</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361) CVSS Vendor Equipment v3 8.8 Siemens COMOS 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide </description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Siemens WIBU CodeMeter Runtime</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-</description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Schneider Electric PowerLogic Engineering Suite</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3</description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
     </item>
   </channel>
 </rss>
