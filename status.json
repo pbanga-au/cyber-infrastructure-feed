@@ -1,7 +1,8 @@
 {
-  "last_run_utc": "2026-12-18T22:48:25.516613+00:00",
-  "sources_successful": 24,
+  "last_run_utc": "2026-12-19T02:12:00.538870+00:00",
+  "sources_successful": 23,
   "failures": [
+    "CERT-EU Security Advisories: HTTPSConnectionPool(host='cert.europa.eu', port=443): Max retries exceeded with url: /publications/security-advisories-rss (Caused by ResponseError('too many 50",
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
     "ACSC Advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/advisories (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ww"
   ],
@@ -16,8 +17,8 @@
     {
       "source": "CERT-EU Security Advisories",
       "mode": "rss",
-      "status": "ok",
-      "entries_available": 10
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Max retries exceeded with url: /publications/security-advisories-rss (Caused by ResponseError('too many 50"
     },
     {
       "source": "ACSC Alerts",
@@ -101,7 +102,7 @@
       "source": "Microsoft Security Response Center",
       "mode": "rss",
       "status": "ok",
-      "entries_available": 5897
+      "entries_available": 6122
     },
     {
       "source": "HPE Security Bulletins",
@@ -161,7 +162,7 @@
       "source": "Google Cloud Security Bulletins",
       "mode": "page-change",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "note": "Page monitoring only; no individual advisories extracted"
     },
     {
