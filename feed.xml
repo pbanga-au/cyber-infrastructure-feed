@@ -5,8 +5,48 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:27:26 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 19 Dec 2026 18:27:26 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 19 Dec 2026 18:27:26 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sat, 19 Dec 2026 18:27:26 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
+      <description>[News] BleepingComputer: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
+      <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</guid>
+      <description>[News] BleepingComputer: Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]</description>
+      <pubDate>Sat, 19 Dec 2026 15:17:34 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2380,46 +2420,6 @@ The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH be
       <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147871: Incorrect authorization in Paint in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147871</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147871</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Cloud security: Credentials can be rotated, but trust can't</title>
-      <link>https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</guid>
-      <description>[News] BleepingComputer: The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]</description>
-      <pubDate>Tue, 15 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
-      <link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</guid>
-      <description>[News] SecurityWeek: The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 15 Dec 2026 13:24:51 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</title>
-      <link>https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</guid>
-      <description>[News] SecurityWeek: The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</title>
-      <link>https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</guid>
-      <description>[News] SecurityWeek: Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 15 Dec 2026 12:54:33 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>

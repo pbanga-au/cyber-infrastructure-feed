@@ -1,7 +1,8 @@
 {
-  "last_run_utc": "2026-12-19T14:11:56.280898+00:00",
-  "sources_successful": 24,
+  "last_run_utc": "2026-12-19T18:27:26.337853+00:00",
+  "sources_successful": 23,
   "failures": [
+    "CERT-EU Security Advisories: HTTPSConnectionPool(host='cert.europa.eu', port=443): Max retries exceeded with url: /publications/security-advisories-rss (Caused by ResponseError('too many 50",
     "ACSC Alerts: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/alerts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.cy",
     "ACSC Advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Max retries exceeded with url: /rss/advisories (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ww"
   ],
@@ -16,8 +17,8 @@
     {
       "source": "CERT-EU Security Advisories",
       "mode": "rss",
-      "status": "ok",
-      "entries_available": 10
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Max retries exceeded with url: /publications/security-advisories-rss (Caused by ResponseError('too many 50"
     },
     {
       "source": "ACSC Alerts",

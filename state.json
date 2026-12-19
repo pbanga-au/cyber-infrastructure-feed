@@ -20935,6 +20935,46 @@
       "category": "Cloud",
       "published": "2026-12-19T14:11:56.280898+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware": {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-19T15:26:32+00:00",
+      "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003": {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-19T15:17:34+00:00",
+      "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]"
+    },
+    "page:aeeb799bd6c067c4fca73fdb": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-19T18:27:26.337853+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:8d708af1027d779536cfb1f0": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-19T18:27:26.337853+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:28c6e7fe21cc5a85ff6c87b2": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-19T18:27:26.337853+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20942,9 +20982,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "ba8e5a70c4ae6c7fba41b99b40a8c6ae63ea13ec36e14e381d003fccb67f899c",
-    "https://azure.status.microsoft/en-us/status": "20c0316e00e51906958440e646ec0cd559cce4eced74725801388efedab9c357",
-    "https://status.cloud.google.com/": "b980afb42cc230aad4ab7534238e1173c5f3e017f6d8c59222512b8eddb85c1e",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "4acb81eae6a66b187e374ea02e9ddfbd37f2bebef4247638a3fc7135ddf4b508",
+    "https://azure.status.microsoft/en-us/status": "1ddf8e85c173e60aeda0af8cf93506618d05e90d376ad6799ffe6b42bccfe712",
+    "https://status.cloud.google.com/": "618ef834c6bb2e0f9335b1634a9809f7433de312c5a6545efdf806960066a6c8",
     "https://cloud.google.com/support/bulletins": "96b0a320218ee6d7477654620733362f549493a8221f4605cf11e935ca9a6e28",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
