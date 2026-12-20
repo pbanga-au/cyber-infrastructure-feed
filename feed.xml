@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:20:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:23:35 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 20 Dec 2026 18:23:35 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 20 Dec 2026 18:23:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Sun, 20 Dec 2026 18:23:35 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
+      <link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</guid>
+      <description>[News] BleepingComputer: A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]</description>
+      <pubDate>Sun, 20 Dec 2026 15:26:44 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2385,38 +2417,6 @@ The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH be
       <title>Chromium CVE-2026-148000: Expired pointer dereference in DOM in Google Chrome</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148000</link>
       <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148000</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147863: Incorrect type conversion or cast in Skia in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147863</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147863</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-148067: Out of bounds read in V8 in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148067</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148067</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147864: Uninitialized resource in ANGLE in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147864</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147864</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147865: Improper control of a resource through its lifetime in Skia in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147865</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147865</guid>
       <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
