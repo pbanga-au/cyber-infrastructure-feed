@@ -448,14 +448,6 @@
       "published": "2026-10-22T11:30:33+00:00",
       "description": "For 3 days this month, 333 exit nodes were hacked in hopes of stealing sensitive data."
     },
-    "url:https://arstechnica.com/security/2026/10/php-maintainers-tell-web-devs-to-prepare-themselves-for-critical-security-patches": {
-      "title": "PHP warns it plans to release 2 emergency patches imminently",
-      "url": "https://arstechnica.com/security/2026/10/php-maintainers-tell-web-devs-to-prepare-themselves-for-critical-security-patches/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-21T02:12:18+00:00",
-      "description": "Unconfirmed report claims PHP2Shell exploit remotely executes code on PHP sites."
-    },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
       "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.0",
@@ -20999,6 +20991,30 @@
       "category": "Cloud",
       "published": "2026-12-20T00:58:55.909743+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:f0d9857beafa96d168915d44": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-20T06:21:04.254690+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:d1000836dfbedb54859e425b": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-20T06:21:04.254690+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:80858074ff3358b412d94ffa": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-20T06:21:04.254690+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21006,9 +21022,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "0321899701a61e85e8ea69839606ba77f4999c5993395d34900197f520bbaa76",
-    "https://azure.status.microsoft/en-us/status": "eb8a6cb8c3ca5c376f148711266745ca4d675bddfe917cfefb40fa677dd9d9ef",
-    "https://status.cloud.google.com/": "3f51c678897854208c88caeed43df712c217911ea82755dd6864b4220a20e99c",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "0c5cfde722dadff9d76a02b3c8bdaeecb1449af186b6a4386419c327300f8542",
+    "https://azure.status.microsoft/en-us/status": "4b711b8f936d7e9a6de7e1bf2d6884de57b5d9a0ff84ecda97177d0338b01a3c",
+    "https://status.cloud.google.com/": "c4ecbd3dac2492c70af5c84c97072216b4e7d8ed9261f5625c564aab954fd8cc",
     "https://cloud.google.com/support/bulletins": "96b0a320218ee6d7477654620733362f549493a8221f4605cf11e935ca9a6e28",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
