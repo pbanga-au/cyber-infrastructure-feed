@@ -1,165 +1,5 @@
 {
   "items": {
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-10": {
-      "title": "Siemens SIMATIC S7 Webserver API",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-10",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version. The following versions of Siemens SIMATIC S7 Webserver API are affected: .NET Client Library for SIMATIC S7 Webserver API vers:intdot/<3.3.61, vers:intdot/<3.3.62 (CVE-2026-85114, CVE-2026-85115) CVSS Vendor Equipment v3 7.5 Siemens .NET Client Library for SIMATIC S7 Webserver API 2 Vulnerabilities Improper Limitation of a Pathname to"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-08": {
-      "title": "Siemens APOGEE, TALON and Desigo PXC/PXM Products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-08",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary The products listed below contain multiple vulnerabilities that could allow an attacker to cause a denial of service and potentially impact the availability of the affected device. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens APOGEE, TALON and Desigo PXC/PXM Products are affected: APOGEE MBC (PPC) (BACnet) vers:all/* (CVE-2026-102073, CVE-2026-102074, CVE-2026-102075, CVE-2026-102076) APOGEE MBC (PPC) (P2 Ethernet) vers:all/* (CVE-2026-102073, CVE-2026-102074, CVE-2026-102075, CVE"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12": {
-      "title": "Siemens RUGGEDCOM CROSSBOW",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modifying system configurations or causing a denial of service. Siemens has released a new version for RUGGEDCOM CROSSBOW and recommends to update to the latest version. The following versions of Siemens RUGGEDCOM CROSSBOW are affected: RUGGEDCOM CROSSBOW vers:intdot/<6.0 (CVE-2026-89196, CVE-2026-89197, CVE-2026-89198, CVE-2026-89199, CVE-2026-89200, CVE-2026-89201, CVE-2026-89202, CVE-2026-89203, CVE-2026-89204, CVE-2026"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-18": {
-      "title": "Siemens RUGGEDCOM APE1808 Devices",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-18",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens recommends to contact customer support to receive patch and update information. The following versions of Siemens RUGGEDCOM APE1808 Devices are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-33387, CVE-2026-33388, CVE-2026-33389, CVE-2026-33391, CVE-2026-33920) CVSS Vendor Equipment v3 7.5 Siemens RUGGEDCOM APE1808 4 Vulnerabilities Improper Neutralization of Special Elements Used in a Template Engine, Incorrect Authorization, Lack of Administrator Control over Security, Cross-Site Reque"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-02": {
-      "title": "Siemens Industrial Edge App Publisher",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-02",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary The Industrial Edge App Publisher contains a vulnerability chain involving improper certificate validation and the rendering of unescaped data from backend responses. These issues can be combined to allow an attacker on the network to impersonate the management server and execute arbitrary code (RCE) on the local machine through Node.js integration. Siemens has released an update for the Industrial Edge App Publisher and recommends to update to the latest version. The following versions of Siemens Industrial Edge App Publisher are affected: Industrial Edge App Publisher vers:intdot/<1.27.9 (CVE-2026-78556, CVE-2026-78557) CVSS Vendor Equipment v3 8.3 Siemens Industrial Edge"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11": {
-      "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP are affected: SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0) vers:intdot/>=3.1.7 SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0) vers:intdot/>=3.1.7 SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0) vers:intdot/>=3.1.7 SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-13": {
-      "title": "Siemens WinCC",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-13",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Multiple SIMATIC WinCC versions are affected by a database privilege escalation vulnerability that could allow an authenticated user with access to the database to execute commands on the underlying host system. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens WinCC are affected: SIMATIC WinCC V7.5 vers:all/* (CVE-2026-59241) SIMATIC WinCC V8.0 vers:intdot/<8.0.0.11 (CVE-2026-59241) SIMATIC WinCC V8.1 vers:intdot/<8.1.7 (CVE-2026-59241) CVSS Vendor Equipment v3 8"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-09": {
-      "title": "Siemens Industrial Edge Device Kit",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-09",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Users of Industrial Edge Devices are advised to consult the respective Security Advisories for their devices (for Siemens Industrial Edge devices see Additional Information). Industrial Edge Device Kit contains multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific countermeasures for products where fixes are not, or not yet available. The following versions of Siemens Industrial Edge Device Kit are affected: Industrial Edge Device Kit - arm64 V1.10 vers:"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-04": {
-      "title": "Siemens Capital Embedded AR Classic",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-04",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary The products listed below contain an out-of-bounds read vulnerability that could allow an attacker to cause abnormal product behavior, instability, or denial of service. Siemens has released a new version for Capital Embedded AR Classic R20-11 and recommends updating to the latest version. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available. The following versions of Siemens Capital Embedded AR Classic are affected: Capital Embedded AR Classic 431-422 vers:all/* (CVE-2026-89208) Capital Embedded AR Classic R20-11 vers:intdot/<2303 (CVE-2026-89208) CVSS Vendor Equipment v3 5.3 Siemens Capita"
-    },
-    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-295-01": {
-      "title": "InterSystems Corporation InterSystems IRIS for Health",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-295-01",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to view transmitted data and use that data to log into the device. The following versions of InterSystems Corporation InterSystems IRIS for Health are affected: InterSystems IRIS for Health 2026.2.0.221, 2026.1.0.235, 2025.3.0.226 (CVE-2026-111594, CVE-2026-111594, CVE-2026-111594) CVSS Vendor Equipment v3 8.1 InterSystems Corporation InterSystems IRIS for Health 1 Vulnerability Cleartext Transmission of Sensitive Information Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-111"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-06": {
-      "title": "Siemens PSS(R)SINCAL",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-06",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary PSS(R)SINCAL uses WibuKey third-party product that contains an out-of-bounds write vulnerability. An attacker could exploit this vulnerability to cause a system crash, resulting in a denial-of-service condition. This affects PSS SINCAL only when configured to use the legacy WibuKey dongle license type. Siemens is actively preparing updates and recommends applicable mitigations for products where patches are currently unavailable. The following versions of Siemens PSS(R)SINCAL are affected: PSS(R)SINCAL V21.5 vers:all/* (CVE-2026-84854) PSS(R)SINCAL V22.0 vers:all/* (CVE-2026-84854) PSS(R)SINCAL V22.5 vers:intdot/<22.5.5 (CVE-2026-84854) CVSS Vendor Equipment v3 7 Siemens PS"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-03": {
-      "title": "Siemens Software Center",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-03",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary The affected application loads dynamic-link libraries (DLLs) from an uncontrolled search path. This could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application. Siemens has released a new version for Siemens Software Center and recommends to update to the latest version. Please refer to our blog post for additional information about current known active exploitation and how to detect it. The following versions of Siemens Software Center are affected: Siemens Software Center vers:intdot/<4.0.9.8 (CVE-2026-110936) CVSS Vendor Equip"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-15": {
-      "title": "Siemens RUGGEDCOM CROSSBOW Station Access Controller",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-15",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary RUGGEDCOM CROSSBOW Station Access Controller (SAC) contains multiple vulnerabilities in the integrated SQLite component that could allow an attacker to execute arbitrary code, cause a denial of service, or obtain sensitive information. Siemens has released a new version for RUGGEDCOM CROSSBOW Station Access Controller (SAC) and recommends to update to the latest version. The following versions of Siemens RUGGEDCOM CROSSBOW Station Access Controller are affected: RUGGEDCOM CROSSBOW Station Access Controller (SAC) vers:intdot/<6.0 (CVE-2025-6965, CVE-2025-70873, CVE-2025-71316, CVE-2026-11822, CVE-2026-11824) CVSS Vendor Equipment v3 9.8 Siemens RUGGEDCOM CROSSBOW Station Acc"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-07": {
-      "title": "Siemens SIMATIC IPCs",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-07",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary The products listed below contain a vulnerability that could allow an attacker to boot an operating system or UEFI application signed with that test key, bypassing UEFI Secure Boot protections even when Secure Boot is enabled. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens SIMATIC IPCs are affected: SIMATIC IPC BX-21A vers:intdot/<31.01.13 (CVE-2026-72895) SIMATIC IPC RW-543A vers:intdot/<1.1.4 (CVE-2026-72895) SIMATIC IPC227G / IPC277G / IPC277G PRO / IPC327G / IPC377G vers:intdot/<28.01.15 (CVE-2026-72895) CVSS Vendor Equipment v3 7.7 Siemens SIMATIC IPC BX-21A 1 Vulnerability "
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-17": {
-      "title": "Siemens Industrial Edge Devices",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-17",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Siemens Industrial Edge Devices contain multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge Devices are affected: Industrial Edge Cloud Device (IECD) vers:intdot/<1.28.1 (CVE-2026-44414) Industrial Edge Own Device (IEOD) vers:intdot/<1.28.1 (CVE-2026-44414) Industrial Edge Virtual Device (IEVD) vers:intdot/"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-14": {
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-14",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the web server that could allow an attacker to execute malicious code in an authorized user’s browser session and perform PLC operations within the scope of that user’s authorization. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-63350, CVE-2026-63351, CVE-2026-63352, CVE-2026-63353, CVE-2026-63354, CVE-2026-63355, CVE-2026-63356, CVE-2026-63357) SIMATIC Drive Controller CPU 1507D TF (6ES7615"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-05": {
-      "title": "Siemens SENTRON 3NA COM Fuse",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-05",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary SENTRON 3NA COM Fuse contains a Denial-of-Service vulnerability. Improper handling of a network management message could allow an attacker to trigger a denial-of-service (DoS) condition. Successful exploitation may require the affected network to be re-established to restore normal operation. The following versions of Siemens SENTRON 3NA COM Fuse are affected: SENTRON 3NA COM Fuse vers:intdot/<5.2 (CVE-2024-7322) CVSS Vendor Equipment v3 5.8 Siemens SENTRON 3NA COM Fuse 1 Vulnerability Improper Verification of Source of a Communication Channel Background Critical Infrastructure Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Fi"
-    },
-    "url:https://www.cisa.gov/resources-tools/resources/managing-ai-token-consumption-operational-resilience": {
-      "title": "Managing AI Token Consumption for Operational Resilience",
-      "url": "https://www.cisa.gov/resources-tools/resources/managing-ai-token-consumption-operational-resilience",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "CISA, the Canadian Centre for Cyber Security (Cyber Centre), and partners are releasing joint guidance, Managing AI Token Consumption for Operational Resilience , to help organizations understand and manage token usage in support of operations. As organizations adopt third-party super intelligence (SI) services, token-based usage models can affect cost, performance, and access to critical services. Unmanaged token consumption may contribute to rising and unpredictable costs, reduced service availability, degraded performance, token exhaustion, and denial-of-tokens or denial-of-wallet attacks. The guidance outlines practical steps organizations can take to prioritize token allocation, design "
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-16": {
-      "title": "Siemens SIMATIC S7-1500 TM MFP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-16",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1.1. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 TM MFP are affected: SIMATIC S7-1500 TM MFP - GNU/Linux subsystem vers:all/* CVSS Vendor Equipment v3 10 Siemens SIMATIC S7-1500 TM MFP - GNU/Linux subsystem 377 Vulnerabilities Access of Uninitialized Pointer, Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'), Deadlock, Detection of Error Condition Without Action, Double Free, Expired Pointer Dereference, Heap-based B"
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-01": {
-      "title": "Kiloview E3 NDI Encoder",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-01",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-22T12:00:00+00:00",
-      "description": "View CSAF Summary Successful exploitation of this these vulnerabilities could allow an attacker to fully compromise the device. The following versions of Kiloview E3 NDI Encoder are affected: E3 Firmware <1.30 (CVE-2026-109122, CVE-2026-111100, CVE-2026-96616, CVE-2026-105265, CVE-2026-110491, CVE-2026-107861, CVE-2026-110243, CVE-2026-92450, CVE-2026-110825) CVSS Vendor Equipment v3 9.9 Kiloview E3 Firmware 6 Vulnerabilities Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'), Missing Authentication for Critical Function, Insufficient Session Expiration, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), NULL Pointer Derefe"
-    },
     "cve:CVE-2026-109618,CVE-2026-109619": {
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: HIGH)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
@@ -175,22 +15,6 @@
       "category": "Cloud",
       "published": "2026-10-22T20:07:11+00:00",
       "description": "Bulletin ID: 2026-146-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/22/2026 13:00 PM PDT Description: Strands Agents is an open-source SDK, available for Python and TypeScript, for building AI agents. The SDK includes an Agent2Agent (A2A) server component that exposes an agent over HTTP so other agents and clients can call it. We identified CVE-2026-115419, an issue where the A2A server did not properly isolate conversation state between callers. An authenticated remote user could access another caller's conversation history or influence model behavior for other callers in multi-tenant deployments. Impacted versions: - strands-agents (Python): all versions "
-    },
-    "cve:CVE-2026-115414": {
-      "title": "CVE-2026-115414 - OS Command Injection Issue in SAM CLI Terraform Hook",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-145-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-22T18:50:58+00:00",
-      "description": "Bulletin ID: 2026-145-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/22/2026 11:30 AM PDT Description: AWS SAM CLI is an open-source framework for building serverless applications. We identified CVE-2026-115414, an OS command injection issue in the Terraform hook (sam build --hook-name terraform) in AWS SAM CLI. The Terraform hook generates a Makefile recipe that interpolates a Terraform resource address without fully neutralizing shell metacharacters, which could allow an actor who can influence the Terraform configuration or plan file consumed by a build to execute arbitrary commands as the build user on the host running the build. Impacted versions: >=1.6"
-    },
-    "cve:CVE-2026-115416": {
-      "title": "CVE-2026-115416 - Incorrect authorization checks in Amazon Athena engine version 3 query processing",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-144-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-22T16:58:02+00:00",
-      "description": "Bulletin ID: 2026-144-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/22/2026 09:30 AM PDT Description: Amazon Athena is an interactive query service that allows you to analyze data in Amazon S3 using standard SQL. We identified CVE-2026-115416, an issue in Amazon Athena engine version 3 query processing where incorrect authorization checks could have allowed an authenticated user to read AWS account identifiers and SQL statement text query metadata from other AWS accounts. Query results, and data stored in Amazon S3 or other data sources, were not accessible through this issue. Impacted versions: Amazon Athena engine version 3 Please refer to the article bel"
     },
     "cve:CVE-2026-115417": {
       "title": "CVE-2026-115417 - Memory allocation with excessive size value in the MQTT 3.1.1 compatibility adapter in aws-c-mqtt",
@@ -239,46 +63,6 @@
       "category": "News",
       "published": "2026-10-22T19:12:51+00:00",
       "description": "Hackers compromised the LiteLLM project's PyPI package and published malicious Docker images with a payload that steals credentials, secrets, and environment variables. [...]"
-    },
-    "url:https://www.bleepingcomputer.com/news/security/arista-patches-new-velocloud-orchestrator-zero-day-exploited-in-attacks": {
-      "title": "Arista patches new VeloCloud Orchestrator zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/arista-patches-new-velocloud-orchestrator-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-22T17:18:22+00:00",
-      "description": "Arista Networks released security updates to patch an actively exploited zero-day vulnerability affecting VeloCloud Orchestrator (VCO) On-Prem deployments. [...]"
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-shares-how-to-fix-broken-exchange-online-ews-apps": {
-      "title": "Microsoft shares how to fix broken Exchange Online EWS apps",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-shares-how-to-fix-broken-exchange-online-ews-apps/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-22T15:49:32+00:00",
-      "description": "Microsoft says IT admins can re-enable the retired Exchange Web Services (EWS) API in Exchange Online to fix EWS apps that have stopped working. [...]"
-    },
-    "url:https://www.bleepingcomputer.com/news/security/machine-speed-attacks-require-machine-speed-detection-and-response": {
-      "title": "Machine speed attacks require machine speed detection and response",
-      "url": "https://www.bleepingcomputer.com/news/security/machine-speed-attacks-require-machine-speed-detection-and-response/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-22T14:02:12+00:00",
-      "description": "Attackers can steal credentials and begin exfiltrating data within minutes, often before security teams can respond. Exaforce examines real-world attacks involving stolen GitHub tokens, malicious AI installers, and MFA phishing, explaining why faster detection and automated containment are critical. [...]"
-    },
-    "url:https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches": {
-      "title": "Amazon says PHP2Shell exploitation began 4 days before patches",
-      "url": "https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-22T13:09:12+00:00",
-      "description": "Security researchers at Amazon Threat Intelligence say attackers began targeting the PHP2Shell flaws four days before security patches were released on Wednesday. [...]"
-    },
-    "url:https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability": {
-      "title": "GitLab warns of new max severity code execution vulnerability",
-      "url": "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-22T11:41:48+00:00",
-      "description": "GitLab has released security patches for a maximum-severity Regular Expression Compiler flaw that can let remote attackers run arbitrary code on vulnerable servers. [...]"
     },
     "url:https://www.securityweek.com/in-other-news-tor-exit-relays-hijacked-banks-spot-rogue-ai-agents-self-rebuilding-macos-ransomware": {
       "title": "In Other News: Tor Exit Relays Hijacked, Banks Spot Rogue AI Agents, Self-Rebuilding macOS Ransomware",
@@ -352,14 +136,6 @@
       "published": "2026-10-23T06:39:29+00:00",
       "description": "After a three-month lull, Prince of Persia hid a Tornado C&C server on US shared hosting, its first US-based server since 2016. The post Iran’s Prince of Persia APT Hosts C&C in US for First Time Since 2016 appeared first on SecurityWeek ."
     },
-    "url:https://www.securityweek.com/hacker-conversations-corey-thuen-and-the-evil-bit": {
-      "title": "Hacker Conversations: Corey Thuen and the Evil Bit",
-      "url": "https://www.securityweek.com/hacker-conversations-corey-thuen-and-the-evil-bit/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-22T14:31:34+00:00",
-      "description": "Corey Thuen hires hackers for what he calls ‘the evil bit’ — an adversarial streak he believes is either there or it isn’t. The post Hacker Conversations: Corey Thuen and the Evil Bit appeared first on SecurityWeek ."
-    },
     "url:https://arstechnica.com/security/2026/10/disgraced-emudhra-drops-out-of-tls-business-following-certificate-debacle": {
       "title": "Disgraced eMudhra drops out of TLS business after using cert private key of 4",
       "url": "https://arstechnica.com/security/2026/10/disgraced-emudhra-drops-out-of-tls-business-following-certificate-debacle/",
@@ -367,22 +143,6 @@
       "category": "News",
       "published": "2026-10-22T20:17:52+00:00",
       "description": "Flubbed key signing \"ceremony\" allowed minting of web credentials for any site."
-    },
-    "url:https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability": {
-      "title": "Hackers got a four-day head start on epic PHP2Shell vulnerability",
-      "url": "https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-22T15:25:02+00:00",
-      "description": "Hackers were already probing the bug before defenders were told it existed."
-    },
-    "url:https://arstechnica.com/information-technology/2026/10/300-tor-exit-nodes-hijacked-to-intercept-ssh-traffic-and-retrieve-plaintext-email": {
-      "title": "333 Tor exit nodes hijacked to intercept SSH traffic and retrieve plaintext email",
-      "url": "https://arstechnica.com/information-technology/2026/10/300-tor-exit-nodes-hijacked-to-intercept-ssh-traffic-and-retrieve-plaintext-email/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-22T11:30:33+00:00",
-      "description": "For 3 days this month, 333 exit nodes were hacked in hopes of stealing sensitive data."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -17560,14 +17320,6 @@
       "published": "2026-10-23T16:36:26+00:00",
       "description": "On 20 October 2026, the PHP project announced an upcoming security release addressing two critical vulnerabilities in PHP. Public reports indicated that these vulnerabilities could lead to remote code execution (RCE). The PHP team released the fixes today, 21 October 2026 at 13:30 UTC, in PHP versions 8.5.12, 8.4.27, 8.3.36 and 8.2.35. Both vulnerabilities can allow unauthenticated remote code execution. Technical details are now being discussed publicly, and initial proofs of concept (PoCs) have begun to circulate. This raises the likelihood that attackers are already exploiting the vulnerabilities. [New] On 23 October, PHP disclosed a new RCE vulnerability. However, it affects only web app"
     },
-    "url:https://cert.europa.eu/publications/security-advisories/2026-019": {
-      "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-019/",
-      "source": "CERT-EU Security Advisories",
-      "category": "Security",
-      "published": "2026-10-22T11:14:22+00:00",
-      "description": "On 21 October 2026, GitLab published a security advisory addressing several vulnerabilities among which a critical flaw that could allow an unauthenticated user to execute arbitrary code on a GitLab server. CERT-EU recommends organisations to update affected assets as soon as possible, prioritising internet facing assets, and to run an assessment to identify compromised assets."
-    },
     "url:https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack": {
       "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
       "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
@@ -21055,6 +20807,126 @@
       "category": "Cloud",
       "published": "2026-12-21T08:55:56.662119+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords": {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-21T16:01:21+00:00",
+      "description": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information": {
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-21T15:26:55+00:00",
+      "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection": {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-21T15:01:11+00:00",
+      "description": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts": {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-21T12:56:24+00:00",
+      "description": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach": {
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-21T11:38:02+00:00",
+      "description": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]"
+    },
+    "url:https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration": {
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T16:59:49+00:00",
+      "description": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed": {
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T14:00:00+00:00",
+      "description": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people": {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T13:45:35+00:00",
+      "description": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server": {
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T13:10:55+00:00",
+      "description": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities": {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T11:17:50+00:00",
+      "description": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million": {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T10:40:10+00:00",
+      "description": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people": {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T09:50:31+00:00",
+      "description": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek ."
+    },
+    "page:1be989504c5cf1fd98802d0d": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-21T18:58:20.025205+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:fb79226579690e4b721ab3c6": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-21T18:58:20.025205+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:c4895068aa4bcae32d4a1125": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-21T18:58:20.025205+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21062,9 +20934,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "fd50b80e7b554498540d44211917314081d18b743fff29557f53332f26c045dd",
-    "https://azure.status.microsoft/en-us/status": "212b15756e012be0a20d56046b287831011b062c73e8b720ec439fff7a1c2ead",
-    "https://status.cloud.google.com/": "bb50e8d88aa50c17e9bc61cf52747909c82006c1cd803cc90429a65b7ad46999",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "cb327d8fe421ec29886a8805f45fc15a7ea2df6f5a6940d134d2612792f748b5",
+    "https://azure.status.microsoft/en-us/status": "bc7002ef79cc7b4b93b4277a6cffd1062bfba2ffb3f0d9ab16ec1293629aeb15",
+    "https://status.cloud.google.com/": "7d4470a99d4d8b27974e2a34f3f3b1cf4bfc099404baaafe53c0dbb1496ef6f9",
     "https://cloud.google.com/support/bulletins": "96b0a320218ee6d7477654620733362f549493a8221f4605cf11e935ca9a6e28",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",

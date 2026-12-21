@@ -5,8 +5,128 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:55:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:58:20 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 21 Dec 2026 18:58:20 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 21 Dec 2026 18:58:20 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 21 Dec 2026 18:58:20 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</title>
+      <link>https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/</guid>
+      <description>[News] SecurityWeek: Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 16:59:49 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>LastPass warns of new phishing attacks targeting master passwords</title>
+      <link>https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</guid>
+      <description>[News] BleepingComputer: LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]</description>
+      <pubDate>Mon, 21 Dec 2026 16:01:21 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Coinbase data breach exposes customer KYC verification information</title>
+      <link>https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</guid>
+      <description>[News] BleepingComputer: Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]</description>
+      <pubDate>Mon, 21 Dec 2026 15:26:55 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Why Infostealer-Stolen Passwords Outlive the Infection</title>
+      <link>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</guid>
+      <description>[News] BleepingComputer: Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]</description>
+      <pubDate>Mon, 21 Dec 2026 15:01:11 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>2026: The Year Cybersecurity Changed Speed</title>
+      <link>https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</guid>
+      <description>[News] SecurityWeek: AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Quest Diagnostics Data Breach Impacts 2.45 Million People</title>
+      <link>https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/</guid>
+      <description>[News] SecurityWeek: Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 13:45:35 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Max-Severity Vulnerabilities Patched in Apache Traffic Server</title>
+      <link>https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/</guid>
+      <description>[News] SecurityWeek: Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 13:10:55 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Nestlé data breach exposed information of 1 million accounts</title>
+      <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</guid>
+      <description>[News] BleepingComputer: Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]</description>
+      <pubDate>Mon, 21 Dec 2026 12:56:24 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>European railway operator Eurostar discloses data breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</guid>
+      <description>[News] BleepingComputer: Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]</description>
+      <pubDate>Mon, 21 Dec 2026 11:38:02 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
+      <link>https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</guid>
+      <description>[News] SecurityWeek: OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 11:17:50 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>British Tax Agency Data Breach Impacts 8.5 Million</title>
+      <link>https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/</guid>
+      <description>[News] SecurityWeek: HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 10:40:10 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Guitar Center Data Breach Hits Nearly 4.4 Million People</title>
+      <link>https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</guid>
+      <description>[News] SecurityWeek: Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 09:50:31 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2297,126 +2417,6 @@ The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH be
       <title>Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988</link>
       <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147919: Improper input validation in Save to Drive in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys &amp; Security Keys) in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147921: Use after free in Autofill in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147994: Incorrect authorization in Modularization in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147995: Use after free in PDFium in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147922: Use of uninitialized variable in ANGLE in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147856: Uninitialized resource in GPU in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856</guid>
       <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
