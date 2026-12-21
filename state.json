@@ -7272,14 +7272,6 @@
       "published": "2026-10-23T20:30:56+00:00",
       "description": "Date: October 23, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 23, 2026\nInitial release\n\n\n1.1\nOctober 26, 2026\nAdded CloudVision Portal to platforms not affected and added CSAF file to advisory.\n\n\n\n \nDescription\nArista Networks is providing this security advisory in response to the following PHP vulnerabilities.\nThese vulnerabilities were discovered by external security researchers and disclosed on the PHP official website. Arista is not aware of any malicious exploita ..."
     },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24838-security-advisory-0199": {
-      "title": "Security Advisory 0199",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24838-security-advisory-0199",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-21T23:12:55+00:00",
-      "description": "Date: October 22, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 22, 2026\nInitial release\n\n\n\n \nThe CVE-ID tracking this issue: CVE-2026-114625 CVSSv3.1 Base Score: 9.9 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H) CVSSv4.0 Base Score: 9.4 (CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H) Common Weakness Enumeration: CWE-89 Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') This vulnerability is being tracked by BUG2043622\nDescrip ..."
-    },
     "url:https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets": {
       "title": "Binance warns of iOS flaw that could leak crypto wallet secrets",
       "url": "https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets/",
@@ -20999,6 +20991,30 @@
       "category": "Cloud",
       "published": "2026-12-20T22:24:43.610404+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:756ddf4369d671ae59555f7f": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-21T02:06:36.228099+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:9830d92258da84d858a6fa9c": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-21T02:06:36.228099+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:7b518b96acd8d00b15c05d7f": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-21T02:06:36.228099+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21006,9 +21022,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "4b11c3e4752de36cebcde02bc259f306f43180a3e9e9a4c8bbfb405cbeeb2fb6",
-    "https://azure.status.microsoft/en-us/status": "c71cd7151ea89c25e083bba3c1788aa48d716166b9609feaf83f1ae993269b0e",
-    "https://status.cloud.google.com/": "7189cabfbcb3dd29eda5c476b73727128a89223460393ed158bb9b9d036ba2d3",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "e3acd4a468a52a433174b224adaf4bcb2f28004d5994dda02663d94b2652d2c1",
+    "https://azure.status.microsoft/en-us/status": "6362d5e2774dc9023c0e3ac67b5aa9c73c03e2d84b1515bb2d2b100c69c2ad72",
+    "https://status.cloud.google.com/": "4ccc2b0ebe3ee330afb737f109113c60f33cfa012e494c39f12da2291a51c20a",
     "https://cloud.google.com/support/bulletins": "96b0a320218ee6d7477654620733362f549493a8221f4605cf11e935ca9a6e28",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
