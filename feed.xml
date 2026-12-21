@@ -5,8 +5,56 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:06:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:55:56 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 21 Dec 2026 08:55:56 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 21 Dec 2026 08:55:56 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Mon, 21 Dec 2026 08:55:56 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
+      <link>https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</guid>
+      <description>[News] SecurityWeek: Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 08:37:18 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Konami Data Breach May Affect 2.2 Million Records</title>
+      <link>https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/</guid>
+      <description>[News] SecurityWeek: Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .</description>
+      <pubDate>Mon, 21 Dec 2026 08:26:35 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</guid>
+      <description>[News] BleepingComputer: A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]</description>
+      <pubDate>Mon, 21 Dec 2026 03:53:54 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2369,54 +2417,6 @@ The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH be
       <title>Chromium CVE-2026-147856: Uninitialized resource in GPU in Google Chrome</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856</link>
       <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-148063: Observable discrepancy in Animation in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147997: Improper state validation in WebRTC in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147923: Missing authorization in Passwords in Google Chrome on on Mac</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147923</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147923</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147857: Use after free in WebMCP in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147857</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147857</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-147858: Incorrect provision of specified functionality in WebRTC in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147858</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147858</guid>
-      <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Chromium CVE-2026-148065: Use after free in PictureInPicture in Google Chrome</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148065</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148065</guid>
       <description>[Cloud] Microsoft Security Response Center: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>

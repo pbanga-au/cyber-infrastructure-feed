@@ -280,14 +280,6 @@
       "published": "2026-10-22T11:41:48+00:00",
       "description": "GitLab has released security patches for a maximum-severity Regular Expression Compiler flaw that can let remote attackers run arbitrary code on vulnerable servers. [...]"
     },
-    "url:https://www.bleepingcomputer.com/news/security/authorities-disrupt-nearly-11-000-cybercrime-networks-in-africa": {
-      "title": "Authorities disrupt nearly 11,000 cybercrime networks in Africa",
-      "url": "https://www.bleepingcomputer.com/news/security/authorities-disrupt-nearly-11-000-cybercrime-networks-in-africa/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-22T08:27:11+00:00",
-      "description": "Law enforcement agencies have disrupted nearly 11,000 cybercriminal networks and arrested more than 1,400 people in Operation Serengeti III, which targeted business email compromise, ransomware, and online scams. [...]"
-    },
     "url:https://www.securityweek.com/in-other-news-tor-exit-relays-hijacked-banks-spot-rogue-ai-agents-self-rebuilding-macos-ransomware": {
       "title": "In Other News: Tor Exit Relays Hijacked, Banks Spot Rogue AI Agents, Self-Rebuilding macOS Ransomware",
       "url": "https://www.securityweek.com/in-other-news-tor-exit-relays-hijacked-banks-spot-rogue-ai-agents-self-rebuilding-macos-ransomware/",
@@ -21015,6 +21007,54 @@
       "category": "Cloud",
       "published": "2026-12-21T02:06:36.228099+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts": {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-21T03:53:54+00:00",
+      "description": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]"
+    },
+    "url:https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations": {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T08:37:18+00:00",
+      "description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records": {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-21T08:26:35+00:00",
+      "description": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek ."
+    },
+    "page:c4b1ed133e0a6e9f7cf0aa56": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-21T08:55:56.662119+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:22607d5c6aeda2c2b942531d": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-21T08:55:56.662119+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:58427cf5022887b0160381cc": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-21T08:55:56.662119+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21022,9 +21062,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "e3acd4a468a52a433174b224adaf4bcb2f28004d5994dda02663d94b2652d2c1",
-    "https://azure.status.microsoft/en-us/status": "6362d5e2774dc9023c0e3ac67b5aa9c73c03e2d84b1515bb2d2b100c69c2ad72",
-    "https://status.cloud.google.com/": "4ccc2b0ebe3ee330afb737f109113c60f33cfa012e494c39f12da2291a51c20a",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "fd50b80e7b554498540d44211917314081d18b743fff29557f53332f26c045dd",
+    "https://azure.status.microsoft/en-us/status": "212b15756e012be0a20d56046b287831011b062c73e8b720ec439fff7a1c2ead",
+    "https://status.cloud.google.com/": "bb50e8d88aa50c17e9bc61cf52747909c82006c1cd803cc90429a65b7ad46999",
     "https://cloud.google.com/support/bulletins": "96b0a320218ee6d7477654620733362f549493a8221f4605cf11e935ca9a6e28",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
