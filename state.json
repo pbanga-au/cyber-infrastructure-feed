@@ -16,22 +16,6 @@
       "published": "2026-10-24T22:40:28.588785+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-january": {
-      "title": "Microsoft: Windows Server 2016 reaches end of support in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-january/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-23T17:05:07+00:00",
-      "description": "Microsoft says Windows Server 2016 will stop receiving security updates after it reaches the end of support in January 2027. [...]"
-    },
-    "url:https://arstechnica.com/tech-policy/2026/10/knicks-sent-employees-fake-offer-of-championship-rings-in-phishing-test-report": {
-      "title": "Knicks sent employees fake offer of championship rings in phishing test: Report",
-      "url": "https://arstechnica.com/tech-policy/2026/10/knicks-sent-employees-fake-offer-of-championship-rings-in-phishing-test-report/",
-      "source": "Ars Technica Security",
-      "category": "News",
-      "published": "2026-10-23T16:51:59+00:00",
-      "description": "Corporate phishing tests are common, but this one was especially cruel."
-    },
     "page:40e5958daa05ca3deb8eb631": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -39,30 +23,6 @@
       "category": "Cloud",
       "published": "2026-10-26T15:14:44.787416+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:a66e51d37096716ff6d80397": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T17:42:51.739619+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "cve:CVE-2026-115812,CVE-2026-115813": {
-      "title": "CVE-2026-115812 and CVE-2026-115813: Issue in Amazon Web Services Multi Model Server",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-148-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-23T17:45:37+00:00",
-      "description": "Bulletin ID: 2026-148-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/23/2026 10:30 AM PDT Description: Amazon Web Services Multi Model Server (MMS) is an open source tool for serving machine learning models for inference. It was published by AWS on GitHub, PyPI, and Docker Hub, and reached end of life; its source repository has been archived and read-only since November 20, 2025. CVE-2026-115812: An issue in model archive extraction could allow a crafted model archive to write files outside the intended directory, potentially resulting in code execution with the privileges of the MMS process. CVE-2026-115813: An issue in the model download path could allow t"
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-to-get-ai-powered-context-aware-phishing-detection": {
-      "title": "Microsoft Teams to get AI-powered, context-aware phishing detection",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-to-get-ai-powered-context-aware-phishing-detection/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-23T18:54:41+00:00",
-      "description": "Microsoft has announced plans to add AI-powered phishing detection to Teams messages starting in early November 2026. [...]"
     },
     "page:94a7e70431281f81c7b376d4": {
       "title": "Azure Service Health — official page changed (review required)",
@@ -72,36 +32,12 @@
       "published": "2026-10-26T18:59:12.724417+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:f56a7cab77a62eea6ef2839e": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T18:52:40.005837+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "cve:CVE-2026-115845": {
-      "title": "CVE-2026-115845 - Incomplete validation in the run_script Python sandbox in AWS MCP Server",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-149-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-23T19:09:22+00:00",
-      "description": "Bulletin ID: 2026-149-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/23/2026 12:00 PM PDT Description: AWS MCP Server is a managed server that gives AI agents access to AWS through the Model Context Protocol (MCP), including a run_script tool that runs Python scripts in a sandboxed environment. We identified CVE-2026-115845, an issue in the Python code validator of the run_script tool in AWS MCP Server. An incomplete list of disallowed inputs might allow an authenticated remote user to execute arbitrary code within their own isolated session environment via a crafted script. Impacted versions: N/A (managed service, exclusively hosted) Please refer to the art"
-    },
     "page:83e378f6e01a0f2b9a3eeda4": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-27T06:57:02.433334+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:3ae3d4c65ac65ad9f87a1956": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T19:43:27.782175+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:9e04312ca3ed24decd6eacf3": {
@@ -112,44 +48,12 @@
       "published": "2026-10-26T08:00:44.815586+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:89914dc563cdbe5247dcb8c3": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T20:45:57.985534+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/security/abandoned-popcorn-time-app-exposed-millions-of-device-to-rce-attacks": {
-      "title": "Abandoned Popcorn Time app exposed millions of devices to RCE attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/abandoned-popcorn-time-app-exposed-millions-of-device-to-rce-attacks/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-23T20:55:05+00:00",
-      "description": "Researchers remotely disabled a vulnerable updater in the abandoned Time4Popcorn app, a fork of the Popcorn Time BitTorrent client, closing a security flaw that could have allowed attackers to execute malicious code with elevated privileges on millions of computers. [...]"
-    },
     "page:c73804e3a661cb19cff07b60": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-27T01:52:18.829642+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:708febc9c5a3f90efa3d80a8": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T21:43:33.344733+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:df6c63a04a7f348aed838084": {
-      "title": "Google Cloud Security Bulletins — official page changed (review required)",
-      "url": "https://cloud.google.com/support/bulletins",
-      "source": "Google Cloud Security Bulletins",
-      "category": "Cloud",
-      "published": "2026-10-23T21:43:33.344733+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:c7d8ba9ae739f197cdd614b4": {
@@ -6815,14 +6719,6 @@
       "category": "Network",
       "published": "2026-10-24T02:50:35+00:00",
       "description": "Date: October 23, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 23, 2026\nInitial release\n\n\n1.1\nOctober 26, 2026\nUpdated some mitigation details and added more Streaming Telemetry Agent fixed versions\n\n\n1.2\nOctober 29, 2026\nFurther clarifications and additional release versions provided\n\n\n1.3\nNovember 4, 2026\nFurther clarifications and additional release versions provided\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-111943 CVSSv3.1 Base Score: Not yet available (se ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24846-security-advisory-0200": {
-      "title": "Security Advisory 0200",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24846-security-advisory-0200",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-23T20:30:56+00:00",
-      "description": "Date: October 23, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 23, 2026\nInitial release\n\n\n1.1\nOctober 26, 2026\nAdded CloudVision Portal to platforms not affected and added CSAF file to advisory.\n\n\n\n \nDescription\nArista Networks is providing this security advisory in response to the following PHP vulnerabilities.\nThese vulnerabilities were discovered by external security researchers and disclosed on the PHP official website. Arista is not aware of any malicious exploita ..."
     },
     "url:https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets": {
       "title": "Binance warns of iOS flaw that could leak crypto wallet secrets",
@@ -20765,7 +20661,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-12-22T08:55:18.309885+00:00",
+      "published": "2026-12-22T21:58:23.280037+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:fa79a73c745b6991f3c5bca5": {
@@ -21247,6 +21143,70 @@
       "category": "Cloud",
       "published": "2026-12-22T16:48:02.834567+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Security",
+      "published": "2026-12-22T12:00:00+00:00",
+      "description": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to priorit"
+    },
+    "cve:CVE-2026-158040": {
+      "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
+      "source": "AWS Security",
+      "category": "Cloud",
+      "published": "2026-12-22T20:08:42+00:00",
+      "description": "Bulletin ID: 2026-238-AWS Publication Date: 12/22/2026 12:00 PM PST Description: Deep Java Library (DJL) is an open-source Java framework from AWS for loading and running machine learning models. We identified CVE-2026-158040, an issue in the model loading component of Deep Java Library (DJL) versions 0.7.0 through 0.38.0. When DJL loads a model package that bundles precompiled Java classes or JAR files, it loads and initializes those classes, which might allow an actor who can supply a model package to execute arbitrary code in the process that loads the model. Impacted versions: >= 0.7.0 AND < 0.39.0 Refer to the article for the most up-to-date and complete information."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data": {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-22T21:25:12+00:00",
+      "description": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+    },
+    "url:https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform": {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-22T18:50:58+00:00",
+      "description": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+    },
+    "cve:CVE-2026-96321": {
+      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-22T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "cve:CVE-2026-105537": {
+      "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+      "source": "Microsoft Security Response Center",
+      "category": "Cloud",
+      "published": "2026-12-22T16:00:00+00:00",
+      "description": "Updated an acknowledgement. This is an informational change only."
+    },
+    "page:eddf4a696246958be06cc0d6": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-22T21:58:23.280037+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:95dac4ded3368dca17d3540c": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-22T21:58:23.280037+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21254,9 +21214,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "54469fc7902b699055edea8ea0dd60ab3324a5c8c0be9e70c70983a0155b998c",
-    "https://azure.status.microsoft/en-us/status": "1fbeed80e295e11c6c13be41847d0b792e3f065e4ba5e477f882c0160f17b826",
-    "https://status.cloud.google.com/": "2bb07dd2a7ddae3d48e73dbc81ec75cd3942888246786a764dcab2389e7babfc",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "8fbb7b33b87f40464fff82e8ac341722fa480067e580a8983db9bbd99622d2c7",
+    "https://azure.status.microsoft/en-us/status": "c3886dfc91d5cf0116b58bb8c3ad2faa57885f221d81dae1a41e8e8edcdb9f0c",
+    "https://status.cloud.google.com/": "276b0b51ee7358a307ed8d54b00315ad4fd4d9efa63afdad26aaf3131c647569",
     "https://cloud.google.com/support/bulletins": "6d9e866f3a4877e87674d525084947e68d79a1e83eed8160d58d3c7024f0134f",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
