@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:26:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:55:18 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 22 Dec 2026 08:55:18 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 22 Dec 2026 08:55:18 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Tue, 22 Dec 2026 08:55:18 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</title>
+      <link>https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</guid>
+      <description>[News] SecurityWeek: OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .</description>
+      <pubDate>Tue, 22 Dec 2026 07:06:58 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2388,38 +2420,6 @@ The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH be
       <description>[Cloud] AWS Security: Bulletin ID: 2026-218-AWS Publication Date: 12/15/2026 11:30 AM PST Description: We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.</description>
       <pubDate>Tue, 15 Dec 2026 21:25:13 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-217-AWS Publication Date: 12/15/2026 11:00 AM PST Description: We identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An authenticated user could update attributes on their own user profile that the deployment used to determine administrator status, and obtain administrator access to the deployment. We identified CVE-2026-152803, an issue in the API authorizer of Media Resource Manager versions before 1.0.4. The authorizer did not verify the signature of Cognito identity tokens, which might allow a remote unauthenticated actor to obtain administrator access to the deployment and its managed workstation</description>
-      <pubDate>Tue, 15 Dec 2026 21:24:53 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Hackers breach Redsys payment gateway, 500,000 credit cards exposed</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</guid>
-      <description>[News] BleepingComputer: Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]</description>
-      <pubDate>Tue, 15 Dec 2026 20:53:52 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
-      <description>[News] BleepingComputer: Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]</description>
-      <pubDate>Tue, 15 Dec 2026 20:00:03 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
-      <link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</guid>
-      <description>[News] SecurityWeek: Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .</description>
-      <pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>

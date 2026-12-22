@@ -1,13 +1,5 @@
 {
   "items": {
-    "cve:CVE-2026-109618,CVE-2026-109619": {
-      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-23T03:45:00+00:00",
-      "description": ""
-    },
     "url:https://www.bleepingcomputer.com/news/security/you-gave-your-ai-agent-access-but-who-is-giving-it-orders": {
       "title": "You gave your AI agent access, but who is giving it orders?",
       "url": "https://www.bleepingcomputer.com/news/security/you-gave-your-ai-agent-access-but-who-is-giving-it-orders/",
@@ -55,46 +47,6 @@
       "category": "News",
       "published": "2026-10-23T09:58:34+00:00",
       "description": "The critical-severity SQL injection flaw allows attackers to access privileged internal functionality and gain operator privileges. The post Attackers Exploit Third Arista VCO Zero-Day in Four Months appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/11-million-impacted-by-capcom-data-breach": {
-      "title": "11 Million Impacted by Capcom Data Breach",
-      "url": "https://www.securityweek.com/11-million-impacted-by-capcom-data-breach/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-23T08:34:14+00:00",
-      "description": "The hackers stole 11 million email addresses from CAPCOM ID and changed the login passwords for 196 accounts. The post 11 Million Impacted by Capcom Data Breach appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/quest-diagnostics-reports-cyber-breach-affecting-certain-patient-records": {
-      "title": "Quest Diagnostics Data Breach Exposed ‘Certain Patient Records’",
-      "url": "https://www.securityweek.com/quest-diagnostics-reports-cyber-breach-affecting-certain-patient-records/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-23T08:25:06+00:00",
-      "description": "In a regulatory filing, Quest Diagnostics reported unauthorized access to its Quanum Lab Services Manager, a platform where certain clients can place test orders. The post Quest Diagnostics Data Breach Exposed ‘Certain Patient Records’ appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/litellm-compromised-in-fresh-supply-chain-attack": {
-      "title": "LiteLLM Compromised in Fresh Supply Chain Attack",
-      "url": "https://www.securityweek.com/litellm-compromised-in-fresh-supply-chain-attack/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-23T08:10:46+00:00",
-      "description": "Hackers used compromised GitHub CLI OAuth tokens to push and approve malicious packages on PyPI and Docker. The post LiteLLM Compromised in Fresh Supply Chain Attack appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/atlassian-patches-75-third-party-flaws-in-data-center-and-server-products": {
-      "title": "Atlassian Patches 75 Flaws in Data Center and Server Products",
-      "url": "https://www.securityweek.com/atlassian-patches-75-third-party-flaws-in-data-center-and-server-products/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-23T07:54:47+00:00",
-      "description": "Atlassian’s October bulletin lists 176 vulnerability entries, including 14 critical-severity issues, all in third-party components. The post Atlassian Patches 75 Flaws in Data Center and Server Products appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/irans-prince-of-persia-apt-hosts-cc-in-us-for-first-time-since-2016": {
-      "title": "Iran’s Prince of Persia APT Hosts C&C in US for First Time Since 2016",
-      "url": "https://www.securityweek.com/irans-prince-of-persia-apt-hosts-cc-in-us-for-first-time-since-2016/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-23T06:39:29+00:00",
-      "description": "After a three-month lull, Prince of Persia hid a Tornado C&C server on US shared hosting, its first US-based server since 2016. The post Iran’s Prince of Persia APT Hosts C&C in US for First Time Since 2016 appeared first on SecurityWeek ."
     },
     "url:https://github.com/openssl/openssl/releases/tag/openssl-4.1.0": {
       "title": "OpenSSL 4.1.0",
@@ -20903,6 +20855,38 @@
       "category": "Cloud",
       "published": "2026-12-22T01:26:18.782888+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack": {
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-22T07:06:58+00:00",
+      "description": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek ."
+    },
+    "page:03c544379a00ee8451b2a89b": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-22T08:55:18.309885+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:5436d7fad64c2f215222294e": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-22T08:55:18.309885+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:fa79a73c745b6991f3c5bca5": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-22T08:55:18.309885+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20910,9 +20894,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "272d53255ae3ad589adfcbc6714e4afbe3f45fd495bb40c77f30215bf0ae972f",
-    "https://azure.status.microsoft/en-us/status": "bd63c6078b948d03a481c7fd11300c00922ca401342c6455109c21594b637826",
-    "https://status.cloud.google.com/": "b5fbabe91f57fac09318ab863257f902f8950b3546f037a64d6cc223d4d948a1",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "17b892779aaa157cc0f9e4bcdca23b53a708e554db6888bc4f11660bffd5c1dc",
+    "https://azure.status.microsoft/en-us/status": "c3886dfc91d5cf0116b58bb8c3ad2faa57885f221d81dae1a41e8e8edcdb9f0c",
+    "https://status.cloud.google.com/": "f4540a552a97ef1a70221f6298c2e07c1b89080626a1003264e034dbddd0ba89",
     "https://cloud.google.com/support/bulletins": "6d9e866f3a4877e87674d525084947e68d79a1e83eed8160d58d3c7024f0134f",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
