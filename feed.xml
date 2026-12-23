@@ -5,8 +5,64 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:22:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:01:34 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 10:01:34 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 10:01:34 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 10:01:34 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day</title>
+      <link>https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</guid>
+      <description>[News] SecurityWeek: The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 23 Dec 2026 09:22:29 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Voya Financial Discloses Data Breach Impacting Thousands</title>
+      <link>https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</guid>
+      <description>[News] SecurityWeek: Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 23 Dec 2026 09:15:10 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Man pleads guilty to laundering crypto stolen in $190 million heist</title>
+      <link>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</guid>
+      <description>[News] BleepingComputer: A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]</description>
+      <pubDate>Wed, 23 Dec 2026 08:30:49 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</title>
+      <link>https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</guid>
+      <description>[News] SecurityWeek: The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Wed, 23 Dec 2026 06:47:22 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2350,62 +2406,6 @@
       <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-147761 The Tozed ZLT X300 5G CPE router conta</description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <category>Security</category>
-    </item>
-    <item>
-      <title>Tycon Systems TPDIN-SC48-20</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infras</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Netis Systems MW5360</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains a hidden, undocumented function in its web management interface, whi</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>LPD-MAX LPD-503</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</link>
-      <guid isPermaLink="false">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</guid>
-      <description>[Security] CISA Advisories: View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through unprotected web-based interfaces. Read More 1</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
-      <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</guid>
-      <description>[News] SecurityWeek: Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>2026-029: Critical Vulnerability in Keycloak</title>
-      <link>https://cert.europa.eu/publications/security-advisories/2026-029/</link>
-      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-029/</guid>
-      <description>[Security] CERT-EU Security Advisories: On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.</description>
-      <pubDate>Thu, 17 Dec 2026 11:31:50 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>2026-028: Critical Vulnerability in Cisco ASA and FTD</title>
-      <link>https://cert.europa.eu/publications/security-advisories/2026-028/</link>
-      <guid isPermaLink="false">https://cert.europa.eu/publications/security-advisories/2026-028/</guid>
-      <description>[Security] CERT-EU Security Advisories: On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026. In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. CERT-EU strongly recommends upgrading affected devices that expose the VPN web server to a </description>
-      <pubDate>Thu, 17 Dec 2026 11:31:02 +0000</pubDate>
-      <category>Security</category>
-    </item>
-    <item>
-      <title>Microsoft: Windows IIS2Bleed flaw now exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</guid>
-      <description>[News] BleepingComputer: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 11:19:46 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>

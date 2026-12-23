@@ -88,28 +88,12 @@
       "published": "2026-10-25T18:46:07.201420+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:7dc43c0083c72a6262d04297": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T02:43:27.808600+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:fdd6eeb93bc3096a18a7b04c": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-24T20:39:37.816757+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:7c154fe2d45d462e37778f5e": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T03:44:41.092456+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:1a07357cf8f5da41e9995bbc": {
@@ -120,14 +104,6 @@
       "published": "2026-10-25T22:39:17.564926+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:23568f70b8b92412d8c45c31": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T04:43:14.952254+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:62a06f4fb901982c7cbefb8f": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -136,68 +112,12 @@
       "published": "2026-10-25T13:42:09.822384+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:e3c164abbcae5625fadae29d": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T05:43:54.739348+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:6bc67902071ed2aa9719a914": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-24T18:44:53.762601+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:181b0ef058cf2e1567466e36": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T06:53:27.943293+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:f7164a2c80d0aaf97d284190": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T07:44:28.621187+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:aaf303f94c6c93a04a6979d3": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T07:44:28.621187+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:775675d95f006dd0f75d308d": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T08:44:45.588060+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:e17781666332a94bb6e9a633": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T09:43:28.941717+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:26bc94c63956cd9df231b902": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T09:43:28.941717+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:e0ef8b1e45a8ef038cc1d71c": {
@@ -6671,14 +6591,6 @@
       "category": "Network",
       "published": "2026-10-30T20:28:07+00:00",
       "description": "Date: November 2, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nNovember 2, 2026\nInitial release\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-111497 CVSSv3.1 Base Score: 9.8 (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H) CVSSv4.0 Base Score: 9.2 (CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N) Common Weakness Enumeration: CWE-252 Unchecked Return Value , CWE-787 Out-of-bounds write This vulnerability is being tracked by BUG 2053049 (VeloCloud Orchestrator)\nDescription\nTh ..."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/security-advisory/24847-security-advisory-0201": {
-      "title": "Security Advisory 0201",
-      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24847-security-advisory-0201",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-24T02:50:35+00:00",
-      "description": "Date: October 23, 2026\n \n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 23, 2026\nInitial release\n\n\n1.1\nOctober 26, 2026\nUpdated some mitigation details and added more Streaming Telemetry Agent fixed versions\n\n\n1.2\nOctober 29, 2026\nFurther clarifications and additional release versions provided\n\n\n1.3\nNovember 4, 2026\nFurther clarifications and additional release versions provided\n\n\n\nThe CVE-ID tracking this issue: CVE-2026-111943 CVSSv3.1 Base Score: Not yet available (se ..."
     },
     "url:https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets": {
       "title": "Binance warns of iOS flaw that could leak crypto wallet secrets",
@@ -21199,6 +21111,62 @@
       "category": "Cloud",
       "published": "2026-12-23T02:22:11.168613+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist": {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-23T08:30:49+00:00",
+      "description": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
+    },
+    "url:https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day": {
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-23T09:22:29+00:00",
+      "description": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands": {
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-23T09:15:10+00:00",
+      "description": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek ."
+    },
+    "url:https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks": {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-23T06:47:22+00:00",
+      "description": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek ."
+    },
+    "page:317fa05a561b092efd607dd4": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-23T10:01:34.828900+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:789fe4bac9a94c9cfc3634c8": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-23T10:01:34.828900+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:ebc2dbe5de165f92c7187478": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-23T10:01:34.828900+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21206,9 +21174,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "9ce67c97033f6a31afa68aace541db9f84b0e7ff3d0dcdc76259bdad6d38665d",
-    "https://azure.status.microsoft/en-us/status": "cd9b94f261f06fd3269319b31c52113a4e8b93b344223dc6d7378e94bc0b235c",
-    "https://status.cloud.google.com/": "7417342ec95f9a76f69029db8618abb9ab17464eedfb3c340b9edff6ac8cefba",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "e9caf05706ab6599e752933f4de39b69ea895c8c00408a91a755241bbcfdfd68",
+    "https://azure.status.microsoft/en-us/status": "00d474886c4385647202f714af90b1739c403a7012c66618881394686a533233",
+    "https://status.cloud.google.com/": "5e47346690b2e8c9317682b04a815803a0b2cd2da63eae9f9c527f1d2a4f2acd",
     "https://cloud.google.com/support/bulletins": "6d9e866f3a4877e87674d525084947e68d79a1e83eed8160d58d3c7024f0134f",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
