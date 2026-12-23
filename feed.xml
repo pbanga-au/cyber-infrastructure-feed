@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:58:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:22:11 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 02:22:11 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 02:22:11 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 02:22:11 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Insurance giant Sompo warns of breach exposing 27.6 million records</title>
+      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</guid>
+      <description>[News] BleepingComputer: Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</description>
+      <pubDate>Tue, 22 Dec 2026 22:32:06 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -2374,52 +2406,6 @@
       <description>[News] BleepingComputer: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]</description>
       <pubDate>Thu, 17 Dec 2026 11:19:46 +0000</pubDate>
       <category>News</category>
-    </item>
-    <item>
-      <title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
-      <link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</guid>
-      <description>[News] SecurityWeek: Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title>
-      <link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</guid>
-      <description>[News] SecurityWeek: CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>New GhostBroker Android malware uses 133 exploits to root devices</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</guid>
-      <description>[News] BleepingComputer: A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Security Advisory 0241</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory/25289-security-advisory-0241</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory/25289-security-advisory-0241</guid>
-      <description>[Network] Arista Security: Revision
-Date
-Changes
-
-
-1.0
-December 17, 2026
-Initial release
-
-
-
-Description
-These vulnerabilities were discovered in Open Source Software by external security researchers and disclosed in the OpenSSH 10.6 release announcement. Arista is not aware of any malicious exploitation of these vulnerabilities in customer networks.
-CVE-2026-106552
-The Secure Shell (SSH) File Transfer Protocol (SFTP) client (sftp) in OpenSSH before 10.6 does not properly constrain the destination pat ...</description>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
-      <category>Network</category>
     </item>
   </channel>
 </rss>

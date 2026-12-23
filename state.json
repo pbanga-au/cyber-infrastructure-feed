@@ -64,36 +64,12 @@
       "published": "2026-10-26T13:01:50.454396+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:c7e6a1166f701b96e881b027": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T22:42:19.552291+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:a3478bad0a63d89ad7d66c52": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-24T11:43:22.258040+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:6a27ad0bae7e4e94c708fa51": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-23T23:40:50.300242+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:6b10e99e02a7600d627ee1c1": {
-      "title": "Google Cloud Security Bulletins — official page changed (review required)",
-      "url": "https://cloud.google.com/support/bulletins",
-      "source": "Google Cloud Security Bulletins",
-      "category": "Cloud",
-      "published": "2026-10-23T23:40:50.300242+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:0e6159617e584741c0dfe9be": {
@@ -104,28 +80,12 @@
       "published": "2026-10-26T20:47:14.643147+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:df573c848371e380c74bc0a2": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T01:01:35.048219+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:1721d5d03e12b3fa286ad974": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-25T18:46:07.201420+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:231f9ed1c6dc51ed4c4db332": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T01:49:53.894762+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:7dc43c0083c72a6262d04297": {
@@ -21207,6 +21167,38 @@
       "category": "Cloud",
       "published": "2026-12-22T21:58:23.280037+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records": {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-22T22:32:06+00:00",
+      "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
+    },
+    "page:9bc67b01a7dbd2522f375abc": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-23T02:22:11.168613+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:c9e4af980b4f83b9a5dbb053": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-23T02:22:11.168613+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:30e0e6f3a5d9337dc78845cd": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-23T02:22:11.168613+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21214,9 +21206,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "8fbb7b33b87f40464fff82e8ac341722fa480067e580a8983db9bbd99622d2c7",
-    "https://azure.status.microsoft/en-us/status": "c3886dfc91d5cf0116b58bb8c3ad2faa57885f221d81dae1a41e8e8edcdb9f0c",
-    "https://status.cloud.google.com/": "276b0b51ee7358a307ed8d54b00315ad4fd4d9efa63afdad26aaf3131c647569",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "9ce67c97033f6a31afa68aace541db9f84b0e7ff3d0dcdc76259bdad6d38665d",
+    "https://azure.status.microsoft/en-us/status": "cd9b94f261f06fd3269319b31c52113a4e8b93b344223dc6d7378e94bc0b235c",
+    "https://status.cloud.google.com/": "7417342ec95f9a76f69029db8618abb9ab17464eedfb3c340b9edff6ac8cefba",
     "https://cloud.google.com/support/bulletins": "6d9e866f3a4877e87674d525084947e68d79a1e83eed8160d58d3c7024f0134f",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
