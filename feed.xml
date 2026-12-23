@@ -5,8 +5,72 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:18:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:57:23 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 22:57:23 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 22:57:23 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 22:57:23 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Security Bulletins — official page changed (review required)</title>
+      <link>https://cloud.google.com/support/bulletins</link>
+      <guid isPermaLink="false">https://cloud.google.com/support/bulletins</guid>
+      <description>[Cloud] Google Cloud Security Bulletins: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Wed, 23 Dec 2026 22:57:23 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Casio says Yotpo breach exposed 1.35 million customer records</title>
+      <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</guid>
+      <description>[News] BleepingComputer: Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
+      <pubDate>Wed, 23 Dec 2026 20:56:29 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Australian agencies pause online services over holidays to thwart hackers</title>
+      <link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</guid>
+      <description>[News] BleepingComputer: Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]</description>
+      <pubDate>Wed, 23 Dec 2026 20:19:22 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>W3C resets all account passwords after hackers breach its systems</title>
+      <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</guid>
+      <description>[News] BleepingComputer: The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
+      <pubDate>Wed, 23 Dec 2026 18:33:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
+      <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</guid>
+      <description>[News] BleepingComputer: Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]</description>
+      <pubDate>Wed, 23 Dec 2026 17:40:49 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -32,6 +96,18 @@
       <category>Cloud</category>
     </item>
     <item>
+      <title>ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/ADV260003</link>
+      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/ADV260003</guid>
+      <description>[Cloud] Microsoft Security Response Center: Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. 
+
+An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue.
+
+Microsoft is developing a security update. Until it is released, administrators can apply one of the three mitigations des</description>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
       <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</guid>
@@ -54,6 +130,14 @@
       <description>[News] SecurityWeek: The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .</description>
       <pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
       <category>News</category>
+    </item>
+    <item>
+      <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</guid>
+      <description>[Security] CISA Advisories: CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Se</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Security</category>
     </item>
     <item>
       <title>Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</title>
@@ -2326,86 +2410,6 @@
       <description>[Cloud] Microsoft Security Response Center: Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.</description>
       <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148</guid>
-      <description>[Cloud] Microsoft Security Response Center: Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928</guid>
-      <description>[Cloud] Microsoft Security Response Center: Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-136560 Azure Synapse Spoofing Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
-      <link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</guid>
-      <description>[News] BleepingComputer: The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 15:29:51 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>NemesIIS exploitation: From reconnaissance to ransomware</title>
-      <link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</guid>
-      <description>[News] BleepingComputer: NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 15:01:11 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Redis Development Systems Hacked, Customer Data Exposed</title>
-      <link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</guid>
-      <description>[News] SecurityWeek: A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Hackers now exploit max-severity SAP NetWeaver flaw in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</guid>
-      <description>[News] BleepingComputer: Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 14:27:54 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>TikTok fined $2 bilion in Europe over addictive design</title>
-      <link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</guid>
-      <description>[News] BleepingComputer: The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 13:24:48 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
-      <link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</guid>
-      <description>[News] SecurityWeek: Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Microsoft: Users may need to reinstall Windows to fix update failures</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</guid>
-      <description>[News] BleepingComputer: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 12:21:42 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>
