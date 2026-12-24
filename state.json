@@ -88,14 +88,6 @@
       "published": "2026-10-25T13:42:09.822384+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:64b8bedb16295dec4e0e61fe": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T23:37:23.838423+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:5a2c81c58d2b219226a4025d": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -120,38 +112,6 @@
       "published": "2026-10-26T07:00:59.459912+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:c1a4f626ef4e1a8b92a3caf7": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-24T23:37:23.838423+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:df696756bc1fc03d82028d53": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-25T00:52:20.614911+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:bbd7ece2e06539e1a4f49483": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-25T00:52:20.614911+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:6c700e179bf774aa312556e9": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-25T01:41:28.093811+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:21ab592fffe8ce0271d085d6": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -159,22 +119,6 @@
       "category": "Cloud",
       "published": "2026-10-25T08:44:24.629328+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:b79fdc7578d2bb5ca29b62f2": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-25T02:44:14.527085+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "cve:CVE-2026-111943": {
-      "title": "CVE-2026-111943: eMudhra intermediate CA key recovery in AWS trust bundles",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-150-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-25T03:07:57+00:00",
-      "description": "Bulletin ID: 2026-150-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/24/2026 20:00 PM PDT Summary: AWS identified CVE-2026-111943, a key-generation flaw at external CA eMudhra/emSign that made intermediate CA private keys recoverable. Three roots are affected: AAA Certificate Services, emSign Root TLS CA - G3, and emSign ECC Root CA - G3. They shipped in AWS-owned trust bundles, exposing soft-fail TLS clients to man-in-the-middle risk. AWS is removing the roots. Customers using CloudFront custom origins or ALB OIDC/JWT auth should check whether their certificates chain to an affected root and reissue from a different CA before enforcement. Please refer to th"
     },
     "page:f5b20427468c8178ac2868b6": {
       "title": "Azure Service Health — official page changed (review required)",
@@ -21151,6 +21095,30 @@
       "category": "Cloud",
       "published": "2026-12-23T22:57:23.942843+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:67343bdaafcb35aeddb6a926": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-24T03:15:57.884144+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:6cc9c934f2375e11b354fed2": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-24T03:15:57.884144+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:a4c8b1078e584f5985fd12f1": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-24T03:15:57.884144+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21158,9 +21126,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "a7b083dc41683f10f3fd16df0993e0de5348af23a90ef9451edbdbcc7fe9f43d",
-    "https://azure.status.microsoft/en-us/status": "744ff4ca7166a40135313edc677b9af84bc9ce721946497236a07fc8dcca70aa",
-    "https://status.cloud.google.com/": "ab5a972c56801a6cbd4b2a91dac7374d1a8e98532cbcd50a29d23c0b337de872",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "44fa2bbac8a22a4a27d563eb7c64dbcf93b03334b548fb3ec1ee9082257ed40d",
+    "https://azure.status.microsoft/en-us/status": "3c69a866f6d55c392f9310489b09081aac2e40ae6e4bf657b0f00c3ea2edf288",
+    "https://status.cloud.google.com/": "908a6ecedf4b39f7b6e57dea8aee4d4cbd890d1d4d6dbad6ce874fd0eea1d063",
     "https://cloud.google.com/support/bulletins": "e3e22a1b93cdfe943631b8c0c13d18b7ba447278c86b6c1565044db26cf1909c",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",

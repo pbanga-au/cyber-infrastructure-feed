@@ -5,8 +5,32 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:57:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:15:57 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 03:15:57 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 03:15:57 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 03:15:57 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2384,30 +2408,6 @@ Microsoft is developing a security update. Until it is released, administrators 
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115</link>
       <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115</guid>
       <description>[Cloud] Microsoft Security Response Center: Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716</guid>
-      <description>[Cloud] Microsoft Security Response Center: Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457</guid>
-      <description>[Cloud] Microsoft Security Response Center: Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.</description>
       <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
     </item>
