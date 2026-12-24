@@ -5,8 +5,40 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:45:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:56:24 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 22:56:24 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 22:56:24 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 22:56:24 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Singapore healthcare data breach impacts 1.1 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</guid>
+      <description>[News] BleepingComputer: Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
+      <pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Azure Service Health — official page changed (review required)</title>
       <link>https://azure.status.microsoft/en-us/status</link>
@@ -2378,38 +2410,6 @@ Microsoft is developing a security update. Until it is released, administrators 
       <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Thu, 17 Dec 2026 21:14:20 +0000</pubDate>
       <category>Cloud</category>
-    </item>
-    <item>
-      <title>Booking.com warns of third-party breach exposing ID verification data</title>
-      <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</guid>
-      <description>[News] BleepingComputer: Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 20:19:23 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK</title>
-      <link>https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/</guid>
-      <description>[Cloud] AWS Security: Bulletin ID: 2026-228-AWS Publication Date: 12/17/2026 11:30 AM PST Description: We identified CVE-2026-149929, an issue in the training and AI Registry workflows of the SageMaker Python SDK. The SDK derived a predictable default Amazon S3 bucket name and used that bucket without verifying that the caller's account owns it. A remote actor who creates that bucket before the customer first uses it in a region could receive customer training data and replace model artifacts used by downstream workflows. Impacted versions: &gt;= 3.1.0 AND &lt; 3.22.1 Refer to the article for the most up-to-date and complete information.</description>
-      <pubDate>Thu, 17 Dec 2026 19:55:24 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Redis suffers security breach exposing customer database backups</title>
-      <link>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</guid>
-      <description>[News] BleepingComputer: Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 19:24:00 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>PHP Security Updates Resolve Critical Code Execution Vulnerabilities</title>
-      <link>https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/</guid>
-      <description>[News] SecurityWeek: The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .</description>
-      <pubDate>Thu, 17 Dec 2026 18:35:51 +0000</pubDate>
-      <category>News</category>
     </item>
   </channel>
 </rss>
