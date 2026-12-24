@@ -5,8 +5,48 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:15:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:36:58 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 10:36:58 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 10:36:58 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>MongoDB warns of critical flaw enabling admin password resets</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</guid>
+      <description>[News] BleepingComputer: MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]</description>
+      <pubDate>Thu, 24 Dec 2026 09:49:51 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</title>
+      <link>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</guid>
+      <description>[News] SecurityWeek: The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 24 Dec 2026 08:59:53 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</title>
+      <link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</guid>
+      <description>[News] SecurityWeek: Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 24 Dec 2026 06:29:15 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -2368,46 +2408,6 @@ Microsoft is developing a security update. Until it is released, administrators 
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720</link>
       <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720</guid>
       <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987</guid>
-      <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-118732 Microsoft Office Excel Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732</guid>
-      <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489</guid>
-      <description>[Cloud] Microsoft Security Response Center: Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115</guid>
-      <description>[Cloud] Microsoft Security Response Center: Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.</description>
       <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
       <category>Cloud</category>
     </item>
