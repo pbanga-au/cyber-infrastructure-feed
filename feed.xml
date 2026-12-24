@@ -5,8 +5,80 @@
     <link>https://pbanga-au.github.io/cyber-infrastructure-feed/</link>
     <description>Security, cloud, network, PKI and infrastructure advisories from official and selected news sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:36:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:45:19 +0000</lastBuildDate>
     <atom:link href="https://pbanga-au.github.io/cyber-infrastructure-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Azure Service Health — official page changed (review required)</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
+      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 17:45:19 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Arista Security Advisories — official page changed (review required)</title>
+      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
+      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
+      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 17:45:19 +0000</pubDate>
+      <category>Network</category>
+    </item>
+    <item>
+      <title>Google Cloud Service Health — official page changed (review required)</title>
+      <link>https://status.cloud.google.com/</link>
+      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
+      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
+      <pubDate>Thu, 24 Dec 2026 17:45:19 +0000</pubDate>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>KFC Japan warns of data breach affecting up to 17.45 million customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</guid>
+      <description>[News] BleepingComputer: KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]</description>
+      <pubDate>Thu, 24 Dec 2026 14:00:43 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
+      <description>[News] BleepingComputer: Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]</description>
+      <pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</title>
+      <link>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</guid>
+      <description>[News] SecurityWeek: The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 24 Dec 2026 12:34:14 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Three Movable Type Vulnerabilities Exploited in Attacks</title>
+      <link>https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/</guid>
+      <description>[News] SecurityWeek: The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 24 Dec 2026 12:25:47 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
+      <link>https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</guid>
+      <description>[News] SecurityWeek: A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .</description>
+      <pubDate>Thu, 24 Dec 2026 12:19:04 +0000</pubDate>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</guid>
+      <description>[News] BleepingComputer: Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]</description>
+      <pubDate>Thu, 24 Dec 2026 10:50:25 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Arista Security Advisories — official page changed (review required)</title>
       <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
@@ -1074,14 +1146,6 @@ Microsoft is developing a security update. Until it is released, administrators 
       <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
       <pubDate>Mon, 21 Dec 2026 08:55:56 +0000</pubDate>
       <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Mon, 21 Dec 2026 08:55:56 +0000</pubDate>
-      <category>Cloud</category>
     </item>
     <item>
       <title>Google Cloud Service Health — official page changed (review required)</title>
@@ -2346,70 +2410,6 @@ Microsoft is developing a security update. Until it is released, administrators 
       <description>[News] SecurityWeek: The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .</description>
       <pubDate>Thu, 17 Dec 2026 18:35:51 +0000</pubDate>
       <category>News</category>
-    </item>
-    <item>
-      <title>Germany sends Android device alerts to Keenadu malware victims</title>
-      <link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</guid>
-      <description>[News] BleepingComputer: Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 17:32:37 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>PHP fixes two critical RCE flaws in Apache mod_php</title>
-      <link>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</guid>
-      <description>[News] BleepingComputer: The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]</description>
-      <pubDate>Thu, 17 Dec 2026 16:38:25 +0000</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Arista Security Advisories — official page changed (review required)</title>
-      <link>https://www.arista.com/en/support/advisories-notices/security-advisory</link>
-      <guid isPermaLink="false">https://www.arista.com/en/support/advisories-notices/security-advisory</guid>
-      <description>[Network] Arista Security Advisories: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate>
-      <category>Network</category>
-    </item>
-    <item>
-      <title>Azure Service Health — official page changed (review required)</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <guid isPermaLink="false">https://azure.status.microsoft/en-us/status</guid>
-      <description>[Cloud] Azure Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>Google Cloud Service Health — official page changed (review required)</title>
-      <link>https://status.cloud.google.com/</link>
-      <guid isPermaLink="false">https://status.cloud.google.com/</guid>
-      <description>[Cloud] Google Cloud Service Health: A monitored official page changed. This is a change notification, not a verified new security advisory.</description>
-      <pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500</guid>
-      <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054</guid>
-      <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
-    </item>
-    <item>
-      <title>CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720</link>
-      <guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720</guid>
-      <description>[Cloud] Microsoft Security Response Center: Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Cloud</category>
     </item>
   </channel>
 </rss>
