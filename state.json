@@ -120,70 +120,6 @@
       "published": "2026-10-27T05:44:57.122852+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:d3cd411599affa83780edbae": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-25T23:37:35.958656+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:deddf2d131b340b42b18964f": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-25T23:37:35.958656+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:e276f405a6bb504732af32b5": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T01:07:12.820584+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:c10b93e0e0fa000e51d3bccf": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T01:07:12.820584+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:66dd5be338d41f62b2dcf798": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T01:55:09.048882+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:163ce1baef42dab164d84404": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T01:55:09.048882+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:6dcc4e2fc157f6e12e0f9fde": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T02:47:22.429860+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:b05c336d552ca8a737c3f2c4": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T02:47:22.429860+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:5ad4f07d91069644e8ddcb44": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -20999,6 +20935,30 @@
       "category": "Cloud",
       "published": "2026-12-24T22:56:24.235615+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:1b367757dc6c6fce1491154b": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-25T03:08:11.356607+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:fc8c19403839dd3f64fb702b": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-25T03:08:11.356607+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:bb94e7b8cba1329f4313ea3b": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-25T03:08:11.356607+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -21006,9 +20966,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "91da56b1b888a540a820515738fd155e78bc9ff7ea8f7d9fe61cb8ad99856d9b",
-    "https://azure.status.microsoft/en-us/status": "fc583f69c607c9b52f71678e5ee5e0d5e286ed2f8d2cf8c5317cf6faf773c392",
-    "https://status.cloud.google.com/": "1a338b4f2c15455ca4c0c25628f74d802e56424a4cc22e6d4266bf3a7c49137f",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "db3a884ef716205b2dd43c4eb7d45cf9f1f2d22c9ed27f9ace2d045ec01af515",
+    "https://azure.status.microsoft/en-us/status": "2027e1dca6dbbb75cf7bfad0ad869e43b14ad7465c80deca32bda34c52cc86d5",
+    "https://status.cloud.google.com/": "936cc50c415195b139191b31ea0328eb6ad5cfc706aca961a38568d1c6aa5942",
     "https://cloud.google.com/support/bulletins": "e3e22a1b93cdfe943631b8c0c13d18b7ba447278c86b6c1565044db26cf1909c",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
