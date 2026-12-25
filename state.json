@@ -8,14 +8,6 @@
       "published": "2026-10-26T22:46:11.714996+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:40e5958daa05ca3deb8eb631": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T15:14:44.787416+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:94a7e70431281f81c7b376d4": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -40,28 +32,12 @@
       "published": "2026-10-27T01:52:18.829642+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:c7d8ba9ae739f197cdd614b4": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T13:01:50.454396+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:0e6159617e584741c0dfe9be": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-26T20:47:14.643147+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:5a2c81c58d2b219226a4025d": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T10:52:02.821485+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:7fb1ada9f1d7c303bfb0a74e": {
@@ -126,142 +102,6 @@
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-27T08:53:31.564380+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:3d0bb1cb589d9f01bbd497a9": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T10:52:02.821485+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.securityweek.com/953-online-stores-infected-in-long-lasting-malware-campaign": {
-      "title": "953 Online Stores Infected in Long-Lasting Malware Campaign",
-      "url": "https://www.securityweek.com/953-online-stores-infected-in-long-lasting-malware-campaign/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T12:46:44+00:00",
-      "description": "Small loader code injected into the stores served a payload to visitors or did nothing to avoid detection. The post 953 Online Stores Infected in Long-Lasting Malware Campaign appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/dutch-police-arrest-two-over-nfc-relay-attacks-that-drained-400000": {
-      "title": "Dutch Police Arrest Two Over NFC Relay Attacks That Drained $400,000+ From Bank Accounts",
-      "url": "https://www.securityweek.com/dutch-police-arrest-two-over-nfc-relay-attacks-that-drained-400000/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T11:47:52+00:00",
-      "description": "The individuals called victims and persuaded them to install an app and scan their credit cards to loot their bank accounts. The post Dutch Police Arrest Two Over NFC Relay Attacks That Drained $400,000+ From Bank Accounts appeared first on SecurityWeek ."
-    },
-    "page:7d766a86315d2c4ae7d3643b": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T13:01:50.454396+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/security/when-an-ai-agent-is-the-incident-the-identity-record-is-the-evidence": {
-      "title": "When an AI Agent Is the Incident, the Identity Record Is the Evidence",
-      "url": "https://www.bleepingcomputer.com/news/security/when-an-ai-agent-is-the-incident-the-identity-record-is-the-evidence/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T14:00:10+00:00",
-      "description": "A new NIST, CISA, and NSA guide treats runaway agents as incidents to be rehearsed. The hard part of the response is answering whose authority the agent used, and that answer has to exist before the incident does. [...]"
-    },
-    "url:https://www.bleepingcomputer.com/news/security/chinese-man-extradited-for-role-in-36-million-cryptocurrency-scam": {
-      "title": "Chinese man extradited for role in $36 million cryptocurrency scam",
-      "url": "https://www.bleepingcomputer.com/news/security/chinese-man-extradited-for-role-in-36-million-cryptocurrency-scam/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T13:56:44+00:00",
-      "description": "A Chinese national was arraigned in California after being extradited from the Netherlands for his alleged involvement in a cryptocurrency investment scam that stole nearly $37 million from 174 victims in the United States. [...]"
-    },
-    "url:https://www.securityweek.com/industrial-vendors-check-products-for-php2shell-vulnerabilities": {
-      "title": "Industrial Vendors Check Products for PHP2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/industrial-vendors-check-products-for-php2shell-vulnerabilities/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T14:52:14+00:00",
-      "description": "Siemens, Schneider Electric, ABB and others have confirmed that some of their products are affected by the PHP2Shell vulnerabilities. The post Industrial Vendors Check Products for PHP2Shell Vulnerabilities appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/genesys-hack-exposes-customer-data-from-internal-systems": {
-      "title": "Genesys Hack Exposes Customer Data From Internal Systems",
-      "url": "https://www.securityweek.com/genesys-hack-exposes-customer-data-from-internal-systems/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T14:40:48+00:00",
-      "description": "The Genesys Cloud, Genesys Engage, and Genesys Engage Cloud platforms were not affected. The post Genesys Hack Exposes Customer Data From Internal Systems appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/stolen-ai-reasoning-could-help-china-build-cheaper-rivals": {
-      "title": "Stolen AI Reasoning Could Help China Build Cheaper Rivals",
-      "url": "https://www.securityweek.com/stolen-ai-reasoning-could-help-china-build-cheaper-rivals/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T14:30:09+00:00",
-      "description": "Xint says a flaw in OpenAI’s compaction process let researchers move reasoning traces between models, potentially making it cheaper to distill a rival AI. The post Stolen AI Reasoning Could Help China Build Cheaper Rivals appeared first on SecurityWeek ."
-    },
-    "url:https://www.securityweek.com/php2shell-exploitation-moves-from-probes-to-working-shells": {
-      "title": "PHP2Shell Exploitation Moves From Probes to Working Shells",
-      "url": "https://www.securityweek.com/php2shell-exploitation-moves-from-probes-to-working-shells/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T13:30:10+00:00",
-      "description": "Attackers successfully exploited the PHP2Shell flaws against honeypots, launching 35 shells from two IP addresses on October 24. The post PHP2Shell Exploitation Moves From Probes to Working Shells appeared first on SecurityWeek ."
-    },
-    "page:b6b4376fa1454d70b6da85a2": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T15:14:44.787416+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-net-patches-for-critical-brotli-flaw": {
-      "title": "Microsoft releases emergency .NET patches for critical Brotli flaw",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-net-patches-for-critical-brotli-flaw/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T15:38:24+00:00",
-      "description": "Microsoft released emergency .NET security updates to patch a critical vulnerability known as Broccoli2Shell, also tracked as Node2Shell and HTTP2Shell. [...]"
-    },
-    "page:3c76d78a1f0e2cab822b35f2": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T16:14:21.682016+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "cve:CVE-2026-115418": {
-      "title": "CVE-2026-115418 - SQL injection in the database-query custom resource handlers in Amazon Web Services (AWS)",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-151-aws/",
-      "source": "AWS Security",
-      "category": "Cloud",
-      "published": "2026-10-26T16:50:46+00:00",
-      "description": "Bulletin ID: 2026-151-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 10/26/2026 09:30 AM PDT Description: The AWS Cloud Development Kit (CDK) @aws-cdk/aws-redshift-alpha module provides experimental constructs that manage Amazon Redshift users, tables and privileges. We identified CVE-2026-115418, an issue where crafted user names, comments or passwords set in these constructs could change the SQL that runs with Amazon Redshift superuser privileges at deployment, including granting access to all cluster users. Exploiting the issue requires the ability to influence the CDK application's construct property values. Impacted versions: <2.274.0-alpha.0 Please refer "
-    },
-    "url:https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches": {
-      "title": "Critical 'HTTP2Shell' Brotli vulnerability triggers emergency patches",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T16:27:57+00:00",
-      "description": "A critical flaw dubbed 'HTTP2Shell' in Brotli, the C decoder library built into Node.js, could allow attackers to corrupt memory and access sensitive data. [...]"
-    },
-    "page:327d6ff3452b777c8fcec296": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T16:59:02.105023+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:956e6276d1f685bfab985125": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T16:59:02.105023+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:76d77c49d58aa34ce2dd198e": {
@@ -375,14 +215,6 @@
       "category": "Cloud",
       "published": "2026-10-26T22:46:11.714996+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/10/26/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/26/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "Security",
-      "published": "2026-10-26T12:00:00+00:00",
-      "description": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog and updated the PHP Alert, Critical Vulnerabilities in PHP Require Immediate Patching : CVE-2026-109618 – PHP Memory Corruption Vulnerability CVE-2026-109619 – PHP Stale Internal Request-State Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires "
     },
     "page:3362f80ad74553981a61d0ce": {
       "title": "Azure Service Health — official page changed (review required)",
@@ -20879,6 +20711,46 @@
       "category": "Cloud",
       "published": "2026-12-25T10:34:52.566498+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "url:https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux": {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-25T15:21:32+00:00",
+      "description": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
+    },
+    "url:https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw": {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "source": "SecurityWeek",
+      "category": "News",
+      "published": "2026-12-25T12:33:46+00:00",
+      "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek ."
+    },
+    "page:36881a1c4e72540780a0fca1": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-25T17:46:46.293654+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:7fa29f37ff031e72669fa029": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-25T17:46:46.293654+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:410a672a407a371aae5ac671": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-25T17:46:46.293654+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20886,9 +20758,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "8c0c6da149fb4717b88fc170b11fd0dc83cbb4003202285afdc9e0375095c972",
-    "https://azure.status.microsoft/en-us/status": "f1befc8192350d0b3780d9b5ee2a0f6881ffe2261dc6520f8fa644144ee37afc",
-    "https://status.cloud.google.com/": "8184eccc486564047dbb22ee05171759ce7eafef4cad3a268106c964743cde73",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "f5b698928f0958d8c3bf875e579f26ef3d447f67c93ef262e0a4b439da13cc08",
+    "https://azure.status.microsoft/en-us/status": "8a947edaeea6b47eeec776ae75d1fff73a333273606c7b251a091a77ec5b972a",
+    "https://status.cloud.google.com/": "a7a34eba791263fdc17a1e2f8486f3a3cc62934e20d44862fdf9332263d92fd4",
     "https://cloud.google.com/support/bulletins": "e3e22a1b93cdfe943631b8c0c13d18b7ba447278c86b6c1565044db26cf1909c",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
