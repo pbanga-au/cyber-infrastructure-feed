@@ -1,21 +1,5 @@
 {
   "items": {
-    "page:9658c01d689d2bbdceeedaae": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T22:46:11.714996+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:94a7e70431281f81c7b376d4": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T18:59:12.724417+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:83e378f6e01a0f2b9a3eeda4": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -30,22 +14,6 @@
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-27T01:52:18.829642+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:0e6159617e584741c0dfe9be": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T20:47:14.643147+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:7fb1ada9f1d7c303bfb0a74e": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T17:48:26.794867+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:db4e3a4a16d35919bee8de93": {
@@ -104,116 +72,12 @@
       "published": "2026-10-27T08:53:31.564380+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:76d77c49d58aa34ce2dd198e": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T17:48:26.794867+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "cve:CVE-2026-111497": {
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "source": "Palo Alto Networks",
-      "category": "Network",
-      "published": "2026-10-26T18:45:00+00:00",
-      "description": ""
-    },
-    "page:d1c9947b3bd9ba36a9c9a1fe": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T18:59:12.724417+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/security/dreamhost-forces-email-ftp-sftp-password-resets-in-ongoing-incident": {
-      "title": "DreamHost forces password resets in ongoing \"incident\"",
-      "url": "https://www.bleepingcomputer.com/news/security/dreamhost-forces-email-ftp-sftp-password-resets-in-ongoing-incident/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T19:26:20+00:00",
-      "description": "DreamHost has forced password resets for email and FTP/SFTP users following an incident that disrupted connections to the File Manager interface. [...]"
-    },
     "page:776c4cb166db93910e481bc8": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-27T04:45:16.193573+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:327ff7f295b085296aa29eb2": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T19:50:51.643447+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing": {
-      "title": "OpenAI launches GPT-6.1 Terra with 3x faster AI agents, 50% lower pricing",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T20:46:49+00:00",
-      "description": "OpenAI has launched GPT-6.1 Terra, a new model focused on computer use, visual reasoning, coding, and everyday work, while costing significantly less than its larger models. [...]"
-    },
-    "url:https://www.securityweek.com/anthropic-files-for-potentially-the-biggest-ipo-ever-as-ceo-warns-of-risk-to-humanity-from-ai": {
-      "title": "Anthropic Files for Potentially the Biggest IPO Ever as CEO Warns of Risk to Humanity From AI",
-      "url": "https://www.securityweek.com/anthropic-files-for-potentially-the-biggest-ipo-ever-as-ceo-warns-of-risk-to-humanity-from-ai/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-26T20:20:56+00:00",
-      "description": "A string of hacking incidents by rogue AI agents also has raised fears the technology will slip free of human control to carry out harmful, life-threatening tasks. The post Anthropic Files for Potentially the Biggest IPO Ever as CEO Warns of Risk to Humanity From AI appeared first on SecurityWeek ."
-    },
-    "page:fc2f6ca0bb01b5813db68414": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T20:47:14.643147+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records": {
-      "title": "Former pentester used ARTEX AI to steal 8.2 million data records",
-      "url": "https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T21:08:28+00:00",
-      "description": "South Korean police identified seven suspects linked to a cybercrime operation that breached more than 90 organizations in the country, with ARTEX AI pentesting framework used in most of the attacks. [...]"
-    },
-    "page:a3424cbf5b2d5a52279e5d39": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T21:44:17.677532+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.bleepingcomputer.com/news/security/university-of-copenhagen-data-breach-exposes-data-of-525-000-people": {
-      "title": "University of Copenhagen data breach exposes data of 525,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/university-of-copenhagen-data-breach-exposes-data-of-525-000-people/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-10-26T22:20:36+00:00",
-      "description": "The University of Copenhagen in Denmark confirmed that hackers accessed one of its test environments containing personal data belonging to 525,000 people. [...]"
-    },
-    "page:a25df9b6a55758ba8e7a5740": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T22:46:11.714996+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:20238ff45d78f9ffe7a4824c": {
-      "title": "Google Cloud Security Bulletins — official page changed (review required)",
-      "url": "https://cloud.google.com/support/bulletins",
-      "source": "Google Cloud Security Bulletins",
-      "category": "Cloud",
-      "published": "2026-10-26T22:46:11.714996+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:3362f80ad74553981a61d0ce": {
@@ -9623,14 +9487,6 @@
       "category": "Cloud",
       "published": "2026-11-18T23:01:37.532758+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.arista.com/en/support/advisories-notices/end-of-sale/24849-end-of-sale-end-of-life-for-arista-analytics-node-appliance-dca-dm-an660": {
-      "title": "End of Sale / End of Life for Arista Analytics Node Appliance: DCA-DM-AN660",
-      "url": "https://www.arista.com/en/support/advisories-notices/end-of-sale/24849-end-of-sale-end-of-life-for-arista-analytics-node-appliance-dca-dm-an660",
-      "source": "Arista Security",
-      "category": "Network",
-      "published": "2026-10-26T21:16:02+00:00",
-      "description": "October 27, 2026\n\n\n\nRevision\nDate\nChanges\n\n\n1.0\nOctober 27, 2026\nEnd of Life Plan\n\n\n\n \nArista Networks announces the End of Sale/End of Life for the DCA-DM-AN660 Analytics Node appliance, whose product part numbers are listed in Table 1 below.\nCustomers with active support contracts will continue to receive support from Arista TAC (Technical Assistance Center) until their respective End-of-Life dates, as listed in Table 2.\n\n\n\nAffected Product\nDescription\nReplacement Prod ..."
     },
     "url:https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms": {
       "title": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
@@ -20751,6 +20607,30 @@
       "category": "Cloud",
       "published": "2026-12-25T17:46:46.293654+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:d5e3ca1b4365837155c2448f": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-25T22:56:29.208836+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:e63d96417fa377771458f0d2": {
+      "title": "Azure Service Health — official page changed (review required)",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "Azure Service Health",
+      "category": "Cloud",
+      "published": "2026-12-25T22:56:29.208836+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:221c1c6ee6d6f32f64eef590": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-25T22:56:29.208836+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20758,9 +20638,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "f5b698928f0958d8c3bf875e579f26ef3d447f67c93ef262e0a4b439da13cc08",
-    "https://azure.status.microsoft/en-us/status": "8a947edaeea6b47eeec776ae75d1fff73a333273606c7b251a091a77ec5b972a",
-    "https://status.cloud.google.com/": "a7a34eba791263fdc17a1e2f8486f3a3cc62934e20d44862fdf9332263d92fd4",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "44615ae787ac9406fe9ae3ee42f0f11c8d1d23c7ba38df1cd6d2cc95493aa821",
+    "https://azure.status.microsoft/en-us/status": "2a40e3084ac40ac2ac6f9db9db4aedeba7a47d028379db4f15bb4f8353323463",
+    "https://status.cloud.google.com/": "6364d95cee460e7de589e1711e33a9ed774fa9f382fcf89360d73a5c039f7e79",
     "https://cloud.google.com/support/bulletins": "e3e22a1b93cdfe943631b8c0c13d18b7ba447278c86b6c1565044db26cf1909c",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
