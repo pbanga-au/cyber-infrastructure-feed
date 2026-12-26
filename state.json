@@ -8,22 +8,6 @@
       "published": "2026-10-27T06:57:02.433334+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
-    "page:c73804e3a661cb19cff07b60": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-27T01:52:18.829642+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:db4e3a4a16d35919bee8de93": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-27T01:00:01.237152+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
     "page:d136e8d28074b38429f801ce": {
       "title": "Azure Service Health — official page changed (review required)",
       "url": "https://azure.status.microsoft/en-us/status",
@@ -78,54 +62,6 @@
       "source": "Azure Service Health",
       "category": "Cloud",
       "published": "2026-10-27T04:45:16.193573+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:3362f80ad74553981a61d0ce": {
-      "title": "Azure Service Health — official page changed (review required)",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "source": "Azure Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T23:41:52.818438+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:8310821ea283f4331c2b261f": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-26T23:41:52.818438+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:04fa1c0d2d095f91e538e0d6": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-27T01:00:01.237152+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "url:https://www.securityweek.com/cybersecurity-issue-forces-a-major-new-mexico-hospital-to-divert-patients-and-close-clinics": {
-      "title": "Cybersecurity Issue Forces a Major New Mexico Hospital to Divert Patients and Close Clinics",
-      "url": "https://www.securityweek.com/cybersecurity-issue-forces-a-major-new-mexico-hospital-to-divert-patients-and-close-clinics/",
-      "source": "SecurityWeek",
-      "category": "News",
-      "published": "2026-10-27T01:30:00+00:00",
-      "description": "The University of New Mexico Health System told people not to show up at its main hospital in Albuquerque and canceled appointments at more than 30 clinics. The post Cybersecurity Issue Forces a Major New Mexico Hospital to Divert Patients and Close Clinics appeared first on SecurityWeek ."
-    },
-    "page:61df6e80ff9fb6aef1ca72cd": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-27T01:52:18.829642+00:00",
-      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
-    },
-    "page:515dfeb732dfae0fe73377ab": {
-      "title": "Google Cloud Service Health — official page changed (review required)",
-      "url": "https://status.cloud.google.com/",
-      "source": "Google Cloud Service Health",
-      "category": "Cloud",
-      "published": "2026-10-27T02:44:57.546219+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:dc3ad575a8d4658a51b5f799": {
@@ -20045,7 +19981,7 @@
       "url": "https://azure.status.microsoft/en-us/status",
       "source": "Azure Service Health",
       "category": "Cloud",
-      "published": "2026-12-22T16:48:02.834567+00:00",
+      "published": "2026-12-26T03:01:48.180177+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     },
     "page:5180e8e17a0ec420d6139a19": {
@@ -20631,6 +20567,30 @@
       "category": "Cloud",
       "published": "2026-12-25T22:56:29.208836+00:00",
       "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "cve:CVE-2026-111497": {
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "source": "Palo Alto Networks",
+      "category": "Network",
+      "published": "2026-12-23T00:00:00+00:00",
+      "description": ""
+    },
+    "page:7be8b73deead86838a0a0e57": {
+      "title": "Arista Security Advisories — official page changed (review required)",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory",
+      "source": "Arista Security Advisories",
+      "category": "Network",
+      "published": "2026-12-26T03:01:48.180177+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
+    },
+    "page:df4004c0ceefae6cd0d5742f": {
+      "title": "Google Cloud Service Health — official page changed (review required)",
+      "url": "https://status.cloud.google.com/",
+      "source": "Google Cloud Service Health",
+      "category": "Cloud",
+      "published": "2026-12-26T03:01:48.180177+00:00",
+      "description": "A monitored official page changed. This is a change notification, not a verified new security advisory."
     }
   },
   "pages": {
@@ -20638,9 +20598,9 @@
     "https://azure.microsoft.com/en-us/updates/": "b19a5ef7a7fc75edb7ae225ecb6cda008c9b242e7d319d13d1885cc593e9bb5f",
     "https://www.godaddy.com/help/what-is-the-cpcps-certificate-profile-bug-43095": "d879838c1d0e23246afe3a4d0519dd85927fda9927f7fed9f5248b5ece5851a0",
     "https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&resolution=---": "06e81e7bec076f1dd7043c18f1e5e270299fcadf035d7852b7d72c7593fb214d",
-    "https://www.arista.com/en/support/advisories-notices/security-advisory": "44615ae787ac9406fe9ae3ee42f0f11c8d1d23c7ba38df1cd6d2cc95493aa821",
-    "https://azure.status.microsoft/en-us/status": "2a40e3084ac40ac2ac6f9db9db4aedeba7a47d028379db4f15bb4f8353323463",
-    "https://status.cloud.google.com/": "6364d95cee460e7de589e1711e33a9ed774fa9f382fcf89360d73a5c039f7e79",
+    "https://www.arista.com/en/support/advisories-notices/security-advisory": "fa0a7ff89583c3958203f70eb8ce3d90832ef2dd664c1e3cd5a1f0fd569c8315",
+    "https://azure.status.microsoft/en-us/status": "1fbeed80e295e11c6c13be41847d0b792e3f065e4ba5e477f882c0160f17b826",
+    "https://status.cloud.google.com/": "384e81c72fc45170f94091c6b04821978afe0617e25babed1c78f199ba2b40a6",
     "https://cloud.google.com/support/bulletins": "e3e22a1b93cdfe943631b8c0c13d18b7ba447278c86b6c1565044db26cf1909c",
     "https://www.sectigo.com/knowledge-base": "e4684a2b66dba71e52ebd3e23a7656ef1292f68b4ad9ddc8390a6c6b95c24a60",
     "https://letsencrypt.org/blog/": "15d613334aa1d1eb6662d3aa636495f6b804f7a0069b5f57687c4eddd5df4645",
